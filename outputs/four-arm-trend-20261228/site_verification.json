@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "published_research_matches_disk": [
+    {
+      "artifact": "results.html",
+      "bytes": 381090,
+      "source_exact": true
+    },
+    {
+      "artifact": "stock_scorecard.csv",
+      "bytes": 397818,
+      "source_exact": true
+    },
+    {
+      "artifact": "annual_earlier_selection.csv",
+      "bytes": 7590649,
+      "source_exact": true
+    },
+    {
+      "artifact": "unresolved_boundary_claims.csv",
+      "bytes": 880348,
+      "source_exact": true
+    },
+    {
+      "artifact": "REPORT.md",
+      "bytes": 7050,
+      "source_exact": true
+    }
+  ],
+  "production_jobs_unchanged": 4,
+  "worker_online": true,
+  "unknown_artifact_refused": true
+}

@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE_CONDITIONAL_DIAGNOSTIC",
+  "stocks": 500,
+  "hypotheses": 5000,
+  "tested": 2210,
+  "eligible": 484,
+  "holm_rejections": 0,
+  "bh_exploratory_passes": 0,
+  "raw_p_below005": 37,
+  "replications": 199999,
+  "elapsed_seconds": 203.9034924000007,
+  "not_validated_edge": true
+}

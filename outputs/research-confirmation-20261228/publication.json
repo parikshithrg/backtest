@@ -1,0 +1,19 @@
+{
+  "schema": "READ_ONLY_RESEARCH_CONFIRMATION_PUBLICATION_V1",
+  "status": "COMPLETE_CONDITIONAL_RESEARCH",
+  "files": {
+    "results.html": "c5bf7caa5c8298128ee5c8e6ae6dfeb8d7ebb5aac42f143a7d8bd0b3f7c218dd",
+    "stock_scorecard.csv": "55c73757378833fd8d54b6d255edbd6f9b4bfda577bf889cf97849327867068b",
+    "stock_strategy_results.csv": "e1b9866b0770ea662b20e1d168edfb58e8e394ab4fe3615e49ff71640218593a",
+    "prior_candidate_followthrough.csv": "4f60f8ca55f8deb008b8d2826d436f2a6980dfe4f1f4c4d49521e24be559b007",
+    "chance_stock_chance.csv": "3d015a3812a5bf6ec7608f9dac407e3abd25fcf41f7ba6a06a5d647fd561359d",
+    "chance_calendar_support.json": "59468e514bef09747465c1d1024aab16a68914d7a8bf783cfb8025d26b4e3cac",
+    "costs_primary_stock_results.csv": "cad7f80868ce76b9afa28ab3782221e8843ea78dfd1fa58fa90a7166f098c1e2",
+    "costs_unresolved_claims.csv": "5c9f2d68c6e387107abeecd29954f187d40468d33e2f951580c14274658bd147",
+    "shared_portfolio_cases.csv": "46e38bc0d5e15ebb5e06a2a8321619b52577fe8249e64c6c08b892fddb190a2c",
+    "shared_stock_results.csv": "05e5214c68938bd14b4f1db5503d4a693dace6965448415c2c16b986814da76e",
+    "shared_unresolved_claims.csv": "4694451b2391866dacae5f515a233309a8aff46daddb5456ccda73b8519e35f4",
+    "one-page-report.pdf": "e94bf5f27d63d88231c7087f813b49bf9e50fae5288effe819153b00c1c7eef4",
+    "REPORT.md": "74bded80b8593bb478c1b346ce265d23a9f76e9333419ae0120c55b6e19fdf3d"
+  }
+}

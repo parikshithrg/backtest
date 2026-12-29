@@ -1,0 +1,17 @@
+{
+  "schema":"manual-rights-lifecycle-v1",
+  "initial_cash":"799", "parent_units":10, "parent_basis":"1201", "eligible_units":10,
+  "issue":{"event_id":"rights-example","parent":"TEST","entitlement":"TEST-RE","partly_paid":"TEST-PP","known_on":"2020-01-06","ex_on":"2020-01-08","rights_deliver_on":"2020-01-08","partly_paid_deliver_on":"2020-01-09","deadline":"2020-01-10","numerator":1,"denominator":5,"full_price":"60","initial_payment":"20"},
+  "calls":[{"id":"first","known_on":"2020-01-09","due_on":"2020-01-10","amount":"20"},{"id":"final","known_on":"2020-01-10","due_on":"2020-01-13","amount":"20"}],
+  "conversion":{"known_on":"2020-01-13","deliver_on":"2020-01-14"},
+  "staged_path":[
+    {"stage":"entitlement","on":"2020-01-08","cash":"799","reserved":"0","spendable":"799","parent_units":10,"rights_units":2,"partly_paid_units":0,"parent_mark":"110","rights_mark":"50","equity":"1999"},
+    {"stage":"subscription","on":"2020-01-09","cash":"759","reserved":"80","spendable":"679","parent_units":10,"rights_units":0,"partly_paid_units":2,"parent_mark":"110","partly_paid_mark":"70","equity":"1999"},
+    {"stage":"first_call","on":"2020-01-10","cash":"719","reserved":"40","spendable":"679","parent_units":10,"rights_units":0,"partly_paid_units":2,"parent_mark":"110","partly_paid_mark":"90","equity":"1999"},
+    {"stage":"final_call","on":"2020-01-13","cash":"679","reserved":"0","spendable":"679","parent_units":10,"rights_units":0,"partly_paid_units":2,"parent_mark":"110","partly_paid_mark":"110","equity":"1999"},
+    {"stage":"conversion","on":"2020-01-14","cash":"679","reserved":"0","spendable":"679","parent_units":12,"rights_units":0,"partly_paid_units":0,"parent_mark":"110","equity":"1999","parent_basis":"1321"}
+  ],
+  "lapse":{"on":"2020-01-10","cash":"799","parent_units":10,"rights_units":0,"parent_mark":"110","equity":"1899"},
+  "unknown_partly_paid_delivery":{"on":"2020-01-09","cash":"759","reserved":"80","pending_units":2,"equity":"1999"},
+  "insufficient_full_funding":{"cash":"50","initial_cost":"40","full_cost":"120","outcome":"reject_without_mutation"}
+}

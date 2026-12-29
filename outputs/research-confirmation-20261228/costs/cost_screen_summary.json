@@ -1,0 +1,92 @@
+[
+  {
+    "strategy": "BASELINE",
+    "book": "SHADOW",
+    "central_screen": 18,
+    "heavy_screen": 9,
+    "both_screen": 8,
+    "central_unresolved": 139,
+    "heavy_unresolved": 146
+  },
+  {
+    "strategy": "BASELINE",
+    "book": "SELECTED",
+    "central_screen": 0,
+    "heavy_screen": 0,
+    "both_screen": 0,
+    "central_unresolved": 2,
+    "heavy_unresolved": 2
+  },
+  {
+    "strategy": "MARKET",
+    "book": "SHADOW",
+    "central_screen": 15,
+    "heavy_screen": 2,
+    "both_screen": 2,
+    "central_unresolved": 131,
+    "heavy_unresolved": 138
+  },
+  {
+    "strategy": "MARKET",
+    "book": "SELECTED",
+    "central_screen": 0,
+    "heavy_screen": 0,
+    "both_screen": 0,
+    "central_unresolved": 1,
+    "heavy_unresolved": 1
+  },
+  {
+    "strategy": "SECTOR",
+    "book": "SHADOW",
+    "central_screen": 13,
+    "heavy_screen": 5,
+    "both_screen": 5,
+    "central_unresolved": 111,
+    "heavy_unresolved": 117
+  },
+  {
+    "strategy": "SECTOR",
+    "book": "SELECTED",
+    "central_screen": 0,
+    "heavy_screen": 0,
+    "both_screen": 0,
+    "central_unresolved": 0,
+    "heavy_unresolved": 0
+  },
+  {
+    "strategy": "BOTH",
+    "book": "SHADOW",
+    "central_screen": 3,
+    "heavy_screen": 1,
+    "both_screen": 1,
+    "central_unresolved": 105,
+    "heavy_unresolved": 111
+  },
+  {
+    "strategy": "BOTH",
+    "book": "SELECTED",
+    "central_screen": 0,
+    "heavy_screen": 0,
+    "both_screen": 0,
+    "central_unresolved": 0,
+    "heavy_unresolved": 0
+  },
+  {
+    "strategy": "RSI2_PULLBACK",
+    "book": "SHADOW",
+    "central_screen": 16,
+    "heavy_screen": 0,
+    "both_screen": 0,
+    "central_unresolved": 101,
+    "heavy_unresolved": 99
+  },
+  {
+    "strategy": "RSI2_PULLBACK",
+    "book": "SELECTED",
+    "central_screen": 3,
+    "heavy_screen": 0,
+    "both_screen": 0,
+    "central_unresolved": 0,
+    "heavy_unresolved": 0
+  }
+]

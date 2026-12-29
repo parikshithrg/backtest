@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "counts": {
+    "cases": 20,
+    "fills": 2738,
+    "trades": 1359,
+    "marks": 54420
+  },
+  "unresolved_claim_rows": 12,
+  "source_pins": 1004,
+  "scope": "INDEPENDENT_LEDGER_AND_MARK_RECONCILIATION_NOT_SECOND_FILL_ENGINE"
+}

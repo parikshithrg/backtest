@@ -1,0 +1,10 @@
+{
+  "universe": "NIFTY500",
+  "regime": "NIFTY50_SMA200",
+  "costs": [
+    "CENTRAL"
+  ],
+  "branches": [
+    "STOP_FIRST"
+  ]
+}

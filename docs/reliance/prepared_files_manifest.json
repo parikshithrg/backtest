@@ -1,0 +1,67 @@
+[
+  {
+    "file": "data/processed/RELIANCE/bhavcopy_crosschecks.csv",
+    "bytes": 1555,
+    "sha256": "34fd81c967a48e473591b50c80b4be4d83e10d8c4c0de05aebfa51efc6227cd3"
+  },
+  {
+    "file": "data/processed/RELIANCE/bonus_history.csv",
+    "bytes": 1560,
+    "sha256": "ed24e8501fc8ad7f2f00a0a0541d8ca3c2f6e3faeaac192d0bbfd57948e528fd"
+  },
+  {
+    "file": "data/processed/RELIANCE/company_capital_changes.csv",
+    "bytes": 22669,
+    "sha256": "f49b4ac8a378784368aa47cb2e38b9e4b8962d508461210362764dd2e60f659e"
+  },
+  {
+    "file": "data/processed/RELIANCE/company_dividends_by_financial_year.csv",
+    "bytes": 9299,
+    "sha256": "303d8ee69029cd0293bc3b0faf8f475fa710040b740ebad71891b2ec39f4f906"
+  },
+  {
+    "file": "data/processed/RELIANCE/daily_prices_nse.csv",
+    "bytes": 2579147,
+    "sha256": "91f1f6af9f353eeac2e27b068db20d695998df29ff85c834f0f1b6a27f17be98"
+  },
+  {
+    "file": "data/processed/RELIANCE/daily_prices_yahoo_comparison_only.csv",
+    "bytes": 2500962,
+    "sha256": "ae6a32a2c9f28c1cd5c30b90d34bb011fbd852b5e94ca3b79c6c7615b9afd139"
+  },
+  {
+    "file": "data/processed/RELIANCE/duplicate_rows_audit.csv",
+    "bytes": 297,
+    "sha256": "4fb38638c20daa053c64444acb63ef42a8264574e97a935481eaab1c6626db6d"
+  },
+  {
+    "file": "data/processed/RELIANCE/excluded_current_session.csv",
+    "bytes": 76,
+    "sha256": "59302d9ac0cb4ba0b210232cafd27c3ca11141b451ad5b03e40b38f5a723fe74"
+  },
+  {
+    "file": "data/processed/RELIANCE/major_reorganisations_and_rights.csv",
+    "bytes": 1055,
+    "sha256": "42bf638a1088963e32a3cc290709f9f3028ffe3a6b2d61b9cd3996d851ea7fda"
+  },
+  {
+    "file": "data/processed/RELIANCE/nse_corporate_actions.csv",
+    "bytes": 6748,
+    "sha256": "d278b8d3284357be0e4f153edff7818b46eabba32e89d21266ebf6f33331a57c"
+  },
+  {
+    "file": "data/processed/RELIANCE/previous_close_discrepancies.csv",
+    "bytes": 323,
+    "sha256": "17d26e24958f29d0d44be8e4864f409283c2a1705c372dd1b76d8f5d02967f3d"
+  },
+  {
+    "file": "data/processed/RELIANCE/weekday_absences_for_calendar_review.csv",
+    "bytes": 33114,
+    "sha256": "51814a6098c064c36bc3e2e173a848664f4fe32ddd5e0aeb75f28712c257e8b1"
+  },
+  {
+    "file": "data/processed/RELIANCE/yahoo_action_observations.csv",
+    "bytes": 7592,
+    "sha256": "b9046547b1a99369ff25af2f5e32b40dbe8f980385e4b04d4793bed799fd10d6"
+  }
+]

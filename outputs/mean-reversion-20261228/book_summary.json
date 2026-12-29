@@ -1,0 +1,24 @@
+{
+  "books": [
+    {
+      "book": "SHADOW",
+      "stocks_with_closed_trades": 483,
+      "complete_PF_gt1_min20": 16,
+      "unresolved_stocks": 101
+    },
+    {
+      "book": "SELECTED",
+      "stocks_with_closed_trades": 43,
+      "complete_PF_gt1_min20": 3,
+      "unresolved_stocks": 0
+    }
+  ],
+  "selected_before_2026": 21,
+  "selected_with_2026_closed_trades": 20,
+  "selected_with_2026_PF_gt1": 3,
+  "research_candidates": [
+    "AEGISLOG",
+    "MUTHOOTFIN",
+    "NEULANDLAB"
+  ]
+}

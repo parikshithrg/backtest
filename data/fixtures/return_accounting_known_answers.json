@@ -1,0 +1,613 @@
+{
+  "cases": [
+    {
+      "case": {
+        "dates": [
+          "2021-01-01",
+          "2022-01-01"
+        ],
+        "expected_days": 365,
+        "expected_gross": "1",
+        "expected_pair_returns": [
+          "0"
+        ],
+        "expected_units": "1",
+        "expected_variance": null,
+        "id": "flat_365",
+        "multipliers": [
+          "1"
+        ],
+        "prices": [
+          "100",
+          "100"
+        ]
+      },
+      "result": {
+        "annualized_volatility": null,
+        "arithmetic_mean_per_observed_pair": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "cagr_act_365_fixed": "0",
+        "calendar_days": 365,
+        "cumulative_gross": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "cumulative_return": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "final_units": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "pair_gross": [
+          {
+            "denominator": 1,
+            "numerator": 1
+          }
+        ],
+        "pair_returns": [
+          {
+            "denominator": 1,
+            "numerator": 0
+          }
+        ],
+        "sample_stdev_per_observed_pair": null,
+        "sample_variance_per_observed_pair": null
+      }
+    },
+    {
+      "case": {
+        "dates": [
+          "2021-01-01",
+          "2021-01-02",
+          "2022-01-01"
+        ],
+        "expected_days": 365,
+        "expected_gross": "1",
+        "expected_pair_returns": [
+          "1/10",
+          "-1/11"
+        ],
+        "expected_units": "1",
+        "expected_variance": "441/24200",
+        "id": "rise_fall_recovery",
+        "multipliers": [
+          "1",
+          "1"
+        ],
+        "prices": [
+          "100",
+          "110",
+          "100"
+        ]
+      },
+      "result": {
+        "annualized_volatility": null,
+        "arithmetic_mean_per_observed_pair": {
+          "denominator": 220,
+          "numerator": 1
+        },
+        "cagr_act_365_fixed": "0",
+        "calendar_days": 365,
+        "cumulative_gross": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "cumulative_return": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "final_units": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "pair_gross": [
+          {
+            "denominator": 10,
+            "numerator": 11
+          },
+          {
+            "denominator": 11,
+            "numerator": 10
+          }
+        ],
+        "pair_returns": [
+          {
+            "denominator": 10,
+            "numerator": 1
+          },
+          {
+            "denominator": 11,
+            "numerator": -1
+          }
+        ],
+        "sample_stdev_per_observed_pair": "0.13499311277197725465834301458365299840892322446779958880322852044456991839865567",
+        "sample_variance_per_observed_pair": {
+          "denominator": 24200,
+          "numerator": 441
+        }
+      }
+    },
+    {
+      "case": {
+        "dates": [
+          "2021-01-01",
+          "2022-01-01"
+        ],
+        "expected_days": 365,
+        "expected_gross": "1",
+        "expected_pair_returns": [
+          "0"
+        ],
+        "expected_units": "2",
+        "expected_variance": null,
+        "id": "bonus_price_halves",
+        "multipliers": [
+          "2"
+        ],
+        "prices": [
+          "100",
+          "50"
+        ]
+      },
+      "result": {
+        "annualized_volatility": null,
+        "arithmetic_mean_per_observed_pair": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "cagr_act_365_fixed": "0",
+        "calendar_days": 365,
+        "cumulative_gross": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "cumulative_return": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "final_units": {
+          "denominator": 1,
+          "numerator": 2
+        },
+        "pair_gross": [
+          {
+            "denominator": 1,
+            "numerator": 1
+          }
+        ],
+        "pair_returns": [
+          {
+            "denominator": 1,
+            "numerator": 0
+          }
+        ],
+        "sample_stdev_per_observed_pair": null,
+        "sample_variance_per_observed_pair": null
+      }
+    },
+    {
+      "case": {
+        "dates": [
+          "2021-01-01",
+          "2022-01-01"
+        ],
+        "expected_days": 365,
+        "expected_gross": "1",
+        "expected_pair_returns": [
+          "0"
+        ],
+        "expected_units": "1/10",
+        "expected_variance": null,
+        "id": "reverse_split",
+        "multipliers": [
+          "1/10"
+        ],
+        "prices": [
+          "10",
+          "100"
+        ]
+      },
+      "result": {
+        "annualized_volatility": null,
+        "arithmetic_mean_per_observed_pair": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "cagr_act_365_fixed": "0",
+        "calendar_days": 365,
+        "cumulative_gross": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "cumulative_return": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "final_units": {
+          "denominator": 10,
+          "numerator": 1
+        },
+        "pair_gross": [
+          {
+            "denominator": 1,
+            "numerator": 1
+          }
+        ],
+        "pair_returns": [
+          {
+            "denominator": 1,
+            "numerator": 0
+          }
+        ],
+        "sample_stdev_per_observed_pair": null,
+        "sample_variance_per_observed_pair": null
+      }
+    },
+    {
+      "case": {
+        "dates": [
+          "2021-01-01",
+          "2021-01-02",
+          "2021-01-03",
+          "2022-01-01"
+        ],
+        "expected_days": 365,
+        "expected_gross": "1",
+        "expected_pair_returns": [
+          "0",
+          "0",
+          "0"
+        ],
+        "expected_units": "4/5",
+        "expected_variance": "0",
+        "id": "compound_unit_events",
+        "multipliers": [
+          "2",
+          "4",
+          "1/10"
+        ],
+        "prices": [
+          "120",
+          "60",
+          "15",
+          "150"
+        ]
+      },
+      "result": {
+        "annualized_volatility": null,
+        "arithmetic_mean_per_observed_pair": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "cagr_act_365_fixed": "0",
+        "calendar_days": 365,
+        "cumulative_gross": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "cumulative_return": {
+          "denominator": 1,
+          "numerator": 0
+        },
+        "final_units": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "pair_gross": [
+          {
+            "denominator": 1,
+            "numerator": 1
+          },
+          {
+            "denominator": 1,
+            "numerator": 1
+          },
+          {
+            "denominator": 1,
+            "numerator": 1
+          }
+        ],
+        "pair_returns": [
+          {
+            "denominator": 1,
+            "numerator": 0
+          },
+          {
+            "denominator": 1,
+            "numerator": 0
+          },
+          {
+            "denominator": 1,
+            "numerator": 0
+          }
+        ],
+        "sample_stdev_per_observed_pair": "0",
+        "sample_variance_per_observed_pair": {
+          "denominator": 1,
+          "numerator": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "dates": [
+          "2021-01-01",
+          "2021-01-04",
+          "2021-01-11"
+        ],
+        "expected_days": 10,
+        "expected_gross": "11/10",
+        "expected_pair_returns": [
+          "1/20",
+          "1/21"
+        ],
+        "expected_units": "1",
+        "expected_variance": "1/352800",
+        "id": "irregular_three_and_seven_days",
+        "multipliers": [
+          "1",
+          "1"
+        ],
+        "prices": [
+          "100",
+          "105",
+          "110"
+        ]
+      },
+      "result": {
+        "annualized_volatility": null,
+        "arithmetic_mean_per_observed_pair": {
+          "denominator": 840,
+          "numerator": 41
+        },
+        "cagr_act_365_fixed": "31.421492863531956714326227496634096541683865934459356825638731225686381562575113",
+        "calendar_days": 10,
+        "cumulative_gross": {
+          "denominator": 10,
+          "numerator": 11
+        },
+        "cumulative_return": {
+          "denominator": 10,
+          "numerator": 1
+        },
+        "final_units": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "pair_gross": [
+          {
+            "denominator": 20,
+            "numerator": 21
+          },
+          {
+            "denominator": 21,
+            "numerator": 22
+          }
+        ],
+        "pair_returns": [
+          {
+            "denominator": 20,
+            "numerator": 1
+          },
+          {
+            "denominator": 21,
+            "numerator": 1
+          }
+        ],
+        "sample_stdev_per_observed_pair": "0.0016835875742536845819067722907258310459162760421154143728293806404651577124548893",
+        "sample_variance_per_observed_pair": {
+          "denominator": 352800,
+          "numerator": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "dates": [
+          "2020-01-01",
+          "2021-01-01"
+        ],
+        "expected_days": 366,
+        "expected_gross": "11/10",
+        "expected_pair_returns": [
+          "1/10"
+        ],
+        "expected_units": "1",
+        "expected_variance": null,
+        "id": "leap_year_366",
+        "multipliers": [
+          "1"
+        ],
+        "prices": [
+          "100",
+          "110"
+        ]
+      },
+      "result": {
+        "annualized_volatility": null,
+        "arithmetic_mean_per_observed_pair": {
+          "denominator": 10,
+          "numerator": 1
+        },
+        "cagr_act_365_fixed": "0.0997135859341412412872169203523870270705281842725206431598777686771600571621662",
+        "calendar_days": 366,
+        "cumulative_gross": {
+          "denominator": 10,
+          "numerator": 11
+        },
+        "cumulative_return": {
+          "denominator": 10,
+          "numerator": 1
+        },
+        "final_units": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "pair_gross": [
+          {
+            "denominator": 10,
+            "numerator": 11
+          }
+        ],
+        "pair_returns": [
+          {
+            "denominator": 10,
+            "numerator": 1
+          }
+        ],
+        "sample_stdev_per_observed_pair": null,
+        "sample_variance_per_observed_pair": null
+      }
+    },
+    {
+      "case": {
+        "dates": [
+          "2021-01-01",
+          "2022-01-01"
+        ],
+        "expected_days": 365,
+        "expected_gross": "4/5",
+        "expected_pair_returns": [
+          "-1/5"
+        ],
+        "expected_units": "1",
+        "expected_variance": null,
+        "id": "loss_365",
+        "multipliers": [
+          "1"
+        ],
+        "prices": [
+          "100",
+          "80"
+        ]
+      },
+      "result": {
+        "annualized_volatility": null,
+        "arithmetic_mean_per_observed_pair": {
+          "denominator": 5,
+          "numerator": -1
+        },
+        "cagr_act_365_fixed": "-0.2",
+        "calendar_days": 365,
+        "cumulative_gross": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "cumulative_return": {
+          "denominator": 5,
+          "numerator": -1
+        },
+        "final_units": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "pair_gross": [
+          {
+            "denominator": 5,
+            "numerator": 4
+          }
+        ],
+        "pair_returns": [
+          {
+            "denominator": 5,
+            "numerator": -1
+          }
+        ],
+        "sample_stdev_per_observed_pair": null,
+        "sample_variance_per_observed_pair": null
+      }
+    },
+    {
+      "case": {
+        "dates": [
+          "2021-01-01",
+          "2021-01-02",
+          "2021-01-03",
+          "2022-01-01"
+        ],
+        "expected_days": 365,
+        "expected_gross": "1089/1000",
+        "expected_pair_returns": [
+          "1/10",
+          "-1/10",
+          "1/10"
+        ],
+        "expected_units": "1",
+        "expected_variance": "1/75",
+        "id": "three_return_variance",
+        "multipliers": [
+          "1",
+          "1",
+          "1"
+        ],
+        "prices": [
+          "100",
+          "110",
+          "99",
+          "108.9"
+        ]
+      },
+      "result": {
+        "annualized_volatility": null,
+        "arithmetic_mean_per_observed_pair": {
+          "denominator": 30,
+          "numerator": 1
+        },
+        "cagr_act_365_fixed": "0.089",
+        "calendar_days": 365,
+        "cumulative_gross": {
+          "denominator": 1000,
+          "numerator": 1089
+        },
+        "cumulative_return": {
+          "denominator": 1000,
+          "numerator": 89
+        },
+        "final_units": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "pair_gross": [
+          {
+            "denominator": 10,
+            "numerator": 11
+          },
+          {
+            "denominator": 10,
+            "numerator": 9
+          },
+          {
+            "denominator": 10,
+            "numerator": 11
+          }
+        ],
+        "pair_returns": [
+          {
+            "denominator": 10,
+            "numerator": 1
+          },
+          {
+            "denominator": 10,
+            "numerator": -1
+          },
+          {
+            "denominator": 10,
+            "numerator": 1
+          }
+        ],
+        "sample_stdev_per_observed_pair": "0.11547005383792515290182975610039149112952035025402537520372046529679553446058667",
+        "sample_variance_per_observed_pair": {
+          "denominator": 75,
+          "numerator": 1
+        }
+      }
+    }
+  ],
+  "oracle_script_sha256": "455e0b74e299e432b0d52470df3785248e126e1f3c8bc6cd67a2ac14de25fd27",
+  "origin": "Independent oracle; synthetic only; no actual stock results",
+  "schema": "return-accounting-known-answers-v1"
+}

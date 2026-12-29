@@ -1,0 +1,160 @@
+{
+  "scope": "IMPLEMENTATION_AND_RESTORE_DIAGNOSTICS_NOT_STRATEGY_OPTIMISATION",
+  "original_input_replay": [
+    {
+      "engine": "intraday",
+      "shared": false,
+      "source_job_id": "16685c2fae46ed70cff7a79ef9e906dd39805950d56cb86eccbac68bceecdd37",
+      "fresh_job_id": "5a341902e6985d86888ad3e2e2fd26d88155e00d5f2662e2dc7e55da4679499b",
+      "backend_run_id": "a6f5b1421c6bf6e8177cd998b5bd2fde444c3e71306712108e58ff79ef4bdfbe",
+      "tasks": 8,
+      "state": "COMPLETE_WITH_FLAGS",
+      "rows": 48,
+      "detail_files_compared": 24,
+      "metric_and_full_detail_parity": true,
+      "quality_summary": {
+        "backend_state": "COMPLETE_WITH_UNRESOLVED",
+        "flagged_result_rows": 48,
+        "unresolved_paths": 12,
+        "warnings": [
+          "CURRENT_MEMBERSHIP_RETROSPECTIVE",
+          "HISTORICAL_INTRADAY_ELIGIBILITY_AND_SHORTABILITY_REVIEW",
+          "NATIVE_PROVIDER_ADJUSTMENTS_NOT_CERTIFIED_RAW_EXECUTION",
+          "SAME_DAY_OHL_BASIS_AND_SESSION_COMPLETENESS_FILTERS_ARE_RETROSPECTIVE_SELECTION",
+          "CANDLE_FILL_FEASIBILITY_OBSERVED_EX_POST",
+          "CURRENT_TARIFF_ANCHOR_NOT_HISTORICAL_FEE_RECONSTRUCTION",
+          "FIXED_TICK_SLIPPAGE_CAPACITY_AND_EXIT_LIQUIDITY_MODEL_ASSUMPTIONS"
+        ]
+      }
+    },
+    {
+      "engine": "delivery",
+      "shared": false,
+      "source_job_id": "7cd63a0f974a7670edb5a3e71f582c4d78ff274061bc155c752947f0bbdea91b",
+      "fresh_job_id": "dceab6ac381925c55e1e18376fe848291e7f5bb75e5d84cc2d1ddb8b20bf4a54",
+      "backend_run_id": "56f86a1d9e7f76437886b791e1791a4921cbad389f4575acff1cf8bfbed60af7",
+      "tasks": 8,
+      "state": "COMPLETE_WITH_FLAGS",
+      "rows": 9,
+      "detail_files_compared": 8,
+      "metric_and_full_detail_parity": true,
+      "quality_summary": {
+        "backend_state": "COMPLETE_WITH_EXCLUSIONS",
+        "flagged_result_rows": 9,
+        "unresolved_paths": 0,
+        "warnings": [
+          "Exploratory available-data study; historical economic/execution certification is incomplete.",
+          "Current-constituent membership is retrospective; no fresh out-of-sample claim.",
+          "Costs, source-clock settlement, sellability and capacity are model assumptions.",
+          "Kite adjusted daily closes drive signals only; NSE raw OHLCV drives sizing, fills and fees. Exact-session intersection windows reset indicators. Provider retrospective adjustments and cross-provider identity remain REVIEW; this is not point-in-time certified.",
+          "Capital is separate per stock episode; results are not one shared-capital portfolio. max_positions and priority apply only to SHARED mode."
+        ]
+      }
+    },
+    {
+      "engine": "delivery",
+      "shared": true,
+      "source_job_id": "ed51cb2a70ac4d3e8054f12ab27577b44872cdbcd7d7c2f93d6e685434435390",
+      "fresh_job_id": "ed51cb2a70ac4d3e8054f12ab27577b44872cdbcd7d7c2f93d6e685434435390",
+      "backend_run_id": "74c258e0106710bdb2e88171e8025f226bd60557908eb8e76c2bcd4731c73ba5",
+      "tasks": 1,
+      "state": "COMPLETE_WITH_FLAGS",
+      "rows": 3,
+      "detail_files_compared": 1,
+      "metric_and_full_detail_parity": true,
+      "quality_summary": {
+        "backend_state": "COMPLETE",
+        "flagged_result_rows": 3,
+        "unresolved_paths": 0,
+        "warnings": [
+          "Exploratory available-data study; historical economic/execution certification is incomplete.",
+          "Current-constituent membership is retrospective; no fresh out-of-sample claim.",
+          "Costs, source-clock settlement, sellability and capacity are model assumptions.",
+          "Kite adjusted daily closes drive signals only; NSE raw OHLCV drives sizing, fills and fees. Exact-session intersection windows reset indicators. Provider retrospective adjustments and cross-provider identity remain REVIEW; this is not point-in-time certified.",
+          "Shared cash never resets at unsupported episode boundaries; held unresolved claims lock capital and slots at last-valid reference marks.",
+          "Shared-capital scenarios execute synchronously; the workers setting parallelizes independent-stock batches only."
+        ]
+      }
+    }
+  ],
+  "restored_input_replay": [
+    {
+      "engine": "intraday",
+      "shared": false,
+      "source_job_id": "16685c2fae46ed70cff7a79ef9e906dd39805950d56cb86eccbac68bceecdd37",
+      "fresh_job_id": "a6ad58dae0f59b91f5cf0929815fd7f41467cd50afc859ecdf5214ace067da2b",
+      "backend_run_id": "153cdb2a5234b2385d46f90fc9c79ec009ff2e8d2851781379fa43d5607aae11",
+      "tasks": 8,
+      "state": "COMPLETE_WITH_FLAGS",
+      "rows": 48,
+      "detail_files_compared": 24,
+      "metric_and_full_detail_parity": true,
+      "quality_summary": {
+        "backend_state": "COMPLETE_WITH_UNRESOLVED",
+        "flagged_result_rows": 48,
+        "unresolved_paths": 12,
+        "warnings": [
+          "CURRENT_MEMBERSHIP_RETROSPECTIVE",
+          "HISTORICAL_INTRADAY_ELIGIBILITY_AND_SHORTABILITY_REVIEW",
+          "NATIVE_PROVIDER_ADJUSTMENTS_NOT_CERTIFIED_RAW_EXECUTION",
+          "SAME_DAY_OHL_BASIS_AND_SESSION_COMPLETENESS_FILTERS_ARE_RETROSPECTIVE_SELECTION",
+          "CANDLE_FILL_FEASIBILITY_OBSERVED_EX_POST",
+          "CURRENT_TARIFF_ANCHOR_NOT_HISTORICAL_FEE_RECONSTRUCTION",
+          "FIXED_TICK_SLIPPAGE_CAPACITY_AND_EXIT_LIQUIDITY_MODEL_ASSUMPTIONS"
+        ]
+      }
+    },
+    {
+      "engine": "delivery",
+      "shared": false,
+      "source_job_id": "7cd63a0f974a7670edb5a3e71f582c4d78ff274061bc155c752947f0bbdea91b",
+      "fresh_job_id": "0618a1dbbfa4ddad2f36b75a414d03891bbf5ca85d6cfa47a589d505d71e7b7f",
+      "backend_run_id": "3ee60fd4418b27e07f9da69f6559b1caaefe6423e3f87b16d805cb45d75f253f",
+      "tasks": 8,
+      "state": "COMPLETE_WITH_FLAGS",
+      "rows": 9,
+      "detail_files_compared": 8,
+      "metric_and_full_detail_parity": true,
+      "quality_summary": {
+        "backend_state": "COMPLETE_WITH_EXCLUSIONS",
+        "flagged_result_rows": 9,
+        "unresolved_paths": 0,
+        "warnings": [
+          "Exploratory available-data study; historical economic/execution certification is incomplete.",
+          "Current-constituent membership is retrospective; no fresh out-of-sample claim.",
+          "Costs, source-clock settlement, sellability and capacity are model assumptions.",
+          "Kite adjusted daily closes drive signals only; NSE raw OHLCV drives sizing, fills and fees. Exact-session intersection windows reset indicators. Provider retrospective adjustments and cross-provider identity remain REVIEW; this is not point-in-time certified.",
+          "Capital is separate per stock episode; results are not one shared-capital portfolio. max_positions and priority apply only to SHARED mode."
+        ]
+      }
+    },
+    {
+      "engine": "delivery",
+      "shared": true,
+      "source_job_id": "ed51cb2a70ac4d3e8054f12ab27577b44872cdbcd7d7c2f93d6e685434435390",
+      "fresh_job_id": "bf00b89e7900a3df26507c68f22bbdae8cbbf290c6ed6207e61528d00362e03a",
+      "backend_run_id": "bf5734f5c34f50c3ac251d1d2e686d98e2ef3d10928f1f9e0906a7e0d9c3f71e",
+      "tasks": 1,
+      "state": "COMPLETE_WITH_FLAGS",
+      "rows": 3,
+      "detail_files_compared": 1,
+      "metric_and_full_detail_parity": true,
+      "quality_summary": {
+        "backend_state": "COMPLETE",
+        "flagged_result_rows": 3,
+        "unresolved_paths": 0,
+        "warnings": [
+          "Exploratory available-data study; historical economic/execution certification is incomplete.",
+          "Current-constituent membership is retrospective; no fresh out-of-sample claim.",
+          "Costs, source-clock settlement, sellability and capacity are model assumptions.",
+          "Kite adjusted daily closes drive signals only; NSE raw OHLCV drives sizing, fills and fees. Exact-session intersection windows reset indicators. Provider retrospective adjustments and cross-provider identity remain REVIEW; this is not point-in-time certified.",
+          "Shared cash never resets at unsupported episode boundaries; held unresolved claims lock capital and slots at last-valid reference marks.",
+          "Shared-capital scenarios execute synchronously; the workers setting parallelizes independent-stock batches only."
+        ]
+      }
+    }
+  ],
+  "retained_setup_attempt": "replay_setup_attempt1: submission setup failed before any stock computation; one queued record retained separately, never started",
+  "lifecycle_harness_attempt": "lifecycle_check_attempt1.log: check used wrong response field; finally restored components; accepted rerun passed",
+  "production_jobs_modified": false
+}

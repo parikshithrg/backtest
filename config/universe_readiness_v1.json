@@ -1,0 +1,64 @@
+{
+  "schema": "universe-readiness-policy-v1",
+  "policy_version": "1.2",
+  "scope": "Current collected NIFTY 500 ordinary NSE equities; historical membership not implied",
+  "workers": 4,
+  "network_requests": 0,
+  "price_history": "working_observations_from_2000_or_later_first_observation_with_explicit_verified_windows",
+  "shared_checks": [
+    "frozen_snapshot_integrity",
+    "unique_source_hashes",
+    "calendar_registry_integrity",
+    "universe_membership_snapshot"
+  ],
+  "stock_checks": [
+    "source_versions_and_conflicts",
+    "dated_security_identity",
+    "calendar_gaps_and_coverage",
+    "ohlcv_and_units",
+    "corporate_actions_and_adjustment_basis",
+    "verified_usable_windows"
+  ],
+  "future_result_states": [
+    "PASS",
+    "REVIEW",
+    "BLOCKED",
+    "NOT_RUN"
+  ],
+  "unknown_is_pass": false,
+  "automatic_price_repairs": false,
+  "cross_exchange_splicing": false,
+  "legacy_security_splicing": false,
+  "strategy_or_profitability_checks": false,
+  "cache_key_dependencies": [
+    "per_stock_observation_manifest",
+    "source_content_hashes",
+    "identity_evidence_hashes",
+    "calendar_evidence_hashes",
+    "corporate_action_evidence_hashes",
+    "audit_policy_hash",
+    "audit_code_version",
+    "metadata_annotation_hashes"
+  ],
+  "result_columns": [
+    "symbol",
+    "observed_from",
+    "observed_to",
+    "sessions",
+    "verified_window_from",
+    "verified_window_to",
+    "unresolved_gaps",
+    "ohlcv_flags",
+    "source_conflicts",
+    "identity_state",
+    "actions_state",
+    "adjustment_basis",
+    "audit_state",
+    "blocker_codes",
+    "snapshot_id",
+    "policy_hash",
+    "evidence_links"
+  ],
+  "execution_admission": "Separate subsequent engine/accounting validation; an audit PASS alone never admits execution",
+  "stock_start": "2000-01-01"
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "FOUR_ARM_TREND_EARLIER_SELECTION_V1",
+  "trial_id": "SMA20_50_MARKET_SECTOR_PROXY_FOUR_ARM_V1",
+  "frozen_before_this_experiment_outcomes": true,
+  "already_viewed_historical_data": true,
+  "pristine_oos": false,
+  "parameter_search": false,
+  "primary_unit": "INDIVIDUAL_STOCK",
+  "dataset_selector": "data/daily_delivery/latest.json",
+  "industry_snapshot": "outputs/universe-readiness-20261215/snapshot/stocks.json",
+  "industry_basis": "CURRENT_RETROSPECTIVE_LABELS_NOT_DATED_SECTOR_MEMBERSHIP",
+  "sector_indices_available": false,
+  "sector_proxy": {
+    "return_window": 20,
+    "clock": "EXACT_NIFTY50_OBSERVED_SESSION_ENDPOINTS_WITHIN_SAME_STOCK_EPISODE",
+    "weighting": "EQUAL_WEIGHT_CURRENT_AVAILABLE_PEERS_EXCLUDING_TARGET_STOCK",
+    "minimum_peers": 3,
+    "minimum_fraction_of_current_mapped_peers": "0.25",
+    "leadership": "PEER_MEAN_RETURN_STRICTLY_POSITIVE_AND_STRICTLY_ABOVE_NIFTY50_RETURN",
+    "no_forward_fill": true,
+    "precision": 48
+  },
+  "market": "PREVIOUS_COMPLETED_NIFTY50_CLOSE_STRICTLY_ABOVE_SMA200",
+  "common_coverage": "ALL_FOUR_ARMS_REQUIRE_KNOWN_MARKET_STATE_AND_KNOWN_SECTOR_PROXY_AT_PREVIOUS_STOCK_CLOSE",
+  "arms": {
+    "BASELINE": "COMMON_COVERAGE_ONLY",
+    "MARKET": "COMMON_COVERAGE_AND_MARKET_BULLISH",
+    "SECTOR": "COMMON_COVERAGE_AND_SECTOR_LEADING",
+    "BOTH": "COMMON_COVERAGE_AND_BOTH"
+  },
+  "unfiltered_reference": "EXISTING_SAVED_DAILY_UNFILTERED_RUN_NOT_FIFTH_TEST_ARM",
+  "config": {
+    "strategy": "SMA_CROSSOVER",
+    "mode": "INDEPENDENT",
+    "start": "2000-01-01",
+    "end": "2026-12-24",
+    "fast": 20,
+    "slow": 50,
+    "initial_cash": "100000",
+    "allocation_notional": "25000",
+    "stop_fraction": "0.05",
+    "target_fraction": "0.10",
+    "regime": "NONE",
+    "costs": [
+      "CENTRAL"
+    ],
+    "branches": [
+      "STOP_FIRST"
+    ]
+  },
+  "execution": "UNCHANGED_PRODUCT_INDEPENDENT_SIMULATE_AND_RUNTIME_RULES",
+  "paths": "NATIVE_PRIMARY_ALL_EXISTING_ALTERNATIVE_LOW_PATHS_RETAINED_SEPARATELY",
+  "selection": {
+    "first_year": 2016,
+    "last_year": 2026,
+    "reselect": "JAN1_ANNUALLY",
+    "training": "EXPANDING_CLOSED_TRADES_ENTERED_AND_EXITED_STRICTLY_BEFORE_JAN1_FROM_SAME_ARM_SHADOW_BOOK",
+    "minimum_closed_trades": 20,
+    "pf": "STRICTLY_GT1",
+    "exclude_known_prior_unresolved_episode_positions": true,
+    "no_rank_cap": true,
+    "insufficient_sample": "NOT_SELECTED_NOT_PROOF_OF_FAILURE",
+    "policy_book": "ACTUALLY_RESIMULATE_SELECTED_ENTRY_POLICY_NOT_POST_FILTER_SAVED_TRADES",
+    "previous_positions": "EXITS_UNCHANGED_NO_FORCED_EXIT_ON_DESELECTION",
+    "capital": "INDEPENDENT_EPISODE_ACCOUNTS_NOT_SHARED_CAPITAL",
+    "later_periods_not_fresh_oos": true
+  },
+  "prospective_observation": "INACTIVE_NOT_STARTED",
+  "live_orders": false
+}

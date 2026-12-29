@@ -1,0 +1,6 @@
+{
+ "schema":"known-source-issues-v1",
+ "issues":[{"exchange":"NSE","symbol":"RELIANCE","session":"2017-07-10","fields":["low"],
+ "status":"unresolved","observations":{"history_and_press":"1489.10","legacy_bhavcopy":"1412.00"},
+ "evidence":"docs/reliance/EVENT_ADMISSION_REPORT.md; outputs/reliance-followup-2026-11-23/publication_conflicts.json"}]
+}

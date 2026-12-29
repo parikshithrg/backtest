@@ -1,0 +1,8 @@
+{
+  "runner_id": "data-probe",
+  "min_bars": 2,
+  "required_fields": ["close"],
+  "required_capabilities": ["daily_ohlcv"],
+  "reject_warning_codes": [],
+  "kind": "research_inputs"
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "AVAILABLE_DATA_EXPLORATORY_BASELINE_V1",
+  "trial_id": "UNIVERSE_SMA20_50_25K_SL5_TP10_AVAILABLE_V1",
+  "frozen_before_strategy_outcomes": true,
+  "scope": "ALL_500_FROZEN_CURRENT_UNIVERSE_LABELS",
+  "strategy": "UNCHANGED_SMA20_50_SL5_TP10_BASELINE",
+  "initial_cash_per_independent_episode": "100000",
+  "entry_budget": "25000",
+  "stop_fraction": "0.05",
+  "target_fraction": "0.10",
+  "market_regime_filter": false,
+  "parameter_search": false,
+  "start": "2000-01-01",
+  "end": "2026-11-30",
+  "source": "FROZEN_NATIVE_UNADJUSTED_NSE_WAREHOUSE",
+  "universe_limitation": "CURRENT_MEMBERS_RETROSPECTIVE_SURVIVORSHIP_BIAS",
+  "input_policy": {
+    "blank_isin": "RETAIN_WITH_IDENTITY_UNCERTAINTY_FLAG",
+    "invalid_ohlc_or_nonpositive_nonwhole_volume": "BARRIER_NO_POSITION_CARRIED_ACROSS",
+    "conflicting_source_versions": "BARRIER_NO_PREFERRED_PRICE_SELECTION",
+    "known_integer_bonus_split": "SOURCE_DECLARED_RATIO_ON_EXDATE_OR_NEXT_OBSERVED_SESSION_WITH_TIMING_UNCERTAINTY",
+    "complex_fractional_or_unresolved_unit_events": "BARRIER_NO_POSITION_CARRIED_ACROSS",
+    "cash_dividends": "EXCLUDED_AS_IN_ORIGINAL_BASELINE_NOT_TOTAL_RETURN",
+    "unsupported_trusts": "VISIBLE_EXCLUSION_FROM_COMPANY_EQUITY_BASELINE",
+    "episodes": "ALL_VALID_SEGMENTS_AT_LEAST_52_OBSERVATIONS_INDEPENDENT_100000_CASH_NOT_STITCHED",
+    "missing_calendar_or_primary_claim_evidence": "FLAG_NOT_AN_EXPLORATORY_ADMISSION_BLOCK",
+    "known_reliance_low_dispute": "NATIVE_AND_DECLARED_ALTERNATE_COMPLETE_PATHS"
+  },
+  "cost_policy": {
+    "scenarios": [
+      "LIGHT",
+      "CENTRAL",
+      "HEAVY"
+    ],
+    "intrabar_paths": [
+      "STOP_FIRST",
+      "TARGET_FIRST"
+    ],
+    "tax_equivalent_model_rate_before_2012_07_01": "0.00125",
+    "tax_equivalent_model_rate_from_2012_07_01": "0.001",
+    "outside_2007_2019": "EXPLICIT_MODEL_EXTRAPOLATION_NOT_VERIFIED_HISTORICAL_CHARGES",
+    "reserves_slippage_capacity_cash_delays": "UNCHANGED_BASELINE"
+  },
+  "reporting": {
+    "primary": "CENTRAL_STOP_FIRST_NATIVE",
+    "all_cost_and_intrabar_paths_required": true,
+    "stock_profit_factor": "POOLED_CLOSED_TRADE_GAINS_DIVIDED_BY_ABSOLUTE_LOSSES_ACROSS_INDEPENDENT_EPISODES",
+    "account_return": "NEVER_LABEL_SUMMED_INDEPENDENT_ACCOUNTS_AS_ONE_SHARED_CAPITAL_PORTFOLIO",
+    "open_positions": "MARK_AT_LAST_RAW_CLOSE_NO_FORCED_LIQUIDATION_NO_ASSUMED_FINAL_EXIT_FEES",
+    "annual_periods": "BY_TRADE_EXIT_DATE_DESCRIPTIVE_NOT_FRESH_OUT_OF_SAMPLE",
+    "statistical_edge_established": false,
+    "historical_certification": false,
+    "live_orders": false
+  },
+  "implementation_revision": "V3_SOURCE_ABBREVIATION_AND_NONCASH_SECURITY_CLAIM_CORRECTIONS_UNCHANGED_STRATEGY",
+  "preserved_initial_run": "outputs/exploratory-universe-20261222",
+  "revision_reason": "Source-only parsing: recognize Bon/unambiguous Spl and quarantine scheme/bonus-debenture/NCRPS claims rather than multiplying equity shares. No price-based adjustments, strategy changes or outcome filtering.",
+  "preserved_intermediate_run": "outputs/exploratory-universe-20261222-v2"
+}

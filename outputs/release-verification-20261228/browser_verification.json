@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "site_reloaded_after_cold_restart": true,
+  "results_primary_counts": {
+    "stocks": 500,
+    "complete_conditional": 453,
+    "unresolved": 41,
+    "excluded": 6
+  },
+  "dashboard_published_experiments": 4,
+  "dashboard_qualification": "Conditional / Uncertified / Inactive prospective observation",
+  "navigation_checked": [
+    "results",
+    "dashboard",
+    "library",
+    "validation",
+    "study_lab",
+    "run_history",
+    "collection"
+  ],
+  "console_errors_observed": [],
+  "collection_http": {
+    "status": "PASS",
+    "seconds": 7.764,
+    "series": 1476,
+    "working_observations": 4338705
+  },
+  "notes": [
+    "All seven pages were checked; the collection table finished loading.",
+    "Legacy warehouse references and the frozen 500-stock backtest universe are separate scopes.",
+    "No new simulation submitted from browser in this release; prior cancel/resume UI trial preserved."
+  ],
+  "collection_visual": {
+    "loaded_constituents": 500,
+    "official_reference_records": 501,
+    "commodity_series": 45,
+    "forex_series": 6,
+    "source_payloads": 18361,
+    "status": "Stored \u00b7 coverage review"
+  }
+}

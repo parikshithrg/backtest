@@ -1,0 +1,17 @@
+# Causal input policy v1 — 19 December 2026
+
+Declare before calculation. Scope: RELIANCE's already frozen 2007–2019 CLOSE-only window. Prepare inputs, not indicators, trading signals or execution. The fixed stock/window is retrospective methodological scope, not point-in-time NIFTY500 membership or a performance-selected trading sample.
+
+**Decision boundary:** before the next source-observed session's open, represented by its date and phase. Only observations with a strictly earlier session date may enter. No fabricated intraday decision timestamp, opening quote, extra final-date decision or complete-session calendar is implied. This extends the existing simulation convention; it does not change its execution/calendar requirements.
+
+**Price transform:** forward eligible-unit CLOSE index, raw CLOSE multiplied by cumulative documented eligible-unit factors effective on or before that source bar. Never back-adjust earlier stored features using future events. The index excludes cash distributions and is not an executable quote. Preserve raw closes separately. All event terms affecting its basis are dependencies of that feature.
+
+**Warm-up:** explicitly50observed historical bars for this mechanics audit, not a strategy or optimized lookback. Every dependency in the trailing window must precede the decision date. No padding, forward filling, deletion of weekends or calendar-day substitution. No moving average or selection signal is calculated. Other lookbacks must be declared by the later study.
+
+**Strict evidence lane:** availability evidence must identify the exact source version for a price, or exact action terms fingerprint for an event, with a source-bound historically verified known-on date. Known-on must precede the decision date; date-only evidence from the decision date is insufficient before the open. A price cannot be known before its observation date; an event can be announced before its ex-date. Every required trailing price and prior applied unit event needs evidence. Null/unknown knowledge remains REVIEW. A current retrieval timestamp, ex-date, fiscal/allotment date or retrospectively described announcement is not silently promoted into historical publication proof. Authentication of evidence source bytes is the integration layer's responsibility.
+
+**Conditional model lane:** explicitly assume the captured CLOSE version was available by the next observed session, without an unknown historical correction; assume captured bonus terms were known by their ex-date. These assumptions permit prefix-safe mechanical preparation but do not certify historical information. A documented conflicting/late availability fact blocks the conditional row too. Label every model result CONDITIONAL, never historical-availability certified.
+
+**Leakage checks:** future price changes/appends and future unit events must leave earlier decision records unchanged; a signal input never uses its decision-date CLOSE; late or same-day publication cannot enter the strict lane; unit terms apply once on the effective source bar; warm-up uses observed counts across gaps. Binding metadata/report hashes may change when the whole dataset changes, while historical feature rows must not.
+
+Keep the unresolved2008calendar-authority question,2017LOWconflict and blankISINs. Strict price/action publication and revision-history evidence remain unresolved where absent. No strategy, fills, costs or historical-universe release is authorized by this contract.

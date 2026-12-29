@@ -1,0 +1,28 @@
+{
+  "trial_id": "SMA20_50_MARKET_SECTOR_PROXY_FOUR_ARM_V1",
+  "parameter_search": false,
+  "arms": {
+    "BASELINE": "COMMON_COVERAGE_ONLY",
+    "BOTH": "COMMON_COVERAGE_AND_BOTH",
+    "MARKET": "COMMON_COVERAGE_AND_MARKET_BULLISH",
+    "SECTOR": "COMMON_COVERAGE_AND_SECTOR_LEADING"
+  },
+  "attempts": [
+    {
+      "path": "outputs/four-arm-trend-20261228-attempt1",
+      "manifest_sha256": "a3c617f37309b74d7fa93f473567397984dccf96ce7123cb38cc28dd21540322",
+      "state": "FAILED_BEFORE_PUBLICATION",
+      "reason": "JSON Decimal conversion in metric output; no strategy adjustment",
+      "original_module_saved": "input_capsule/four_arm_trend.py"
+    },
+    {
+      "path": "outputs/four-arm-trend-20261228",
+      "manifest_sha256": "50d429de60991581b8af9933b55af64e5a9f268a2aaad0dcdc68edf58d260379",
+      "state": "COMPLETE_CONDITIONAL_RESEARCH",
+      "independent_verification": "PASS"
+    }
+  ],
+  "earlier_only_selection": "FROZEN20TRADES_PF_GT1_NO_PRIOR_KNOWN_BOUNDARY_CLAIM",
+  "historical_data_already_viewed": true,
+  "prospective_observation_active": false
+}

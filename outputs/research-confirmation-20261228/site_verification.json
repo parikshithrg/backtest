@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "checks": {
+    "results.html": {
+      "status": 200,
+      "bytes": 401158,
+      "content_type": "text/html; charset=utf-8"
+    },
+    "stock_scorecard.csv": {
+      "status": 200,
+      "bytes": 2648980,
+      "content_type": "text/csv; charset=utf-8"
+    },
+    "stock_strategy_results.csv": {
+      "status": 200,
+      "bytes": 2684935,
+      "content_type": "text/csv; charset=utf-8"
+    },
+    "one-page-report.pdf": {
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 46080
+    },
+    "REPORT.md": {
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 4095
+    },
+    "/research/four-arm-trend": 200,
+    "/research/mean-reversion": 200,
+    "/?view=results": 200,
+    "/api/results/catalog": 200,
+    "unpublished_blocked": 400,
+    "chance_calendar_support.json": {
+      "status": 200,
+      "bytes": 1081400,
+      "content_type": "text/plain; charset=utf-8"
+    }
+  }
+}

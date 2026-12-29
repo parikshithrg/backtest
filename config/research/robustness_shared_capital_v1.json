@@ -1,0 +1,80 @@
+{
+  "schema": "STOCK_ROBUSTNESS_SHARED_CAPITAL_V1",
+  "trial_id": "FIXED_SMA_REGIME_STOCK_STABILITY_SHARED_CAPITAL_V1",
+  "frozen_before_new_outcomes": true,
+  "source_release": "outputs/regime-comparison-20261222",
+  "baseline_packets": "outputs/exploratory-universe-20261222-v3/inputs",
+  "strategy_parameters_changed": false,
+  "parameter_search": false,
+  "primary_reporting_unit": "INDIVIDUAL_STOCK",
+  "robustness": {
+    "arms": [
+      "control",
+      "filtered"
+    ],
+    "costs": [
+      "LIGHT",
+      "CENTRAL",
+      "HEAVY"
+    ],
+    "intrabar_branches": [
+      "STOP_FIRST",
+      "TARGET_FIRST"
+    ],
+    "periods": [
+      "2000-01-01/2015-12-31",
+      "2016-01-01/2019-12-31",
+      "2020-01-01/2026-11-30"
+    ],
+    "period_trade_inclusion": "ENTRY_AND_EXIT_INSIDE_BUCKET",
+    "flags_separately_reported": [
+      "ALL_COSTS_PF_GT1",
+      "BOTH_LATER_PERIODS_PF_GT1",
+      "EACH_LATER_PERIOD_AT_LEAST20_TRADES",
+      "YEAR_CLUSTER_INTERVAL_LOWER_PF_GT1"
+    ],
+    "bootstrap": {
+      "cluster": "CALENDAR_YEAR_GROUPS_OF_EXIT_DATED_CLOSED_TRADES",
+      "replications": 500,
+      "fixed_seed": "SHA256(FIXED_STOCK_YEAR_CLUSTER_V1|symbol|arm)_FIRST8BYTES",
+      "include_zero_trade_observed_years": true,
+      "interval": "POINTWISE_DESCRIPTIVE_95_PERCENT_NOT_SIMULTANEOUS_CONFIDENCE_OR_FUTURE_EDGE_PROOF",
+      "no_loss_and_undefined_replications": "REPORTED_SEPARATELY_NOT_REPLACED_WITH_FINITE_ZERO",
+      "limitations": "WITHIN_YEAR_DEPENDENCE_RETAINED_MULTIYEAR_DEPENDENCE_AND_CROSS_STOCK_SELECTION_NOT_FULLY_MODELED"
+    }
+  },
+  "selection_stability": {
+    "rule": "INDIVIDUAL_PF_GT1_AND_AT_LEAST20_CLOSED_TRADES",
+    "annual_dates": "JAN1_2016_THROUGH_2026",
+    "training": "EXPANDING_TRADES_ENTERED_AND_EXITED_BEFORE_SELECTION_DATE",
+    "later_results": "SEPARATE_ANNUAL_FOLLOWTHROUGH_NO_FUTURE_OUTCOME_SELECTION",
+    "full_history49_list": "DESCRIPTIVE_ONLY_NOT_USED_FOR_RETROSPECTIVE_PORTFOLIO_ADMISSION"
+  },
+  "shared_capital": {
+    "evaluation_from": "2016-01-01",
+    "evaluation_through": "2026-11-30",
+    "initial_total_cash": "100000",
+    "entry_budget": "25000",
+    "maximum_economic_positions_including_frozen_claims": 4,
+    "borrowing": false,
+    "fees": "UNCHANGED_MODEL_PAID_FROM_SHARED_CASH_OUTSIDE_ENTRY_NOTIONAL",
+    "selection": "FROZEN2000_2015_EARLIER_ONLY_LISTS_FROM_PREVIOUS_RELEASE_CONTROL20_FILTERED7",
+    "initial_positions": "FLAT_WITH_FULL_PRIOR_INDICATOR_WARMUP_AVAILABLE",
+    "primary_competing_entry_priority": "DEVELOPMENT_PF_DESC_THEN_SYMBOL",
+    "priority_sensitivities": [
+      "ALPHABETICAL",
+      "REVERSE_ALPHABETICAL"
+    ],
+    "day_order": "CASH_RELEASE_ACTIONS_BOUNDARIES_THEN_ALL_OPENING_EXITS_THEN_ENTRIES_THEN_INTRADAY_EXITS_THEN_CLOSE_MARK",
+    "stock_exits": "UNCHANGED_SMA_STOPS_TARGETS_NO_REGIME_FORCED_EXIT",
+    "cash_release": "SAME3_5_10_STOCK_OBSERVED_SESSION_DELAYS_USING_CONCATENATED_RETAINED_DATECLOCK_ACROSS_EPISODES_NOT_VERIFIED_SETTLEMENT",
+    "unsupported_data_boundary_while_held": "FREEZE_UNSETTLED_POSITION_AT_LAST_VALID_MARK_LOCK_CAPITAL_AND_SLOT_NO_PRICE_OR_CASH_RESET_NO_AUTOMATIC_REENTRY",
+    "frozen_mark_is": "UNRESOLVED_CARRY_MARK_NOT_ECONOMIC_VALUE_OR_LOSS_BOUND",
+    "end_positions": "MARK_OPEN_NO_FORCED_LIQUIDATION",
+    "scenarios": "2ARMS_X3COSTS_X2INTRABAR_PATHS_X3PRIORITIES_36RUNS"
+  },
+  "historical_data_already_viewed": true,
+  "pristine_OOS": false,
+  "live_orders_admitted": false,
+  "prospective_reservation_activation": "NOT_AUTHORIZED_BY_THIS_HISTORICAL_RUN"
+}

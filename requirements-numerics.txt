@@ -1,0 +1,2 @@
+# Optional chance-comparison runtime; not required by the stdlib site/engine.
+numpy==2.3.5

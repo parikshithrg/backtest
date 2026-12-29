@@ -1,0 +1,1 @@
+This exploratory attempt is preserved for traceability. The final release is ../exploratory-universe-20261222-v3/. Source-only corrections recognize abbreviated unit events and avoid treating bonus debentures/NCRPS as ordinary equity. Strategy parameters were unchanged. The intermediate v2 run was not accepted as a stable-code research release.

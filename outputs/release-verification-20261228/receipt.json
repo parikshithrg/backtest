@@ -1,0 +1,217 @@
+{
+  "schema": "LOCAL_RESEARCH_RELEASE_VERIFICATION_V1",
+  "release": "2026.12.28",
+  "status": "PASS_LOCAL_CONDITIONAL_RESEARCH",
+  "product_milestones_remaining": 0,
+  "prospective_research_milestones_remaining": 1,
+  "prospective_observation_active": false,
+  "collection_milestones_remaining": 0,
+  "collection_milestone_denominator": 4,
+  "remaining_collection_percentage_by_count": 0,
+  "tests_passed": 1018,
+  "refresh_failure_tests_passed": 18,
+  "original_pins_unchanged": 41,
+  "production_published_jobs": 4,
+  "checkpoint_files_verified": 3023,
+  "published_artifact_files_verified": 2016,
+  "replay": {
+    "original_input_cases": [
+      {
+        "engine": "intraday",
+        "shared": false,
+        "source_job_id": "16685c2fae46ed70cff7a79ef9e906dd39805950d56cb86eccbac68bceecdd37",
+        "fresh_job_id": "5a341902e6985d86888ad3e2e2fd26d88155e00d5f2662e2dc7e55da4679499b",
+        "backend_run_id": "a6f5b1421c6bf6e8177cd998b5bd2fde444c3e71306712108e58ff79ef4bdfbe",
+        "tasks": 8,
+        "state": "COMPLETE_WITH_FLAGS",
+        "rows": 48,
+        "detail_files_compared": 24,
+        "metric_and_full_detail_parity": true,
+        "quality_summary": {
+          "backend_state": "COMPLETE_WITH_UNRESOLVED",
+          "flagged_result_rows": 48,
+          "unresolved_paths": 12,
+          "warnings": [
+            "CURRENT_MEMBERSHIP_RETROSPECTIVE",
+            "HISTORICAL_INTRADAY_ELIGIBILITY_AND_SHORTABILITY_REVIEW",
+            "NATIVE_PROVIDER_ADJUSTMENTS_NOT_CERTIFIED_RAW_EXECUTION",
+            "SAME_DAY_OHL_BASIS_AND_SESSION_COMPLETENESS_FILTERS_ARE_RETROSPECTIVE_SELECTION",
+            "CANDLE_FILL_FEASIBILITY_OBSERVED_EX_POST",
+            "CURRENT_TARIFF_ANCHOR_NOT_HISTORICAL_FEE_RECONSTRUCTION",
+            "FIXED_TICK_SLIPPAGE_CAPACITY_AND_EXIT_LIQUIDITY_MODEL_ASSUMPTIONS"
+          ]
+        }
+      },
+      {
+        "engine": "delivery",
+        "shared": false,
+        "source_job_id": "7cd63a0f974a7670edb5a3e71f582c4d78ff274061bc155c752947f0bbdea91b",
+        "fresh_job_id": "dceab6ac381925c55e1e18376fe848291e7f5bb75e5d84cc2d1ddb8b20bf4a54",
+        "backend_run_id": "56f86a1d9e7f76437886b791e1791a4921cbad389f4575acff1cf8bfbed60af7",
+        "tasks": 8,
+        "state": "COMPLETE_WITH_FLAGS",
+        "rows": 9,
+        "detail_files_compared": 8,
+        "metric_and_full_detail_parity": true,
+        "quality_summary": {
+          "backend_state": "COMPLETE_WITH_EXCLUSIONS",
+          "flagged_result_rows": 9,
+          "unresolved_paths": 0,
+          "warnings": [
+            "Exploratory available-data study; historical economic/execution certification is incomplete.",
+            "Current-constituent membership is retrospective; no fresh out-of-sample claim.",
+            "Costs, source-clock settlement, sellability and capacity are model assumptions.",
+            "Kite adjusted daily closes drive signals only; NSE raw OHLCV drives sizing, fills and fees. Exact-session intersection windows reset indicators. Provider retrospective adjustments and cross-provider identity remain REVIEW; this is not point-in-time certified.",
+            "Capital is separate per stock episode; results are not one shared-capital portfolio. max_positions and priority apply only to SHARED mode."
+          ]
+        }
+      },
+      {
+        "engine": "delivery",
+        "shared": true,
+        "source_job_id": "ed51cb2a70ac4d3e8054f12ab27577b44872cdbcd7d7c2f93d6e685434435390",
+        "fresh_job_id": "ed51cb2a70ac4d3e8054f12ab27577b44872cdbcd7d7c2f93d6e685434435390",
+        "backend_run_id": "74c258e0106710bdb2e88171e8025f226bd60557908eb8e76c2bcd4731c73ba5",
+        "tasks": 1,
+        "state": "COMPLETE_WITH_FLAGS",
+        "rows": 3,
+        "detail_files_compared": 1,
+        "metric_and_full_detail_parity": true,
+        "quality_summary": {
+          "backend_state": "COMPLETE",
+          "flagged_result_rows": 3,
+          "unresolved_paths": 0,
+          "warnings": [
+            "Exploratory available-data study; historical economic/execution certification is incomplete.",
+            "Current-constituent membership is retrospective; no fresh out-of-sample claim.",
+            "Costs, source-clock settlement, sellability and capacity are model assumptions.",
+            "Kite adjusted daily closes drive signals only; NSE raw OHLCV drives sizing, fills and fees. Exact-session intersection windows reset indicators. Provider retrospective adjustments and cross-provider identity remain REVIEW; this is not point-in-time certified.",
+            "Shared cash never resets at unsupported episode boundaries; held unresolved claims lock capital and slots at last-valid reference marks.",
+            "Shared-capital scenarios execute synchronously; the workers setting parallelizes independent-stock batches only."
+          ]
+        }
+      }
+    ],
+    "restored_input_cases": [
+      {
+        "engine": "intraday",
+        "shared": false,
+        "source_job_id": "16685c2fae46ed70cff7a79ef9e906dd39805950d56cb86eccbac68bceecdd37",
+        "fresh_job_id": "a6ad58dae0f59b91f5cf0929815fd7f41467cd50afc859ecdf5214ace067da2b",
+        "backend_run_id": "153cdb2a5234b2385d46f90fc9c79ec009ff2e8d2851781379fa43d5607aae11",
+        "tasks": 8,
+        "state": "COMPLETE_WITH_FLAGS",
+        "rows": 48,
+        "detail_files_compared": 24,
+        "metric_and_full_detail_parity": true,
+        "quality_summary": {
+          "backend_state": "COMPLETE_WITH_UNRESOLVED",
+          "flagged_result_rows": 48,
+          "unresolved_paths": 12,
+          "warnings": [
+            "CURRENT_MEMBERSHIP_RETROSPECTIVE",
+            "HISTORICAL_INTRADAY_ELIGIBILITY_AND_SHORTABILITY_REVIEW",
+            "NATIVE_PROVIDER_ADJUSTMENTS_NOT_CERTIFIED_RAW_EXECUTION",
+            "SAME_DAY_OHL_BASIS_AND_SESSION_COMPLETENESS_FILTERS_ARE_RETROSPECTIVE_SELECTION",
+            "CANDLE_FILL_FEASIBILITY_OBSERVED_EX_POST",
+            "CURRENT_TARIFF_ANCHOR_NOT_HISTORICAL_FEE_RECONSTRUCTION",
+            "FIXED_TICK_SLIPPAGE_CAPACITY_AND_EXIT_LIQUIDITY_MODEL_ASSUMPTIONS"
+          ]
+        }
+      },
+      {
+        "engine": "delivery",
+        "shared": false,
+        "source_job_id": "7cd63a0f974a7670edb5a3e71f582c4d78ff274061bc155c752947f0bbdea91b",
+        "fresh_job_id": "0618a1dbbfa4ddad2f36b75a414d03891bbf5ca85d6cfa47a589d505d71e7b7f",
+        "backend_run_id": "3ee60fd4418b27e07f9da69f6559b1caaefe6423e3f87b16d805cb45d75f253f",
+        "tasks": 8,
+        "state": "COMPLETE_WITH_FLAGS",
+        "rows": 9,
+        "detail_files_compared": 8,
+        "metric_and_full_detail_parity": true,
+        "quality_summary": {
+          "backend_state": "COMPLETE_WITH_EXCLUSIONS",
+          "flagged_result_rows": 9,
+          "unresolved_paths": 0,
+          "warnings": [
+            "Exploratory available-data study; historical economic/execution certification is incomplete.",
+            "Current-constituent membership is retrospective; no fresh out-of-sample claim.",
+            "Costs, source-clock settlement, sellability and capacity are model assumptions.",
+            "Kite adjusted daily closes drive signals only; NSE raw OHLCV drives sizing, fills and fees. Exact-session intersection windows reset indicators. Provider retrospective adjustments and cross-provider identity remain REVIEW; this is not point-in-time certified.",
+            "Capital is separate per stock episode; results are not one shared-capital portfolio. max_positions and priority apply only to SHARED mode."
+          ]
+        }
+      },
+      {
+        "engine": "delivery",
+        "shared": true,
+        "source_job_id": "ed51cb2a70ac4d3e8054f12ab27577b44872cdbcd7d7c2f93d6e685434435390",
+        "fresh_job_id": "bf00b89e7900a3df26507c68f22bbdae8cbbf290c6ed6207e61528d00362e03a",
+        "backend_run_id": "bf5734f5c34f50c3ac251d1d2e686d98e2ef3d10928f1f9e0906a7e0d9c3f71e",
+        "tasks": 1,
+        "state": "COMPLETE_WITH_FLAGS",
+        "rows": 3,
+        "detail_files_compared": 1,
+        "metric_and_full_detail_parity": true,
+        "quality_summary": {
+          "backend_state": "COMPLETE",
+          "flagged_result_rows": 3,
+          "unresolved_paths": 0,
+          "warnings": [
+            "Exploratory available-data study; historical economic/execution certification is incomplete.",
+            "Current-constituent membership is retrospective; no fresh out-of-sample claim.",
+            "Costs, source-clock settlement, sellability and capacity are model assumptions.",
+            "Kite adjusted daily closes drive signals only; NSE raw OHLCV drives sizing, fills and fees. Exact-session intersection windows reset indicators. Provider retrospective adjustments and cross-provider identity remain REVIEW; this is not point-in-time certified.",
+            "Shared cash never resets at unsupported episode boundaries; held unresolved claims lock capital and slots at last-valid reference marks.",
+            "Shared-capital scenarios execute synchronously; the workers setting parallelizes independent-stock batches only."
+          ]
+        }
+      }
+    ],
+    "stock_path_rows_per_replay": 60,
+    "full_detail_files_per_replay": 33,
+    "tasks_per_replay": 17,
+    "entire_universe_recomputed": false,
+    "original_project_access_blocked_during_restored_replay": true
+  },
+  "backup": {
+    "status": "PASS",
+    "bundle": "/home/parikshith/Documents/Backtests Backups/release-20261228",
+    "files": 133686,
+    "bytes": 19197446362,
+    "sqlite_snapshots": 3,
+    "manifest_sha256": "52df9d687859612382ac3a0b433d2feec389e2474e7254abdbfa05337a55228e"
+  },
+  "restore": {
+    "status": "PASS",
+    "destination": "/home/parikshith/Documents/Backtests Backups/restore-drill-20261228",
+    "files": 133686,
+    "original_root": "/home/parikshith/Documents/Backtests",
+    "original_absolute_job_identities_preserved": true,
+    "relocated_execution_requires_new_path_bound_run": true
+  },
+  "unresolved": {
+    "intraday_paths": 188,
+    "intraday_stocks": 42,
+    "primary_unresolved_accounts": 41,
+    "primary_complete_conditional": 453,
+    "primary_exclusions": 6,
+    "delivery_trust_exclusions": 3
+  },
+  "strategy_or_economic_source_changes": false,
+  "live_orders": false,
+  "scope": "Linux/Python3.14/local disk/localhost research; not off-device recovery, physical power-loss, historical execution certification or edge validation",
+  "evidence": {
+    "lifecycle_verification.json": "f2cf42ca1170b4879625e9b5601ce04e8b68cd527a979510f44e90d3713a427a",
+    "api_verification.json": "15316bc66d78c864ea6c31cf675288f606cbeb33207bc1407a576152f5b9f8cb",
+    "storage_audit.json": "275ae3fd02ace7fe718ffcab61b38512eb30475f1885d19015c3bde9278b2623",
+    "backup_verification.json": "9b7ad3f54683995d6929808285cd6289817f46675621f1ab32f2eeb9e6193d00",
+    "restore_verification.json": "742c9ee1fa8f9213363b89a285ee7be210566301d1037501c2573bd10dece0cd",
+    "replay_verification.json": "44e5f6f9c22fb17d843f138ff9f4b0cd0d460bd55b048f05f7457e362d01f8e7",
+    "restored_replay_verification.json": "d0aee2111858f67a033be3ce292c52552ff38487f6a57d5200e4ef5d0de81229",
+    "restored_read_guard_verification.json": "81217c57507ae522c0007492d760d324dac292691bfbf4f092900b3bcf8debf5",
+    "preservation_check.json": "a6d5d44ffd52b9006f2c549ca8bbefb089d2e54480d7f8a6200ee8dec0ec7997",
+    "browser_verification.json": "4a0687324c2db7f91f388add901a92923f9d91247bfa4ed5c2d68bd74146f4c1"
+  }
+}

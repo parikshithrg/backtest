@@ -1,0 +1,22 @@
+{
+  "id": "ZERODHA_NSE_INTRADAY_CURRENT_ANCHOR_V1",
+  "state": "CURRENT_TARIFF_ANCHOR_APPLIED_AS_HISTORICAL_MODEL_NOT_CERTIFIED_HISTORICAL_FEES",
+  "observed_at_utc_date": "2026-12-27",
+  "brokerage_fraction": "0.0003",
+  "brokerage_cap_per_order": "20",
+  "stt_sell_fraction": "0.00025",
+  "nse_transaction_fraction": "0.0000307",
+  "sebi_fraction": "0.000001",
+  "stamp_buy_fraction": "0.00003",
+  "gst_fraction": "0.18",
+  "rounding": "PER_COMPONENT_PER_FILL_HALF_UP_PAISE_MODEL_NOT_CONTRACT_NOTE_AGGREGATION",
+  "dp_charge": "0",
+  "scheduled_manual_exit_auto_square_off_fee": "0",
+  "sources": [
+    "https://zerodha.com/charges/",
+    "https://zerodha.com/brokerage-calculator/",
+    "https://support.zerodha.com/category/account-opening/resident-individual/ri-charges/articles/exchange-transaction-charges",
+    "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/short-sell-shares-in-eq-and-f-o-segments"
+  ],
+  "limitations": ["Not a reconstructed historical fee schedule", "NSE transaction anchor 0.00307% differs from October 2024 0.00297%; no invented effective-date history", "No DP fees on assumed successful same-day square-off", "No auction/penalty estimate for unresolved short delivery", "No assertion of historical tick/margin/shortability permissions"]
+}

@@ -1,0 +1,21 @@
+{
+  "code_pins": {
+    "src/backtests/research_chance.py": "92e10a47faf971bf03dd1b7f480509651909fff051025185a693f754a21cb4c8",
+    "scripts/run_research_chance.py": "cfb55d1fffa385057431b0ccf3f9e62dfc0a3b62700a5bff5a503f2126ec30ca",
+    "tests/test_research_chance.py": "64eb943827772e141744182b277d783421a8a993045ba0335d4b61ffd7f4ab6b"
+  },
+  "attempts": [
+    {
+      "state": "OPERATIONAL_DEPENDENCY_FAILURE_BEFORE_MANIFEST_OR_NUMERICAL_OUTCOMES",
+      "reason": "System Python lacked numpy; reran with bundled runtime numpy2.3.5",
+      "strategy_variant": false
+    }
+  ],
+  "multiplicity_scope": "CURRENT_CAMPAIGN_5000_TESTS_ONLY_NOT_PROJECT_WIDE;prior older SMA/regime/robustness and user-viewed strategy work excluded from this fixed family; historical search freedom not quantified",
+  "conditional_validity": "Closed-trade year exchangeability and zero-mean centering assumed; bootstrap does not rerun prices, entries, or annual selection. Raw and adjusted diagnostic p-values cannot establish an edge.",
+  "executed_code_sha256": "92e10a47faf971bf03dd1b7f480509651909fff051025185a693f754a21cb4c8",
+  "current_import_only_refactor_sha256": "a5c140824b776144548d7ba169fcebfcef2becacb7f0686f3461d8069c38120f",
+  "numerical_runtime": "/home/parikshith/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python",
+  "numpy_version": "2.3.5",
+  "runtime_note": "Optional numerical runtime only; default product/testing stays stdlib. Lazy import compatibility refactor occurred after process fork and changes no numerical procedure. Exact executed source archived here."
+}

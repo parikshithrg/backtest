@@ -1,0 +1,305 @@
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "UA-63861062-2", {"groups":"default","anonymize_ip":true,"page_placeholder":"PLACEHOLDER_page_path"});
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "http://www.ril.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Shares",
+            "item": "http://www.ril.com/investors/shares"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Dividend \u0026 Shares"
+        }
+    ]
+}
+Dividend & Shares | Reliance Industries Limited
+(window.BOOMR_mq=window.BOOMR_mq||[]).push(["addVar",{"rua.upush":"false","rua.cpush":"false","rua.upre":"false","rua.cpre":"false","rua.uprl":"false","rua.cprl":"false","rua.cprf":"false","rua.trans":"","rua.cook":"false","rua.ims":"false","rua.ufprl":"false","rua.cfprl":"false","rua.isuxp":"false","rua.texp":"norulematch","rua.ceh":"false","rua.ueh":"false","rua.ieh.st":"0"}]);
+!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="6X9AL-5AHHZ-LCA23-654G5-538BY",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"6X9AL-5AHHZ-LCA23-654G5-538BY";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="eqausaeihkijejqacqhv4aaaavvqhtdz-f-5054318b7-clienttons-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1691643","ak.ai":parseInt("1093616",10),"ak.ol":"0","ak.cr":18,"ak.ipv":6,"ak.proto":"http/1.1","ak.rid":"23926d3e","ak.r":46630,"ak.a2":n,"ak.m":"dscr","ak.n":"ff","ak.cport":48720,"ak.gh":"23.201.102.105","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1795411065","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==2goarh2zdOHTyaViuwEc13skq63Zqs2jkQhT8eByq4fSDe3d5R/rIcE2hfctVpKAEhRkTbdFgqntmC3ptoJCMY2zpojUNdDnd6I6nLCJOi/Vp6SKjcVwpDKqpsCFDdCjTuzAfJWs6GujcfDSXAyfp/05eR6i+ToFKC8pIVItvNUvKGetGz60q2nD/OqH3iXxjfphBPCqP5l5cmaeNYAT5/NSjDHJHVBKr4giejVpk0JfAlgyZYdUaiFddniNhgmbe7PlQb2ttJk8wtq2mNEx1LDnK5R9K+E2rJvFpQ6l4rCypcuqg+dTAYgGgdcnXEv4FdrSVOpQX/HjnTw2ejSFyPX7ycRDoGe/OgXT1N5fZ2uVritDX2A+xAmUzhCGhaQdQELSoFGVE6hgQFELQQAOB3R81HH2FV//K7VyfYq+yA0=","ak.pv":"23","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);
+Skip to main content
+Fix Letter Spacing
+eB2B
+eB2B
+Customers
+Petrochemical Product Datasheets
+Petrochemicals: New Customer Inquiry
+Suppliers
+E&P Notices for EOI
+eProcurement
+eBiz
+Retail Vendor Registration
+RIL Business Partner Code Of Conduct (BPCOC)
+Notices
+Notice Inviting Offer - Sale Of Gas From Block KG-DWN-98/3
+Notice Inviting Offer - Sale Of Gas From CBM Block SP (West) - CBM-2001/1
+Notice Inviting Tender - Sale Of Crude Oil from Block KG-DWN-98/3
+Notice Inviting Offer – Sale of condensate from Block KG-DWN-98/3
+Notice Inviting EOI for Purchase of Old Helicopters (RIL/E&P/EOI/2025/05)
+Fraud Alert
+Contact Us
+Search
+About
+About
+Our History
+Founder-Chairman
+Chairman & Managing Director
+Board of Directors
+Board Committees
+Awards
+Our Impact
+Corporate Social Responsibility
+RF Founder-Chairperson
+Reliance Foundation
+Products & Brands
+Innovation
+Research & Technology Development
+JioGenNext
+Manufacturing Locations
+Businesses
+Our Businesses
+Energy
+Oil and Gas Exploration & Production
+Refining & Marketing
+Petrochemicals
+Textiles
+Polymers
+Polyesters
+Fibre Intermediates
+Aromatics
+Elastomers
+Reliance Composites Solutions
+Retail
+Digital Services-Jio
+New Energy
+Reliance Bioenergy
+Media & Entertainment
+Sustainability
+Sustainability
+Decarbonisation
+Net-Zero Carbon
+Health, Safety & Environment
+Investors
+Investor Relations
+Financial Reporting
+Reports, Results & Presentations
+Webcast & Transcripts
+Online Annual Report
+Credit Ratings
+Shares
+Stock Quote
+Stock Chart
+Historical Stock Price
+Investment Calculator
+Dividend & Shares
+Notice Of Forfeiture
+Shareholders' Information
+Integrated Filing
+Corporate Governance Report
+Shareholding Pattern
+Corporate Announcements
+Other Filings with Stock Exchanges
+Policies
+Notices
+Statutory Filings
+Scheme of Arrangement
+Investor Contacts
+Grievance Management
+Communication to Shareholders
+Chairman's Statement
+Forms
+Disclosures under Regulation 46 and 62 of SEBI (LODR) Regulations, 2015
+Subsidiaries & Associates
+Financial Statements of Subsidiaries
+Major Subsidiaries & Associates
+Resource Centre
+Other Important Documents
+Tax Strategy & Policy
+Petitions
+Electricity Trading
+Careers
+Careers
+Working at Reliance Group
+Search & Apply
+News & Media
+News & Media
+Press Releases
+Events
+Resource Center
+Media Kit
+Videos
+Publications & Brochures
+eB2B
+eB2B
+Customers
+Petrochemical Product Datasheets
+Petrochemicals: New Customer Inquiry
+Suppliers
+E&P Notices for EOI
+eProcurement
+eBiz
+Retail Vendor Registration
+RIL Business Partner Code Of Conduct (BPCOC)
+Notices
+Notice Inviting Offer - Sale Of Gas From Block KG-DWN-98/3
+Notice Inviting Offer - Sale Of Gas From CBM Block SP (West) - CBM-2001/1
+Notice Inviting Tender - Sale Of Crude Oil from Block KG-DWN-98/3
+Notice Inviting Offer – Sale of condensate from Block KG-DWN-98/3
+Notice Inviting EOI for Purchase of Old Helicopters (RIL/E&P/EOI/2025/05)
+Fraud Alert
+Contact Us
+NSE
+₹0.00
+(0.00%)
+BSE
+₹0.00
+(0.00%)
+Search
+Home
+Investors
+Shares
+Dividend & Shares
+Dividend & Shares
+Dividend History
+Download
+Unclaimed and Unpaid Dividends
+Details of Equity Shares Liable for
+Credit to IEPF Authority
+Details of Equity Shares Transferred
+to IEPF Authority
+Unclaimed and Unpaid Dividends
+Statement of Unclaimed and Unpaid Amounts to be Transferred to IEPF:
+Select Year :
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+2026
+Enter your DP ID / Client ID / Folio Number :
+Details of Equity Shares Liable for Credit to IEPF Authority
+Details of Equity Shares Liable for Credit to IEPF Authority:
+Year Interval
+Select Base Year
+2009-10
+2010-11
+2011-12
+2012-13
+2013-14
+2014-15
+2015-16
+2016-17
+2017-18
+2018-19
+Enter your DP ID / Client ID / Folio Number :
+Details of Equity Shares Transferred
+to IEPF Authority
+Details of Equity Shares Transferred to IEPF Authority:
+Year Interval
+Select Base Year
+2009-10
+2010-11
+2011-12
+2012-13
+2013-14
+2014-15
+2015-16
+2016-17
+2017-18
+2018-19
+2024-25 (Bonus)
+Enter your DP ID / Client ID / Folio Number :
+Access link to
+claim refund from
+IEPF Authority
+(To be used by shareholders/claimants whose shares and/or dividend/other amounts have been transferred by the Company to Investor Education and Protection Fund)
+know more
+IEPF Claim Process
+Standard list of documents required to be submitted with Form IEPF-5
+FAQs on IEPF Claim Process
+Subscribe to our news alerts
+Email
+The subscriber's email address.
+Stay informed - subscribe to our newsletter.
+Footer menu
+About
+Our History
+Founder-Chairman
+Chairman & Managing Director
+Board of Directors
+Board Committees
+Awards
+Our Impact
+Corporate Social Responsibility
+JioGenNext
+Innovation
+Research & Technology Development
+Products & Brands
+Manufacturing Locations
+Sustainability
+Decarbonisation
+Net-Zero Carbon
+Health, Safety & Environment
+Businesses
+Digital Services-Jio
+Retail
+Energy
+Petrochemicals
+Media & Entertainment
+eB2B
+Customers
+Suppliers
+Notices
+Partner Code of Conduct
+Investors
+Financial Reporting
+Shares
+Events & Presentations
+Subsidiaries & Associates
+Shareholders' Information
+Resource Centre
+Notice Of Forfeiture
+News & Media
+Press Releases
+Resource Centre
+Events
+Careers
+Working at Reliance Group
+Equal Opportunity Policy
+Search and Apply
+Quick Links
+Ajio
+Jio
+Jio-bp
+JioMart
+Jio World Centre
+Mumbai Indians
+Nita Mukesh Ambani Cultural Centre
+Reliance Foundation
+Reliance Retail
+Tira
+Contact Us
+Fraud Alert - Global
+© 2026 Reliance Industries Limited. All rights reserved.
+Subscribe to our news alerts
+Email
+The subscriber's email address.
+Stay informed - subscribe to our newsletter.
+Footer Last
+Privacy Policy
+Legal Notice
+Report Security Issue
+Top
+{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/330","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJxlylEOwiAQBNALYTlSs8BIMVsgu4u2t9cYTaP9mWTeTIAZZMbWmyLN18Kvqj6jQohdbi0zZqrEu5X4Gv7AdRLKQn1Rn2R04umQadQ-AhddkJyAC9UIH4daWy8apXTTs9vOpebDM7dAfP5__fPXXQ2rD6Rw94KH-ndOdKPtB9aWBuMJRV9iEQ","theme":"reliance","theme_token":null},"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true,"\/investors\/shares\/dividend-shares":true},"google_analytics":{"account":"UA-63861062-2","trackOutbound":true,"trackMailto":true,"trackTel":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip"},"views":{"ajax_path":"\/views\/ajax","ajaxViews":{"views_dom_id:9b168fee2dda858627f372c0ec6fb8756e3ea490aebe373b518c54f0687ff7b1":{"view_name":"dividend_share_transfer","view_display_id":"block_1","view_args":"","view_path":"\/node\/330","view_base_path":null,"view_dom_id":"9b168fee2dda858627f372c0ec6fb8756e3ea490aebe373b518c54f0687ff7b1","pager_element":0},"views_dom_id:affaf9229b65be3d15d3b2b00d759c2019fc2ca39e4269d5f50e5f2852f220fd":{"view_name":"dividend_share_liable","view_display_id":"block_1","view_args":"","view_path":"\/node\/330","view_base_path":null,"view_dom_id":"affaf9229b65be3d15d3b2b00d759c2019fc2ca39e4269d5f50e5f2852f220fd","pager_element":0}}},"user":{"uid":0,"permissionsHash":"df906cf9dc96e6e19382641976009b08e6f07190b596e9b8d271599f02ecb0c2"}}

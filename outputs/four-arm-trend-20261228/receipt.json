@@ -1,0 +1,48 @@
+{
+  "schema": "FOUR_ARM_RESEARCH_COMPLETION_V1",
+  "status": "COMPLETE_CONDITIONAL_RESEARCH",
+  "manifest_sha256": "50d429de60991581b8af9933b55af64e5a9f268a2aaad0dcdc68edf58d260379",
+  "accepted_output": "outputs/four-arm-trend-20261228",
+  "attempts_preserved": 2,
+  "stocks": 500,
+  "primary_rows": 4000,
+  "all_path_rows": 4008,
+  "annual_selection_rows": 22000,
+  "tests_passed": 1030,
+  "independent_audit": {
+    "features": 1733528,
+    "raw_buy_crosses": 16555,
+    "entry_gates_checked": 28051,
+    "closed_trade_pnls_checked": 27026,
+    "primary_daily_marks_checked": 14986088
+  },
+  "unresolved_primary_claim_rows": 852,
+  "unresolved_stocks_across_arms": 139,
+  "selected_policy_unresolved_stock_counts": {
+    "BASELINE": 2,
+    "MARKET": 1,
+    "SECTOR": 0,
+    "BOTH": 0
+  },
+  "unsupported_trusts": 3,
+  "selected_before_2026": {
+    "BASELINE": 18,
+    "MARKET": 12,
+    "SECTOR": 16,
+    "BOTH": 3
+  },
+  "selected_policy_complete_PF_gt1_min20_stocks": {
+    "BASELINE": 0,
+    "MARKET": 0,
+    "SECTOR": 0,
+    "BOTH": 0
+  },
+  "original_source_code_pins_preserved": 41,
+  "product_milestones_remaining": 0,
+  "research_campaign_milestones_remaining": 3,
+  "collection_milestones_remaining": 0,
+  "collection_milestone_denominator": 4,
+  "pristine_oos": false,
+  "prospective_observation_active": false,
+  "live_orders": false
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "SIMPLE_MEAN_REVERSION_RSI2_V1",
+  "trial_id": "DAILY_RSI2_PULLBACK_V1",
+  "frozen_before_this_experiment_outcomes": true,
+  "already_viewed_historical_data": true,
+  "pristine_oos": false,
+  "parameter_search": false,
+  "primary_unit": "INDIVIDUAL_STOCK",
+  "dataset_selector": "data/daily_delivery/latest.json",
+  "strategy": {
+    "name": "RSI2_PULLBACK",
+    "direction": "LONG_ONLY",
+    "rsi_period": 2,
+    "rsi_method": "WILDER_RMA_SEEDED_WITH_ARITHMETIC_MEAN_OF_FIRST_TWO_GAIN_LOSS_CHANGES",
+    "rsi_threshold": "10",
+    "zero_gain_and_loss_rsi": "50",
+    "positive_gain_zero_loss_rsi": "100",
+    "precision": 60,
+    "trend_period": 200,
+    "reversion_period": 5,
+    "warmup_completed_closes": 201,
+    "entry": "PREVIOUS_RSI_GE10_CURRENT_RSI_LT10_AND_CLOSE_GT_SMA200",
+    "exit": "CLOSE_STRICTLY_ABOVE_SMA5",
+    "signal_priority": "EXIT_OVERRIDES_BUY_IF_BOTH",
+    "entry_timing": "NEXT_OBSERVED_SESSION_OPEN",
+    "exit_timing": "NEXT_OBSERVED_SESSION_OPEN_WITH_EXISTING_STICKY_EXIT_AND_FILL_LIMITS",
+    "retry": "NO_NEW_ENTRY_WITHOUT_A_FRESH_RSI_DOWNCROSS",
+    "max_holding_period": null
+  },
+  "config": {
+    "strategy": "RSI2_PULLBACK",
+    "mode": "INDEPENDENT",
+    "start": "2000-01-01",
+    "end": "2026-12-24",
+    "initial_cash": "100000",
+    "allocation_notional": "25000",
+    "stop_fraction": "0.05",
+    "target_fraction": "0.10",
+    "costs": [
+      "CENTRAL"
+    ],
+    "branches": [
+      "STOP_FIRST"
+    ]
+  },
+  "adapter": {
+    "prepare_episode_fast": 5,
+    "prepare_episode_slow": 200,
+    "sma_cross_actions": "DISCARDED_REPLACED_BY_RSI2_RULE",
+    "economic_execution": "UNCHANGED_PRODUCT_INDEPENDENT_SIMULATE",
+    "independent_episode_resets": true
+  },
+  "paths": "NATIVE_PRIMARY_ALL_EXISTING_ALTERNATIVE_LOW_PATHS_RETAINED_SEPARATELY",
+  "selection": {
+    "first_year": 2016,
+    "last_year": 2026,
+    "reselect": "JAN1_ANNUALLY",
+    "training": "EXPANDING_SHADOW_TRADES_ENTERED_AND_EXITED_STRICTLY_BEFORE_SELECTION_DATE",
+    "minimum_closed_trades": 20,
+    "pf": "STRICTLY_GT1",
+    "exclude_known_prior_unresolved_episode_positions": true,
+    "no_rank_cap": true,
+    "policy_book": "RESIMULATE_ANNUAL_ENTRY_PERMISSIONS_NOT_POST_FILTER_TRADES",
+    "deselection": "NO_FORCED_EXIT_EXISTING_EXIT_RULES_CONTINUE",
+    "minimum_is_not_statistical_validation": true
+  },
+  "risk_and_cost_changes": false,
+  "market_and_sector_filters": false,
+  "prospective_observation": "INACTIVE_NOT_STARTED",
+  "live_orders": false
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "READ_ONLY_MEAN_REVERSION_PUBLICATION_V1",
+  "status": "COMPLETE_CONDITIONAL_RESEARCH",
+  "manifest_sha256": "bcf5f90a79435e4f4cd1e788d8f7684dd0af52b9dd44898107c38bb84e4eb01d",
+  "independent_verification_sha256": "88a228c280081b6b1bca110b566e8c08c12553e24ca2d1a6d30553a1d833b234",
+  "files": {
+    "results.html": "6b82eb322a22c6633aea839727ce554596232bc761a7f47fbd0a86c235468782",
+    "stock_scorecard.csv": "c1683485ff4544e110decaceb6ef712874840947d7d01fae9b0ff63ad03a062f",
+    "research_candidates.csv": "416bfe3f1fe173cb5f8fd2cce1ca6dd4d91cf92bf504a3fce508b5a19c7e093d",
+    "primary_stock_results.csv": "8cdcd981e7789ac809bfbe295e68e54df0a7aff15d4f271159cf555b25074f25",
+    "stock_wise_results.csv": "ec660d21b059e127fbf233a9f2aa4a794de1249b13038c4b53c64fbc8e4a180d",
+    "annual_earlier_selection.csv": "41cdaf75dd4c1f8f8c4aba05482431c624f8208f7131a256eda38bca39c5836a",
+    "selection_2026_followthrough.csv": "f0bfc4911650662e12ba40eb8cfc8b6a1b2203e8d8df2d43ae100ba6cb8362fb",
+    "unresolved_boundary_claims.csv": "a85b7d647de9f119156f790e2b82ae44d1a22c26c8f6d1daa184699438f34462",
+    "REPORT.md": "382f49616f91a43e4a290fdf987dbcadfac1c432be6f0c577e2ec2d86f41f673"
+  }
+}

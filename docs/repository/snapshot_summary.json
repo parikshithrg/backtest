@@ -1,0 +1,604 @@
+{
+  "scope": "CODE_DOCUMENTATION_CONFIG_TESTS_REPORTS_AND_RESULT_EXPORTS",
+  "local_inventory_files": 137492,
+  "local_inventory_bytes": 19687864640,
+  "selected_report_files": 105,
+  "selected_report_bytes": 110625533,
+  "groups": {
+    "data/backtest_jobs": [
+      6089,
+      243283709
+    ],
+    "data/backtest_refresh": [
+      514,
+      147796794
+    ],
+    "data/backtest_refresh_sources": [
+      60,
+      3838245
+    ],
+    "data/bulk_evidence_cache": [
+      1000,
+      3653038
+    ],
+    "data/compound_accounting_cache": [
+      12,
+      816095
+    ],
+    "data/daily_delivery": [
+      507,
+      141143433
+    ],
+    "data/fixtures": [
+      6,
+      30182
+    ],
+    "data/kite_collection": [
+      19123,
+      1673995060
+    ],
+    "data/kite_datasets": [
+      5505,
+      3148621202
+    ],
+    "data/market_store": [
+      56,
+      5047200
+    ],
+    "data/processed": [
+      14,
+      5240557
+    ],
+    "data/public_collection": [
+      53652,
+      3959973017
+    ],
+    "data/raw": [
+      21183,
+      474337785
+    ],
+    "data/readiness_cache": [
+      500,
+      2351274
+    ],
+    "data/reference": [
+      3,
+      4069
+    ],
+    "data/research_trials": [
+      6,
+      323977
+    ],
+    "data/study_window_cache": [
+      500,
+      26790532
+    ],
+    "data/unit_boundary_cache": [
+      99,
+      257314
+    ],
+    "data/unit_followup_cache": [
+      14,
+      123437
+    ],
+    "data/window_profile_cache": [
+      500,
+      94326102
+    ],
+    "outputs/accelerated-collection-20261201": [
+      27,
+      6503988
+    ],
+    "outputs/accounting-window-20261216": [
+      155,
+      368174450
+    ],
+    "outputs/ae-label-followup-20261202": [
+      199,
+      7538801
+    ],
+    "outputs/annexure-ae-20261202": [
+      48,
+      2930523
+    ],
+    "outputs/backend-milestone-1": [
+      7,
+      10248
+    ],
+    "outputs/background-jobs-20261227": [
+      61,
+      4365621
+    ],
+    "outputs/baseline-admission-20261220": [
+      46,
+      2876271
+    ],
+    "outputs/baseline-brackets-20261220": [
+      57,
+      15780609
+    ],
+    "outputs/bse-expansion-v1": [
+      14,
+      2376105
+    ],
+    "outputs/bse-expansion-v10": [
+      23,
+      2443394
+    ],
+    "outputs/bse-expansion-v11": [
+      29,
+      2755057
+    ],
+    "outputs/bse-expansion-v2": [
+      18,
+      2754184
+    ],
+    "outputs/bse-expansion-v3": [
+      19,
+      2603766
+    ],
+    "outputs/bse-expansion-v4": [
+      26,
+      2919703
+    ],
+    "outputs/bse-expansion-v5": [
+      17,
+      2050793
+    ],
+    "outputs/bse-expansion-v6": [
+      19,
+      3506469
+    ],
+    "outputs/bse-expansion-v7": [
+      23,
+      2822192
+    ],
+    "outputs/bse-expansion-v8": [
+      23,
+      2733408
+    ],
+    "outputs/bse-expansion-v9": [
+      23,
+      2605360
+    ],
+    "outputs/bse-history-final-metadata": [
+      2,
+      232822
+    ],
+    "outputs/bse-history-repeat-check": [
+      2,
+      232822
+    ],
+    "outputs/bse-history-v1": [
+      2,
+      230386
+    ],
+    "outputs/bse-history-v2": [
+      2,
+      232764
+    ],
+    "outputs/bse-history-v3": [
+      8,
+      259576
+    ],
+    "outputs/bse-remaining-211-20261126": [
+      334,
+      22718272
+    ],
+    "outputs/bse-source-v1": [
+      18,
+      8501
+    ],
+    "outputs/bse-unmatched-review-20261127": [
+      26,
+      494572
+    ],
+    "outputs/bulk-evidence-20261215": [
+      428,
+      228331406
+    ],
+    "outputs/calendar-amendments-20261201": [
+      140,
+      4621694
+    ],
+    "outputs/calendar-final-followup-20261203": [
+      105,
+      2313729
+    ],
+    "outputs/calendar-gap-batch2-20261130": [
+      87,
+      39198250
+    ],
+    "outputs/causal-inputs-20261219": [
+      27,
+      7446755
+    ],
+    "outputs/collection-batch-20261201": [
+      34,
+      2296246
+    ],
+    "outputs/collection-dispositions-20261203": [
+      29,
+      53262403
+    ],
+    "outputs/compound-accounting-20261216": [
+      172,
+      372780090
+    ],
+    "outputs/continuity-claims-20261216": [
+      327,
+      753861284
+    ],
+    "outputs/copper-archive-20261201": [
+      45,
+      137802423
+    ],
+    "outputs/copper-tables-1964-1966-20261201": [
+      42,
+      13077373
+    ],
+    "outputs/cross-exchange-coverage-20261127": [
+      8,
+      9146117
+    ],
+    "outputs/cross-exchange-nse-baseline-20261127": [
+      2,
+      939969
+    ],
+    "outputs/daily-close-20261217": [
+      71,
+      49128846
+    ],
+    "outputs/daily-delivery-20261227": [
+      530,
+      25000769
+    ],
+    "outputs/data-foundation-v1": [
+      3,
+      458572
+    ],
+    "outputs/demerger-replay-v1": [
+      1,
+      35943
+    ],
+    "outputs/economic-window-20261216": [
+      123,
+      258753886
+    ],
+    "outputs/event-replay-v1": [
+      1,
+      33897
+    ],
+    "outputs/event-window-20261216": [
+      82,
+      169105581
+    ],
+    "outputs/execution-engine-v1": [
+      1,
+      37807
+    ],
+    "outputs/execution-handoff-20261219": [
+      41,
+      7546467
+    ],
+    "outputs/execution-integration-20261220": [
+      36,
+      11937317
+    ],
+    "outputs/exploratory-cost-review-20261222": [
+      3,
+      13760
+    ],
+    "outputs/exploratory-universe-20261222": [
+      1509,
+      164864966
+    ],
+    "outputs/exploratory-universe-20261222-v2": [
+      1508,
+      164854764
+    ],
+    "outputs/exploratory-universe-20261222-v3": [
+      1515,
+      164847626
+    ],
+    "outputs/final-ae-labels-20261202": [
+      135,
+      5355849
+    ],
+    "outputs/four-arm-trend-20261228": [
+      1569,
+      221137892
+    ],
+    "outputs/four-arm-trend-20261228-attempt1": [
+      515,
+      54640069
+    ],
+    "outputs/gap-evidence-v1": [
+      9,
+      12639948
+    ],
+    "outputs/gap-independent-archives-20261127": [
+      2,
+      4062
+    ],
+    "outputs/gap-investigation-20261127": [
+      17,
+      6564552
+    ],
+    "outputs/gap-investigation-followup-20261127": [
+      6,
+      265699
+    ],
+    "outputs/himadri-identity-20261203": [
+      25,
+      11537114
+    ],
+    "outputs/historical-execution-20261220": [
+      144,
+      32467027
+    ],
+    "outputs/historical-series-review-20261202": [
+      103,
+      5877189
+    ],
+    "outputs/identity-followup-2000plus-20261203": [
+      11,
+      5053795
+    ],
+    "outputs/intraday-engine-20261227": [
+      1586,
+      100170468
+    ],
+    "outputs/kite-collection-audits": [
+      16,
+      36259357
+    ],
+    "outputs/kite-coverage-20261227T034913Z": [
+      40,
+      5280720
+    ],
+    "outputs/kite-followup-20261227T035854Z": [
+      50,
+      2671344
+    ],
+    "outputs/kite-quality-20261227": [
+      17,
+      580115482
+    ],
+    "outputs/legacy-symbol-review-20261202": [
+      62,
+      11926764
+    ],
+    "outputs/macro-calendar-20261201": [
+      174,
+      6335559
+    ],
+    "outputs/market-refresh-20261130": [
+      20,
+      1639157
+    ],
+    "outputs/mean-reversion-20261228": [
+      1067,
+      87054086
+    ],
+    "outputs/mindacorp-history-review-20261130": [
+      26,
+      13278683
+    ],
+    "outputs/nse-calendar-2024-2025-20261130": [
+      48,
+      3124186
+    ],
+    "outputs/nse-calendar-20261130": [
+      21,
+      1281184
+    ],
+    "outputs/nse-tail-20261130": [
+      30,
+      2915235
+    ],
+    "outputs/oil-spot-expansion-20261127": [
+      8,
+      9214
+    ],
+    "outputs/panel-qualification-20261221": [
+      584,
+      285245668
+    ],
+    "outputs/parallel-collection-20261203": [
+      104,
+      31211568
+    ],
+    "outputs/parallel-collection-b2-20261202": [
+      88,
+      39529388
+    ],
+    "outputs/parallel-collection-b2-20261203": [
+      123,
+      66776293
+    ],
+    "outputs/parallel-collection-b3-20261203": [
+      144,
+      87817544
+    ],
+    "outputs/parallel-collection-b4-20261204": [
+      125,
+      49967910
+    ],
+    "outputs/parallel-collection-b5-20261215": [
+      117,
+      56599037
+    ],
+    "outputs/parallel-collection-b6-20261215": [
+      126,
+      2660029
+    ],
+    "outputs/parallel-evidence-20261202": [
+      92,
+      57760756
+    ],
+    "outputs/perth-spot-current-20261127": [
+      18,
+      100962
+    ],
+    "outputs/pre2024-calendar-gap-batch-20261130": [
+      103,
+      24343035
+    ],
+    "outputs/precious-metals-expansion-20261127": [
+      12,
+      25532
+    ],
+    "outputs/predecessor-boundaries-20261202": [
+      51,
+      19250780
+    ],
+    "outputs/primary-coverage-20261222": [
+      182,
+      31724853
+    ],
+    "outputs/priority-window-qualification-20261221": [
+      71,
+      34792289
+    ],
+    "outputs/product-backtests": [
+      1037,
+      136431897
+    ],
+    "outputs/public-collection-v1": [
+      3,
+      3765224
+    ],
+    "outputs/refresh-integration": [
+      13,
+      7748405
+    ],
+    "outputs/refresh-integration-review": [
+      3,
+      2429
+    ],
+    "outputs/regime-comparison-20261222": [
+      2016,
+      79002084
+    ],
+    "outputs/regime-review-20261222": [
+      1,
+      3007
+    ],
+    "outputs/release-verification-20261228": [
+      189,
+      9711712
+    ],
+    "outputs/reliance-event-admission-2026-11-23": [
+      5,
+      1639742
+    ],
+    "outputs/reliance-followup-2026-11-23": [
+      10,
+      3832337
+    ],
+    "outputs/reliance-older-dividends-2026-11-23": [
+      7,
+      4139998
+    ],
+    "outputs/reliance-verification-2026-11-23": [
+      14,
+      4554222
+    ],
+    "outputs/research-confirmation-20261228": [
+      640,
+      117108666
+    ],
+    "outputs/results-website-20261228": [
+      20,
+      149239
+    ],
+    "outputs/return-accounting-20261219": [
+      36,
+      3866566
+    ],
+    "outputs/rights-execution-v1": [
+      1,
+      58503
+    ],
+    "outputs/rights-lifecycle-v1": [
+      1,
+      30243
+    ],
+    "outputs/robustness-final-20261221": [
+      37,
+      328147
+    ],
+    "outputs/robustness-review-20261222": [
+      2,
+      13199
+    ],
+    "outputs/robustness-shared-20261222": [
+      91,
+      10107439
+    ],
+    "outputs/site-runs-v1": [
+      3,
+      1019408
+    ],
+    "outputs/site-runtime": [
+      2,
+      244
+    ],
+    "outputs/site-v1": [
+      2,
+      161512
+    ],
+    "outputs/stock-history-scope-20261203": [
+      10,
+      24841316
+    ],
+    "outputs/symbol-history-v1": [
+      5,
+      1114598
+    ],
+    "outputs/unit-boundaries-20261215": [
+      41,
+      2464145
+    ],
+    "outputs/unit-boundaries-20261216": [
+      42,
+      15158490
+    ],
+    "outputs/unit-followup-20261216": [
+      144,
+      118824688
+    ],
+    "outputs/universe-readiness-20261215": [
+      6928,
+      4086407118
+    ],
+    "outputs/universe-readiness-plan-20261202": [
+      4,
+      226435
+    ],
+    "outputs/universe-system-20261221": [
+      1036,
+      18726670
+    ],
+    "outputs/unmapped-ae-inventory-20261202": [
+      6,
+      819295
+    ],
+    "outputs/usgs-copper-20261127": [
+      15,
+      87834
+    ],
+    "outputs/vsnl-history-review-20261130": [
+      17,
+      3060295
+    ],
+    "outputs/walkforward-leakage-20261221": [
+      29,
+      1237635
+    ]
+  },
+  "inventory_hashes": "Existing research/source manifests retain original hashes. This packaging inventory records paths and sizes, not a new full warehouse checksum.",
+  "credentials_included": false,
+  "bulk_data_included": false
+}

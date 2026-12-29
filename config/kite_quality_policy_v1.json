@@ -1,0 +1,22 @@
+{
+  "schema": "KITE_QUALITY_POLICY_V1",
+  "scope": "all 500 frozen current constituents, native daily and five-minute captures",
+  "purpose": "conditional single-timeframe analytical research datasets; not certified historical execution",
+  "source_integrity": "verify every COMPLETE request raw SHA256, response shape, parsed row count, symbol-token request binding and requested dates before publication",
+  "invalid_rows": "preserve originals and quarantine invalid schema, nonfinite/nonpositive OHLC, invalid OHLC ordering, negative/nonintegral volume, invalid IST timezone or out-of-request timestamps",
+  "daily_duplicates": "one observation per session; identical OHLCV duplicates keep earliest source timestamp and record all discarded source copies; conflicting versions quarantine the whole session",
+  "five_minute_duplicates": "identical timestamp and OHLCV copies deduplicated with audit; conflicting timestamp copies quarantine the session",
+  "five_minute_regular_session": "strict diagnostic template 09:15 through 15:25 IST, 75 starts; incomplete, malformed or nonstandard sessions excluded from usable stream but preserved in observed/quarantine with flags; no claim that every excluded session is a feed error",
+  "daily_session": "one structurally valid unique observation; no synthetic filling of missing dates",
+  "zero_volume": "preserve and flag; do not certify liquidity",
+  "daily_intraday_basis": "compare native daily high/low with independently re-aggregated valid intraday rows; flag if absolute difference exceeds max(0.05 INR, 0.001 times absolute daily field); single-timeframe streams retain flags; mixed-timeframe use is blocked until reconciliation",
+  "whole_session_gaps": "use independently observed raw NSE stock sessions only inside provider first/last observations; retain candidate gaps as uncertain and break analytical windows across them",
+  "window_boundaries": "reset across excluded sessions, independently observed missing sessions and known rights/merger/demerger events; unknown identity, ordinary dividend treatment, adjustment completeness and historical calendars remain explicit review flags",
+  "price_basis": "KITE_PROVIDER_ADJUSTED; no rescaling, interpolation or repeated corporate-action adjustment",
+  "execution_ready": false,
+  "warmup_and_trade_count": "strategy-specific requirements deferred; dataset windows carry actual counts, with no profitability-driven filtering",
+  "membership": "retrospective current constituent snapshot, not point-in-time historical membership",
+  "non_eq_members": "assess all 500, preserve BE/RR flags; RR streams are reference-only and current BE intraday eligibility remains REVIEW, never treated as historical shorting eligibility",
+  "publication": "publish two immutable research profiles and a separate latest pointer; preserve existing raw NSE warehouse and active backtest profile unchanged",
+  "workers": 6
+}

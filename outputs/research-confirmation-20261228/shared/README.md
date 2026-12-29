@@ -1,0 +1,11 @@
+# Shared-capital confirmation
+
+Twenty actual cash-account simulations: BASELINE, MARKET, SECTOR, BOTH and RSI2_PULLBACK × CENTRAL/HEAVY × alphabetical/reverse alphabetical competing-entry priority. Every cost and priority case uses the unchanged CENTRAL independent shadow-book annual admissions; no stock is chosen using later outcomes. Entry/exit actions are frozen baseline signals; they are resimulated with actual cash and capacity limits, not post-filtered saved trades.
+
+Initial cash ₹100,000, ₹25,000 per-entry notional, four maximum economic slots, no borrowing, unchanged 5% stop/10% target and STOP_FIRST/NATIVE path. Model fees are additional cash outlays. Cash-release delays use existing stock observation clocks, not verified historical settlement. Opening exits precede opening entries, but delayed cash proceeds cannot fund immediate entries. Unsupported boundaries freeze capital and slots without reset or forced liquidation. Frozen values are reference marks, not economic value bounds.
+
+Unchanged product_shared core supports symbol ascending/descending priorities only; dynamic earlier-PF ranking was not added. No priority was chosen retrospectively. Alternative LOW shared paths are not run; separate independent stress retains them. Current-universe bias, retrospective sector labels, uncertain provider adjustment basis and source flags remain. Case files retain participating stock source flags; all 500 stocks appear in stock_results.csv, including stocks never admitted.
+
+No reported shared portfolio PF is used as a stock-selection criterion. Results do not establish statistical significance or fresh out-of-sample profitability. Shared stock samples differ from independent samples because capital, fees, fill capacity and rejections matter. Frozen locks may prevent later entries. Prospective observation is inactive and no live order is authorized.
+
+All 20 cases completed; independent cash/trade/mark reconciliation passed for 2,738 fills, 1,359 closed trades and 54,420 marks. Twelve unresolved claim rows across cases are retained in unresolved_claims.csv. Two implementation fixtures passed. The first launch's Python forkserver socket restriction is preserved in shared-attempt1-forkserver-blocked; the accepted run uses explicit fork and has no failed numerical trials or tuned strategy parameters.

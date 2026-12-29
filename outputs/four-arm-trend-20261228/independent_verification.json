@@ -1,0 +1,4520 @@
+{
+  "status": "PASS",
+  "stocks": 500,
+  "aggregate_peer_panel_verified": true,
+  "independent_benchmark_states_verified": 6708,
+  "every_feature_endpoint_checked": true,
+  "every_signal_source_precedes_entry": true,
+  "every_selection_uses_prior_closed_trades": true,
+  "every_accepted_entry_gate_checked": true,
+  "not_second_resimulation_of_all_rejected_fills": true,
+  "counts": {
+    "features": 1733528,
+    "raw_buy_crosses": 16555,
+    "entry_gates_checked": 28051,
+    "closed_trade_pnls_checked": 27026,
+    "primary_daily_marks_checked": 14986088
+  },
+  "stocks_audit": [
+    {
+      "symbol": "360ONE",
+      "status": "PASS",
+      "features": 1752,
+      "raw_buy_crosses": 19,
+      "entry_gates_checked": 43,
+      "closed_trade_pnls_checked": 41,
+      "primary_daily_marks_checked": 14424
+    },
+    {
+      "symbol": "AADHARHFC",
+      "status": "PASS",
+      "features": 630,
+      "raw_buy_crosses": 5,
+      "entry_gates_checked": 5,
+      "closed_trade_pnls_checked": 5,
+      "primary_daily_marks_checked": 5200
+    },
+    {
+      "symbol": "AARTIIND",
+      "status": "PASS",
+      "features": 5278,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 65,
+      "closed_trade_pnls_checked": 61,
+      "primary_daily_marks_checked": 47088
+    },
+    {
+      "symbol": "AAVAS",
+      "status": "PASS",
+      "features": 1995,
+      "raw_buy_crosses": 17,
+      "entry_gates_checked": 45,
+      "closed_trade_pnls_checked": 45,
+      "primary_daily_marks_checked": 16288
+    },
+    {
+      "symbol": "ABB",
+      "status": "PASS",
+      "features": 5381,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 131,
+      "closed_trade_pnls_checked": 127,
+      "primary_daily_marks_checked": 47176
+    },
+    {
+      "symbol": "ABBOTINDIA",
+      "status": "PASS",
+      "features": 3915,
+      "raw_buy_crosses": 38,
+      "entry_gates_checked": 41,
+      "closed_trade_pnls_checked": 37,
+      "primary_daily_marks_checked": 33568
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "status": "PASS",
+      "features": 2246,
+      "raw_buy_crosses": 22,
+      "entry_gates_checked": 18,
+      "closed_trade_pnls_checked": 16,
+      "primary_daily_marks_checked": 18456
+    },
+    {
+      "symbol": "ABDL",
+      "status": "PASS",
+      "features": 597,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 4,
+      "closed_trade_pnls_checked": 4,
+      "primary_daily_marks_checked": 4936
+    },
+    {
+      "symbol": "ABREL",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 39,
+      "entry_gates_checked": 89,
+      "closed_trade_pnls_checked": 89,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "ABSLAMC",
+      "status": "PASS",
+      "features": 1271,
+      "raw_buy_crosses": 10,
+      "entry_gates_checked": 23,
+      "closed_trade_pnls_checked": 23,
+      "primary_daily_marks_checked": 10336
+    },
+    {
+      "symbol": "ACC",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 54,
+      "entry_gates_checked": 149,
+      "closed_trade_pnls_checked": 137,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "ACE",
+      "status": "PASS",
+      "features": 4683,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 54,
+      "closed_trade_pnls_checked": 54,
+      "primary_daily_marks_checked": 40016
+    },
+    {
+      "symbol": "ACMESOLAR",
+      "status": "PASS",
+      "features": 504,
+      "raw_buy_crosses": 3,
+      "entry_gates_checked": 10,
+      "closed_trade_pnls_checked": 10,
+      "primary_daily_marks_checked": 4192
+    },
+    {
+      "symbol": "ACUTAAS",
+      "status": "PASS",
+      "features": 1290,
+      "raw_buy_crosses": 16,
+      "entry_gates_checked": 31,
+      "closed_trade_pnls_checked": 31,
+      "primary_daily_marks_checked": 10488
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "status": "PASS",
+      "features": 2740,
+      "raw_buy_crosses": 30,
+      "entry_gates_checked": 62,
+      "closed_trade_pnls_checked": 62,
+      "primary_daily_marks_checked": 22568
+    },
+    {
+      "symbol": "ADANIENT",
+      "status": "PASS",
+      "features": 5755,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 84,
+      "closed_trade_pnls_checked": 84,
+      "primary_daily_marks_checked": 47648
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "status": "PASS",
+      "features": 2070,
+      "raw_buy_crosses": 19,
+      "entry_gates_checked": 41,
+      "closed_trade_pnls_checked": 41,
+      "primary_daily_marks_checked": 16888
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "status": "PASS",
+      "features": 4410,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 91,
+      "closed_trade_pnls_checked": 89,
+      "primary_daily_marks_checked": 37688
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "status": "PASS",
+      "features": 3987,
+      "raw_buy_crosses": 37,
+      "entry_gates_checked": 45,
+      "closed_trade_pnls_checked": 45,
+      "primary_daily_marks_checked": 34304
+    },
+    {
+      "symbol": "AEGISLOG",
+      "status": "PASS",
+      "features": 5300,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 50,
+      "closed_trade_pnls_checked": 50,
+      "primary_daily_marks_checked": 46960
+    },
+    {
+      "symbol": "AEGISVOPAK",
+      "status": "PASS",
+      "features": 370,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 6,
+      "closed_trade_pnls_checked": 6,
+      "primary_daily_marks_checked": 3120
+    },
+    {
+      "symbol": "AETHER",
+      "status": "PASS",
+      "features": 1111,
+      "raw_buy_crosses": 14,
+      "entry_gates_checked": 32,
+      "closed_trade_pnls_checked": 32,
+      "primary_daily_marks_checked": 9056
+    },
+    {
+      "symbol": "AFCONS",
+      "status": "PASS",
+      "features": 511,
+      "raw_buy_crosses": 5,
+      "entry_gates_checked": 14,
+      "closed_trade_pnls_checked": 14,
+      "primary_daily_marks_checked": 4248
+    },
+    {
+      "symbol": "AFFLE",
+      "status": "PASS",
+      "features": 1809,
+      "raw_buy_crosses": 20,
+      "entry_gates_checked": 47,
+      "closed_trade_pnls_checked": 47,
+      "primary_daily_marks_checked": 14640
+    },
+    {
+      "symbol": "AIAENG",
+      "status": "PASS",
+      "features": 4893,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 88,
+      "closed_trade_pnls_checked": 88,
+      "primary_daily_marks_checked": 41576
+    },
+    {
+      "symbol": "AIIL",
+      "status": "PASS",
+      "features": 645,
+      "raw_buy_crosses": 7,
+      "entry_gates_checked": 11,
+      "closed_trade_pnls_checked": 11,
+      "primary_daily_marks_checked": 5320
+    },
+    {
+      "symbol": "AJANTPHARM",
+      "status": "PASS",
+      "features": 5327,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 75,
+      "closed_trade_pnls_checked": 74,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "ALKEM",
+      "status": "PASS",
+      "features": 2643,
+      "raw_buy_crosses": 30,
+      "entry_gates_checked": 65,
+      "closed_trade_pnls_checked": 61,
+      "primary_daily_marks_checked": 21792
+    },
+    {
+      "symbol": "AMBER",
+      "status": "PASS",
+      "features": 2164,
+      "raw_buy_crosses": 26,
+      "entry_gates_checked": 58,
+      "closed_trade_pnls_checked": 58,
+      "primary_daily_marks_checked": 17640
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 59,
+      "entry_gates_checked": 114,
+      "closed_trade_pnls_checked": 98,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "status": "PASS",
+      "features": 1228,
+      "raw_buy_crosses": 11,
+      "entry_gates_checked": 23,
+      "closed_trade_pnls_checked": 23,
+      "primary_daily_marks_checked": 9992
+    },
+    {
+      "symbol": "ANANTRAJ",
+      "status": "PASS",
+      "features": 4642,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 30,
+      "closed_trade_pnls_checked": 30,
+      "primary_daily_marks_checked": 40000
+    },
+    {
+      "symbol": "ANGELONE",
+      "status": "PASS",
+      "features": 1524,
+      "raw_buy_crosses": 16,
+      "entry_gates_checked": 35,
+      "closed_trade_pnls_checked": 35,
+      "primary_daily_marks_checked": 12360
+    },
+    {
+      "symbol": "ANTHEM",
+      "status": "PASS",
+      "features": 335,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 8,
+      "closed_trade_pnls_checked": 8,
+      "primary_daily_marks_checked": 2840
+    },
+    {
+      "symbol": "ANURAS",
+      "status": "PASS",
+      "features": 1406,
+      "raw_buy_crosses": 14,
+      "entry_gates_checked": 36,
+      "closed_trade_pnls_checked": 34,
+      "primary_daily_marks_checked": 11416
+    },
+    {
+      "symbol": "APARINDS",
+      "status": "PASS",
+      "features": 5066,
+      "raw_buy_crosses": 42,
+      "entry_gates_checked": 34,
+      "closed_trade_pnls_checked": 30,
+      "primary_daily_marks_checked": 44408
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "status": "PASS",
+      "features": 3493,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 71,
+      "closed_trade_pnls_checked": 69,
+      "primary_daily_marks_checked": 29712
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 59,
+      "entry_gates_checked": 119,
+      "closed_trade_pnls_checked": 113,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "APOLLOTYRE",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 78,
+      "closed_trade_pnls_checked": 78,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "APTUS",
+      "status": "PASS",
+      "features": 1304,
+      "raw_buy_crosses": 13,
+      "entry_gates_checked": 27,
+      "closed_trade_pnls_checked": 27,
+      "primary_daily_marks_checked": 10600
+    },
+    {
+      "symbol": "ARE&M",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 80,
+      "closed_trade_pnls_checked": 80,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "ASAHIINDIA",
+      "status": "PASS",
+      "features": 5318,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 41,
+      "closed_trade_pnls_checked": 41,
+      "primary_daily_marks_checked": 47152
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "status": "PASS",
+      "features": 5329,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 60,
+      "closed_trade_pnls_checked": 60,
+      "primary_daily_marks_checked": 46744
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 113,
+      "closed_trade_pnls_checked": 105,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "ASTERDM",
+      "status": "PASS",
+      "features": 2146,
+      "raw_buy_crosses": 19,
+      "entry_gates_checked": 17,
+      "closed_trade_pnls_checked": 17,
+      "primary_daily_marks_checked": 17496
+    },
+    {
+      "symbol": "ASTRAL",
+      "status": "PASS",
+      "features": 4481,
+      "raw_buy_crosses": 40,
+      "entry_gates_checked": 62,
+      "closed_trade_pnls_checked": 60,
+      "primary_daily_marks_checked": 39064
+    },
+    {
+      "symbol": "ATGL",
+      "status": "PASS",
+      "features": 1994,
+      "raw_buy_crosses": 19,
+      "entry_gates_checked": 33,
+      "closed_trade_pnls_checked": 33,
+      "primary_daily_marks_checked": 16136
+    },
+    {
+      "symbol": "ATHERENERG",
+      "status": "PASS",
+      "features": 389,
+      "raw_buy_crosses": 3,
+      "entry_gates_checked": 9,
+      "closed_trade_pnls_checked": 9,
+      "primary_daily_marks_checked": 3272
+    },
+    {
+      "symbol": "ATUL",
+      "status": "PASS",
+      "features": 5362,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 71,
+      "closed_trade_pnls_checked": 71,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "AUBANK",
+      "status": "PASS",
+      "features": 2283,
+      "raw_buy_crosses": 26,
+      "entry_gates_checked": 78,
+      "closed_trade_pnls_checked": 76,
+      "primary_daily_marks_checked": 18752
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 104,
+      "closed_trade_pnls_checked": 94,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "AVANTIFEED",
+      "status": "PASS",
+      "features": 2796,
+      "raw_buy_crosses": 24,
+      "entry_gates_checked": 39,
+      "closed_trade_pnls_checked": 39,
+      "primary_daily_marks_checked": 23176
+    },
+    {
+      "symbol": "AWL",
+      "status": "PASS",
+      "features": 1098,
+      "raw_buy_crosses": 10,
+      "entry_gates_checked": 14,
+      "closed_trade_pnls_checked": 14,
+      "primary_daily_marks_checked": 9112
+    },
+    {
+      "symbol": "AXISBANK",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 54,
+      "entry_gates_checked": 128,
+      "closed_trade_pnls_checked": 122,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "AZAD",
+      "status": "PASS",
+      "features": 722,
+      "raw_buy_crosses": 7,
+      "entry_gates_checked": 18,
+      "closed_trade_pnls_checked": 14,
+      "primary_daily_marks_checked": 5944
+    },
+    {
+      "symbol": "BAGMANE",
+      "status": "PASS",
+      "features": 0,
+      "raw_buy_crosses": 0,
+      "entry_gates_checked": 0,
+      "closed_trade_pnls_checked": 0,
+      "primary_daily_marks_checked": 0
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "status": "PASS",
+      "features": 4290,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 116,
+      "closed_trade_pnls_checked": 106,
+      "primary_daily_marks_checked": 36728
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "status": "PASS",
+      "features": 4247,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 115,
+      "closed_trade_pnls_checked": 115,
+      "primary_daily_marks_checked": 36720
+    },
+    {
+      "symbol": "BAJAJHFL",
+      "status": "PASS",
+      "features": 545,
+      "raw_buy_crosses": 5,
+      "entry_gates_checked": 2,
+      "closed_trade_pnls_checked": 2,
+      "primary_daily_marks_checked": 4520
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 105,
+      "closed_trade_pnls_checked": 105,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "status": "PASS",
+      "features": 5299,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 88,
+      "closed_trade_pnls_checked": 84,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "BALKRISIND",
+      "status": "PASS",
+      "features": 4678,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 82,
+      "closed_trade_pnls_checked": 80,
+      "primary_daily_marks_checked": 41280
+    },
+    {
+      "symbol": "BALRAMCHIN",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 56,
+      "closed_trade_pnls_checked": 56,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "status": "PASS",
+      "features": 2126,
+      "raw_buy_crosses": 24,
+      "entry_gates_checked": 41,
+      "closed_trade_pnls_checked": 41,
+      "primary_daily_marks_checked": 17336
+    },
+    {
+      "symbol": "BANKBARODA",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 106,
+      "closed_trade_pnls_checked": 98,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BANKINDIA",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 55,
+      "entry_gates_checked": 80,
+      "closed_trade_pnls_checked": 77,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BATAINDIA",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 115,
+      "closed_trade_pnls_checked": 105,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BBOX",
+      "status": "PASS",
+      "features": 5396,
+      "raw_buy_crosses": 62,
+      "entry_gates_checked": 10,
+      "closed_trade_pnls_checked": 10,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "BDL",
+      "status": "PASS",
+      "features": 2128,
+      "raw_buy_crosses": 27,
+      "entry_gates_checked": 57,
+      "closed_trade_pnls_checked": 55,
+      "primary_daily_marks_checked": 17352
+    },
+    {
+      "symbol": "BEL",
+      "status": "PASS",
+      "features": 5366,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 88,
+      "closed_trade_pnls_checked": 82,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BELRISE",
+      "status": "PASS",
+      "features": 373,
+      "raw_buy_crosses": 3,
+      "entry_gates_checked": 5,
+      "closed_trade_pnls_checked": 5,
+      "primary_daily_marks_checked": 3144
+    },
+    {
+      "symbol": "BEML",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 116,
+      "closed_trade_pnls_checked": 112,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BERGEPAINT",
+      "status": "PASS",
+      "features": 5333,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 67,
+      "closed_trade_pnls_checked": 65,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BHARATCOAL",
+      "status": "PASS",
+      "features": 212,
+      "raw_buy_crosses": 1,
+      "entry_gates_checked": 2,
+      "closed_trade_pnls_checked": 2,
+      "primary_daily_marks_checked": 1856
+    },
+    {
+      "symbol": "BHARATFORG",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 42,
+      "entry_gates_checked": 114,
+      "closed_trade_pnls_checked": 106,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "status": "PASS",
+      "features": 5358,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 104,
+      "closed_trade_pnls_checked": 101,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "BHARTIHEXA",
+      "status": "PASS",
+      "features": 651,
+      "raw_buy_crosses": 7,
+      "entry_gates_checked": 12,
+      "closed_trade_pnls_checked": 12,
+      "primary_daily_marks_checked": 5368
+    },
+    {
+      "symbol": "BHEL",
+      "status": "PASS",
+      "features": 5366,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 91,
+      "closed_trade_pnls_checked": 81,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BIOCON",
+      "status": "PASS",
+      "features": 5150,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 94,
+      "closed_trade_pnls_checked": 78,
+      "primary_daily_marks_checked": 44776
+    },
+    {
+      "symbol": "BIRET",
+      "status": "PASS",
+      "features": 0,
+      "raw_buy_crosses": 0,
+      "entry_gates_checked": 0,
+      "closed_trade_pnls_checked": 0,
+      "primary_daily_marks_checked": 0
+    },
+    {
+      "symbol": "BLS",
+      "status": "PASS",
+      "features": 2526,
+      "raw_buy_crosses": 25,
+      "entry_gates_checked": 23,
+      "closed_trade_pnls_checked": 23,
+      "primary_daily_marks_checked": 20856
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 66,
+      "closed_trade_pnls_checked": 66,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "status": "PASS",
+      "features": 5382,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 82,
+      "closed_trade_pnls_checked": 78,
+      "primary_daily_marks_checked": 47288
+    },
+    {
+      "symbol": "BPCL",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 124,
+      "closed_trade_pnls_checked": 112,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "BRIGADE",
+      "status": "PASS",
+      "features": 4348,
+      "raw_buy_crosses": 38,
+      "entry_gates_checked": 37,
+      "closed_trade_pnls_checked": 37,
+      "primary_daily_marks_checked": 37512
+    },
+    {
+      "symbol": "BRITANNIA",
+      "status": "PASS",
+      "features": 5319,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 86,
+      "closed_trade_pnls_checked": 84,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "BSE",
+      "status": "PASS",
+      "features": 2388,
+      "raw_buy_crosses": 21,
+      "entry_gates_checked": 60,
+      "closed_trade_pnls_checked": 60,
+      "primary_daily_marks_checked": 19592
+    },
+    {
+      "symbol": "BSOFT",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 66,
+      "closed_trade_pnls_checked": 62,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "CAMS",
+      "status": "PASS",
+      "features": 1524,
+      "raw_buy_crosses": 17,
+      "entry_gates_checked": 52,
+      "closed_trade_pnls_checked": 50,
+      "primary_daily_marks_checked": 12360
+    },
+    {
+      "symbol": "CANBK",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 107,
+      "closed_trade_pnls_checked": 107,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "CANFINHOME",
+      "status": "PASS",
+      "features": 5318,
+      "raw_buy_crosses": 58,
+      "entry_gates_checked": 106,
+      "closed_trade_pnls_checked": 102,
+      "primary_daily_marks_checked": 47152
+    },
+    {
+      "symbol": "CANHLIFE",
+      "status": "PASS",
+      "features": 274,
+      "raw_buy_crosses": 2,
+      "entry_gates_checked": 4,
+      "closed_trade_pnls_checked": 4,
+      "primary_daily_marks_checked": 2352
+    },
+    {
+      "symbol": "CAPLIPOINT",
+      "status": "PASS",
+      "features": 2991,
+      "raw_buy_crosses": 33,
+      "entry_gates_checked": 53,
+      "closed_trade_pnls_checked": 49,
+      "primary_daily_marks_checked": 24736
+    },
+    {
+      "symbol": "CARBORUNIV",
+      "status": "PASS",
+      "features": 5351,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 58,
+      "closed_trade_pnls_checked": 58,
+      "primary_daily_marks_checked": 47152
+    },
+    {
+      "symbol": "CARTRADE",
+      "status": "PASS",
+      "features": 1306,
+      "raw_buy_crosses": 12,
+      "entry_gates_checked": 34,
+      "closed_trade_pnls_checked": 34,
+      "primary_daily_marks_checked": 10616
+    },
+    {
+      "symbol": "CASTROLIND",
+      "status": "PASS",
+      "features": 3051,
+      "raw_buy_crosses": 29,
+      "entry_gates_checked": 42,
+      "closed_trade_pnls_checked": 42,
+      "primary_daily_marks_checked": 25256
+    },
+    {
+      "symbol": "CCL",
+      "status": "PASS",
+      "features": 5084,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 42,
+      "closed_trade_pnls_checked": 42,
+      "primary_daily_marks_checked": 44520
+    },
+    {
+      "symbol": "CDSL",
+      "status": "PASS",
+      "features": 2289,
+      "raw_buy_crosses": 24,
+      "entry_gates_checked": 55,
+      "closed_trade_pnls_checked": 55,
+      "primary_daily_marks_checked": 18800
+    },
+    {
+      "symbol": "CEATLTD",
+      "status": "PASS",
+      "features": 4364,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 95,
+      "closed_trade_pnls_checked": 89,
+      "primary_daily_marks_checked": 37320
+    },
+    {
+      "symbol": "CEMPRO",
+      "status": "PASS",
+      "features": 4924,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 29,
+      "closed_trade_pnls_checked": 29,
+      "primary_daily_marks_checked": 46688
+    },
+    {
+      "symbol": "CENTRALBK",
+      "status": "PASS",
+      "features": 4459,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 43,
+      "closed_trade_pnls_checked": 43,
+      "primary_daily_marks_checked": 38240
+    },
+    {
+      "symbol": "CESC",
+      "status": "PASS",
+      "features": 5374,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 78,
+      "closed_trade_pnls_checked": 78,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "CGCL",
+      "status": "PASS",
+      "features": 3483,
+      "raw_buy_crosses": 34,
+      "entry_gates_checked": 28,
+      "closed_trade_pnls_checked": 28,
+      "primary_daily_marks_checked": 31472
+    },
+    {
+      "symbol": "CGPOWER",
+      "status": "PASS",
+      "features": 5266,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 70,
+      "closed_trade_pnls_checked": 70,
+      "primary_daily_marks_checked": 46880
+    },
+    {
+      "symbol": "CHAMBLFERT",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 72,
+      "closed_trade_pnls_checked": 70,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "CHENNPETRO",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 74,
+      "closed_trade_pnls_checked": 72,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "CHOICEIN",
+      "status": "PASS",
+      "features": 1148,
+      "raw_buy_crosses": 9,
+      "entry_gates_checked": 18,
+      "closed_trade_pnls_checked": 16,
+      "primary_daily_marks_checked": 9352
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "status": "PASS",
+      "features": 5339,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 74,
+      "closed_trade_pnls_checked": 74,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "CHOLAHLDNG",
+      "status": "PASS",
+      "features": 2233,
+      "raw_buy_crosses": 20,
+      "entry_gates_checked": 45,
+      "closed_trade_pnls_checked": 43,
+      "primary_daily_marks_checked": 18328
+    },
+    {
+      "symbol": "CIEINDIA",
+      "status": "PASS",
+      "features": 4408,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 68,
+      "closed_trade_pnls_checked": 64,
+      "primary_daily_marks_checked": 38152
+    },
+    {
+      "symbol": "CIPLA",
+      "status": "PASS",
+      "features": 5375,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 111,
+      "closed_trade_pnls_checked": 103,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "CLEAN",
+      "status": "PASS",
+      "features": 1328,
+      "raw_buy_crosses": 12,
+      "entry_gates_checked": 26,
+      "closed_trade_pnls_checked": 26,
+      "primary_daily_marks_checked": 10792
+    },
+    {
+      "symbol": "CLEANMAX",
+      "status": "PASS",
+      "features": 182,
+      "raw_buy_crosses": 2,
+      "entry_gates_checked": 2,
+      "closed_trade_pnls_checked": 0,
+      "primary_daily_marks_checked": 1616
+    },
+    {
+      "symbol": "CMPDI",
+      "status": "PASS",
+      "features": 164,
+      "raw_buy_crosses": 1,
+      "entry_gates_checked": 2,
+      "closed_trade_pnls_checked": 2,
+      "primary_daily_marks_checked": 1472
+    },
+    {
+      "symbol": "COALINDIA",
+      "status": "PASS",
+      "features": 3728,
+      "raw_buy_crosses": 35,
+      "entry_gates_checked": 58,
+      "closed_trade_pnls_checked": 58,
+      "primary_daily_marks_checked": 31912
+    },
+    {
+      "symbol": "COCHINSHIP",
+      "status": "PASS",
+      "features": 2259,
+      "raw_buy_crosses": 22,
+      "entry_gates_checked": 48,
+      "closed_trade_pnls_checked": 48,
+      "primary_daily_marks_checked": 18560
+    },
+    {
+      "symbol": "COFORGE",
+      "status": "PASS",
+      "features": 5078,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 119,
+      "closed_trade_pnls_checked": 119,
+      "primary_daily_marks_checked": 44152
+    },
+    {
+      "symbol": "COHANCE",
+      "status": "PASS",
+      "features": 1666,
+      "raw_buy_crosses": 18,
+      "entry_gates_checked": 41,
+      "closed_trade_pnls_checked": 41,
+      "primary_daily_marks_checked": 13496
+    },
+    {
+      "symbol": "COLPAL",
+      "status": "PASS",
+      "features": 4396,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 122,
+      "closed_trade_pnls_checked": 110,
+      "primary_daily_marks_checked": 37576
+    },
+    {
+      "symbol": "CONCOR",
+      "status": "PASS",
+      "features": 5319,
+      "raw_buy_crosses": 61,
+      "entry_gates_checked": 108,
+      "closed_trade_pnls_checked": 104,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "CONCORDBIO",
+      "status": "PASS",
+      "features": 811,
+      "raw_buy_crosses": 7,
+      "entry_gates_checked": 24,
+      "closed_trade_pnls_checked": 24,
+      "primary_daily_marks_checked": 6656
+    },
+    {
+      "symbol": "COROMANDEL",
+      "status": "PASS",
+      "features": 5319,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 75,
+      "closed_trade_pnls_checked": 64,
+      "primary_daily_marks_checked": 47144
+    },
+    {
+      "symbol": "CPPLUS",
+      "status": "PASS",
+      "features": 324,
+      "raw_buy_crosses": 3,
+      "entry_gates_checked": 7,
+      "closed_trade_pnls_checked": 7,
+      "primary_daily_marks_checked": 2752
+    },
+    {
+      "symbol": "CRAFTSMAN",
+      "status": "PASS",
+      "features": 1405,
+      "raw_buy_crosses": 14,
+      "entry_gates_checked": 41,
+      "closed_trade_pnls_checked": 41,
+      "primary_daily_marks_checked": 11408
+    },
+    {
+      "symbol": "CREDITACC",
+      "status": "PASS",
+      "features": 2024,
+      "raw_buy_crosses": 23,
+      "entry_gates_checked": 45,
+      "closed_trade_pnls_checked": 45,
+      "primary_daily_marks_checked": 16520
+    },
+    {
+      "symbol": "CRISIL",
+      "status": "PASS",
+      "features": 5286,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 109,
+      "closed_trade_pnls_checked": 105,
+      "primary_daily_marks_checked": 47104
+    },
+    {
+      "symbol": "CROMPTON",
+      "status": "PASS",
+      "features": 2549,
+      "raw_buy_crosses": 22,
+      "entry_gates_checked": 36,
+      "closed_trade_pnls_checked": 36,
+      "primary_daily_marks_checked": 21040
+    },
+    {
+      "symbol": "CUB",
+      "status": "PASS",
+      "features": 5284,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 53,
+      "closed_trade_pnls_checked": 53,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 109,
+      "closed_trade_pnls_checked": 105,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "CUPID",
+      "status": "PASS",
+      "features": 2425,
+      "raw_buy_crosses": 24,
+      "entry_gates_checked": 11,
+      "closed_trade_pnls_checked": 11,
+      "primary_daily_marks_checked": 20352
+    },
+    {
+      "symbol": "CYIENT",
+      "status": "PASS",
+      "features": 5339,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 85,
+      "closed_trade_pnls_checked": 85,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "DABUR",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 86,
+      "closed_trade_pnls_checked": 84,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "DALBHARAT",
+      "status": "PASS",
+      "features": 1934,
+      "raw_buy_crosses": 22,
+      "entry_gates_checked": 58,
+      "closed_trade_pnls_checked": 58,
+      "primary_daily_marks_checked": 15640
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "status": "PASS",
+      "features": 1220,
+      "raw_buy_crosses": 13,
+      "entry_gates_checked": 41,
+      "closed_trade_pnls_checked": 41,
+      "primary_daily_marks_checked": 9928
+    },
+    {
+      "symbol": "DEEPAKFERT",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 77,
+      "closed_trade_pnls_checked": 73,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "status": "PASS",
+      "features": 3225,
+      "raw_buy_crosses": 33,
+      "entry_gates_checked": 77,
+      "closed_trade_pnls_checked": 75,
+      "primary_daily_marks_checked": 31376
+    },
+    {
+      "symbol": "DELHIVERY",
+      "status": "PASS",
+      "features": 1119,
+      "raw_buy_crosses": 11,
+      "entry_gates_checked": 23,
+      "closed_trade_pnls_checked": 21,
+      "primary_daily_marks_checked": 9120
+    },
+    {
+      "symbol": "DEVYANI",
+      "status": "PASS",
+      "features": 1309,
+      "raw_buy_crosses": 17,
+      "entry_gates_checked": 31,
+      "closed_trade_pnls_checked": 31,
+      "primary_daily_marks_checked": 10640
+    },
+    {
+      "symbol": "DIVISLAB",
+      "status": "PASS",
+      "features": 5363,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 95,
+      "closed_trade_pnls_checked": 89,
+      "primary_daily_marks_checked": 46920
+    },
+    {
+      "symbol": "DIXON",
+      "status": "PASS",
+      "features": 2235,
+      "raw_buy_crosses": 17,
+      "entry_gates_checked": 42,
+      "closed_trade_pnls_checked": 42,
+      "primary_daily_marks_checked": 18368
+    },
+    {
+      "symbol": "DLF",
+      "status": "PASS",
+      "features": 4511,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 95,
+      "closed_trade_pnls_checked": 95,
+      "primary_daily_marks_checked": 38496
+    },
+    {
+      "symbol": "DMART",
+      "status": "PASS",
+      "features": 2358,
+      "raw_buy_crosses": 23,
+      "entry_gates_checked": 57,
+      "closed_trade_pnls_checked": 57,
+      "primary_daily_marks_checked": 19352
+    },
+    {
+      "symbol": "DOMS",
+      "status": "PASS",
+      "features": 727,
+      "raw_buy_crosses": 9,
+      "entry_gates_checked": 19,
+      "closed_trade_pnls_checked": 19,
+      "primary_daily_marks_checked": 5984
+    },
+    {
+      "symbol": "DRREDDY",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 56,
+      "entry_gates_checked": 129,
+      "closed_trade_pnls_checked": 108,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "ECLERX",
+      "status": "PASS",
+      "features": 4307,
+      "raw_buy_crosses": 40,
+      "entry_gates_checked": 55,
+      "closed_trade_pnls_checked": 55,
+      "primary_daily_marks_checked": 37504
+    },
+    {
+      "symbol": "EICHERMOT",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 97,
+      "closed_trade_pnls_checked": 87,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "EIDPARRY",
+      "status": "PASS",
+      "features": 5359,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 74,
+      "closed_trade_pnls_checked": 72,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "EIHOTEL",
+      "status": "PASS",
+      "features": 5299,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 49,
+      "closed_trade_pnls_checked": 49,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "ELECON",
+      "status": "PASS",
+      "features": 4683,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 42,
+      "closed_trade_pnls_checked": 42,
+      "primary_daily_marks_checked": 39992
+    },
+    {
+      "symbol": "ELGIEQUIP",
+      "status": "PASS",
+      "features": 5359,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 56,
+      "closed_trade_pnls_checked": 56,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "EMAMILTD",
+      "status": "PASS",
+      "features": 4677,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 86,
+      "closed_trade_pnls_checked": 78,
+      "primary_daily_marks_checked": 40304
+    },
+    {
+      "symbol": "EMBASSY",
+      "status": "PASS",
+      "features": 0,
+      "raw_buy_crosses": 0,
+      "entry_gates_checked": 0,
+      "closed_trade_pnls_checked": 0,
+      "primary_daily_marks_checked": 0
+    },
+    {
+      "symbol": "EMCURE",
+      "status": "PASS",
+      "features": 591,
+      "raw_buy_crosses": 8,
+      "entry_gates_checked": 15,
+      "closed_trade_pnls_checked": 13,
+      "primary_daily_marks_checked": 4888
+    },
+    {
+      "symbol": "EMMVEE",
+      "status": "PASS",
+      "features": 254,
+      "raw_buy_crosses": 2,
+      "entry_gates_checked": 1,
+      "closed_trade_pnls_checked": 1,
+      "primary_daily_marks_checked": 2192
+    },
+    {
+      "symbol": "ENDURANCE",
+      "status": "PASS",
+      "features": 2454,
+      "raw_buy_crosses": 26,
+      "entry_gates_checked": 54,
+      "closed_trade_pnls_checked": 54,
+      "primary_daily_marks_checked": 20184
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 62,
+      "closed_trade_pnls_checked": 62,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "ENRIN",
+      "status": "PASS",
+      "features": 357,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 6,
+      "closed_trade_pnls_checked": 4,
+      "primary_daily_marks_checked": 3016
+    },
+    {
+      "symbol": "ESCORTS",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 91,
+      "closed_trade_pnls_checked": 90,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "ETERNAL",
+      "status": "PASS",
+      "features": 1325,
+      "raw_buy_crosses": 12,
+      "entry_gates_checked": 14,
+      "closed_trade_pnls_checked": 14,
+      "primary_daily_marks_checked": 10768
+    },
+    {
+      "symbol": "EXIDEIND",
+      "status": "PASS",
+      "features": 5344,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 89,
+      "closed_trade_pnls_checked": 75,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "FACT",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 55,
+      "entry_gates_checked": 28,
+      "closed_trade_pnls_checked": 28,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "status": "PASS",
+      "features": 6667,
+      "raw_buy_crosses": 71,
+      "entry_gates_checked": 89,
+      "closed_trade_pnls_checked": 89,
+      "primary_daily_marks_checked": 53664
+    },
+    {
+      "symbol": "FINCABLES",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 68,
+      "closed_trade_pnls_checked": 64,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "FIRSTCRY",
+      "status": "PASS",
+      "features": 568,
+      "raw_buy_crosses": 5,
+      "entry_gates_checked": 16,
+      "closed_trade_pnls_checked": 16,
+      "primary_daily_marks_checked": 4704
+    },
+    {
+      "symbol": "FIVESTAR",
+      "status": "PASS",
+      "features": 996,
+      "raw_buy_crosses": 12,
+      "entry_gates_checked": 34,
+      "closed_trade_pnls_checked": 34,
+      "primary_daily_marks_checked": 8136
+    },
+    {
+      "symbol": "FLUOROCHEM",
+      "status": "PASS",
+      "features": 1766,
+      "raw_buy_crosses": 18,
+      "entry_gates_checked": 39,
+      "closed_trade_pnls_checked": 39,
+      "primary_daily_marks_checked": 14296
+    },
+    {
+      "symbol": "FORCEMOT",
+      "status": "PASS",
+      "features": 1707,
+      "raw_buy_crosses": 17,
+      "entry_gates_checked": 37,
+      "closed_trade_pnls_checked": 37,
+      "primary_daily_marks_checked": 13984
+    },
+    {
+      "symbol": "FORTIS",
+      "status": "PASS",
+      "features": 4552,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 64,
+      "closed_trade_pnls_checked": 64,
+      "primary_daily_marks_checked": 38824
+    },
+    {
+      "symbol": "FRACTAL",
+      "status": "PASS",
+      "features": 192,
+      "raw_buy_crosses": 1,
+      "entry_gates_checked": 2,
+      "closed_trade_pnls_checked": 0,
+      "primary_daily_marks_checked": 1696
+    },
+    {
+      "symbol": "FSL",
+      "status": "PASS",
+      "features": 4602,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 46,
+      "closed_trade_pnls_checked": 46,
+      "primary_daily_marks_checked": 39224
+    },
+    {
+      "symbol": "GABRIEL",
+      "status": "PASS",
+      "features": 4918,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 36,
+      "closed_trade_pnls_checked": 36,
+      "primary_daily_marks_checked": 42872
+    },
+    {
+      "symbol": "GAIL",
+      "status": "PASS",
+      "features": 5300,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 104,
+      "closed_trade_pnls_checked": 98,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "GALLANTT",
+      "status": "PASS",
+      "features": 4649,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 15,
+      "closed_trade_pnls_checked": 15,
+      "primary_daily_marks_checked": 40208
+    },
+    {
+      "symbol": "GESHIP",
+      "status": "PASS",
+      "features": 4660,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 79,
+      "closed_trade_pnls_checked": 79,
+      "primary_daily_marks_checked": 39688
+    },
+    {
+      "symbol": "GICRE",
+      "status": "PASS",
+      "features": 2231,
+      "raw_buy_crosses": 27,
+      "entry_gates_checked": 39,
+      "closed_trade_pnls_checked": 39,
+      "primary_daily_marks_checked": 18176
+    },
+    {
+      "symbol": "GILLETTE",
+      "status": "PASS",
+      "features": 5377,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 53,
+      "closed_trade_pnls_checked": 53,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "GLAND",
+      "status": "PASS",
+      "features": 1490,
+      "raw_buy_crosses": 13,
+      "entry_gates_checked": 37,
+      "closed_trade_pnls_checked": 37,
+      "primary_daily_marks_checked": 12088
+    },
+    {
+      "symbol": "GLAXO",
+      "status": "PASS",
+      "features": 5359,
+      "raw_buy_crosses": 54,
+      "entry_gates_checked": 83,
+      "closed_trade_pnls_checked": 70,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "GLENMARK",
+      "status": "PASS",
+      "features": 5372,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 116,
+      "closed_trade_pnls_checked": 110,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "GMDCLTD",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 33,
+      "closed_trade_pnls_checked": 33,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "GMRAIRPORT",
+      "status": "PASS",
+      "features": 4681,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 54,
+      "closed_trade_pnls_checked": 54,
+      "primary_daily_marks_checked": 40224
+    },
+    {
+      "symbol": "GODFRYPHLP",
+      "status": "PASS",
+      "features": 5309,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 81,
+      "closed_trade_pnls_checked": 81,
+      "primary_daily_marks_checked": 47104
+    },
+    {
+      "symbol": "GODREJCP",
+      "status": "PASS",
+      "features": 5358,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 101,
+      "closed_trade_pnls_checked": 91,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "GODREJIND",
+      "status": "PASS",
+      "features": 5335,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 0,
+      "closed_trade_pnls_checked": 0,
+      "primary_daily_marks_checked": 47000
+    },
+    {
+      "symbol": "GODREJPROP",
+      "status": "PASS",
+      "features": 3898,
+      "raw_buy_crosses": 40,
+      "entry_gates_checked": 102,
+      "closed_trade_pnls_checked": 98,
+      "primary_daily_marks_checked": 33592
+    },
+    {
+      "symbol": "GPIL",
+      "status": "PASS",
+      "features": 4745,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 50,
+      "closed_trade_pnls_checked": 48,
+      "primary_daily_marks_checked": 40880
+    },
+    {
+      "symbol": "GRANULES",
+      "status": "PASS",
+      "features": 4915,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 51,
+      "closed_trade_pnls_checked": 47,
+      "primary_daily_marks_checked": 42528
+    },
+    {
+      "symbol": "GRAPHITE",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 55,
+      "closed_trade_pnls_checked": 55,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "GRASIM",
+      "status": "PASS",
+      "features": 5320,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 135,
+      "closed_trade_pnls_checked": 121,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "GRAVITA",
+      "status": "PASS",
+      "features": 3720,
+      "raw_buy_crosses": 34,
+      "entry_gates_checked": 40,
+      "closed_trade_pnls_checked": 40,
+      "primary_daily_marks_checked": 31848
+    },
+    {
+      "symbol": "GROWW",
+      "status": "PASS",
+      "features": 258,
+      "raw_buy_crosses": 3,
+      "entry_gates_checked": 3,
+      "closed_trade_pnls_checked": 3,
+      "primary_daily_marks_checked": 2224
+    },
+    {
+      "symbol": "GRSE",
+      "status": "PASS",
+      "features": 1994,
+      "raw_buy_crosses": 22,
+      "entry_gates_checked": 44,
+      "closed_trade_pnls_checked": 42,
+      "primary_daily_marks_checked": 16272
+    },
+    {
+      "symbol": "GVT&D",
+      "status": "PASS",
+      "features": 4247,
+      "raw_buy_crosses": 40,
+      "entry_gates_checked": 47,
+      "closed_trade_pnls_checked": 43,
+      "primary_daily_marks_checked": 36528
+    },
+    {
+      "symbol": "HAL",
+      "status": "PASS",
+      "features": 2125,
+      "raw_buy_crosses": 21,
+      "entry_gates_checked": 58,
+      "closed_trade_pnls_checked": 58,
+      "primary_daily_marks_checked": 17328
+    },
+    {
+      "symbol": "HAVELLS",
+      "status": "PASS",
+      "features": 5385,
+      "raw_buy_crosses": 54,
+      "entry_gates_checked": 120,
+      "closed_trade_pnls_checked": 116,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "HBLENGINE",
+      "status": "PASS",
+      "features": 4592,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 26,
+      "closed_trade_pnls_checked": 26,
+      "primary_daily_marks_checked": 39464
+    },
+    {
+      "symbol": "HCLTECH",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 54,
+      "entry_gates_checked": 147,
+      "closed_trade_pnls_checked": 139,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "HDBFS",
+      "status": "PASS",
+      "features": 348,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 8,
+      "closed_trade_pnls_checked": 8,
+      "primary_daily_marks_checked": 2944
+    },
+    {
+      "symbol": "HDFCAMC",
+      "status": "PASS",
+      "features": 2035,
+      "raw_buy_crosses": 17,
+      "entry_gates_checked": 46,
+      "closed_trade_pnls_checked": 46,
+      "primary_daily_marks_checked": 16608
+    },
+    {
+      "symbol": "HDFCBANK",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 135,
+      "closed_trade_pnls_checked": 123,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "status": "PASS",
+      "features": 2214,
+      "raw_buy_crosses": 25,
+      "entry_gates_checked": 69,
+      "closed_trade_pnls_checked": 69,
+      "primary_daily_marks_checked": 18040
+    },
+    {
+      "symbol": "HEGAM",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 76,
+      "closed_trade_pnls_checked": 76,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 126,
+      "closed_trade_pnls_checked": 112,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "HEXT",
+      "status": "PASS",
+      "features": 436,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 10,
+      "closed_trade_pnls_checked": 10,
+      "primary_daily_marks_checked": 3648
+    },
+    {
+      "symbol": "HFCL",
+      "status": "PASS",
+      "features": 3643,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 33,
+      "closed_trade_pnls_checked": 33,
+      "primary_daily_marks_checked": 31232
+    },
+    {
+      "symbol": "HINDALCO",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 87,
+      "closed_trade_pnls_checked": 83,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "HINDCOPPER",
+      "status": "PASS",
+      "features": 3915,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 49,
+      "closed_trade_pnls_checked": 49,
+      "primary_daily_marks_checked": 33568
+    },
+    {
+      "symbol": "HINDPETRO",
+      "status": "PASS",
+      "features": 5340,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 99,
+      "closed_trade_pnls_checked": 87,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "status": "PASS",
+      "features": 5360,
+      "raw_buy_crosses": 56,
+      "entry_gates_checked": 142,
+      "closed_trade_pnls_checked": 138,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "HINDZINC",
+      "status": "PASS",
+      "features": 4980,
+      "raw_buy_crosses": 68,
+      "entry_gates_checked": 161,
+      "closed_trade_pnls_checked": 161,
+      "primary_daily_marks_checked": 40328
+    },
+    {
+      "symbol": "HOMEFIRST",
+      "status": "PASS",
+      "features": 1440,
+      "raw_buy_crosses": 19,
+      "entry_gates_checked": 50,
+      "closed_trade_pnls_checked": 50,
+      "primary_daily_marks_checked": 11688
+    },
+    {
+      "symbol": "HONASA",
+      "status": "PASS",
+      "features": 757,
+      "raw_buy_crosses": 7,
+      "entry_gates_checked": 10,
+      "closed_trade_pnls_checked": 10,
+      "primary_daily_marks_checked": 6224
+    },
+    {
+      "symbol": "HONAUT",
+      "status": "PASS",
+      "features": 5377,
+      "raw_buy_crosses": 40,
+      "entry_gates_checked": 6,
+      "closed_trade_pnls_checked": 6,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "HSCL",
+      "status": "PASS",
+      "features": 4575,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 46,
+      "closed_trade_pnls_checked": 46,
+      "primary_daily_marks_checked": 39168
+    },
+    {
+      "symbol": "HUDCO",
+      "status": "PASS",
+      "features": 2318,
+      "raw_buy_crosses": 24,
+      "entry_gates_checked": 35,
+      "closed_trade_pnls_checked": 35,
+      "primary_daily_marks_checked": 19032
+    },
+    {
+      "symbol": "HYUNDAI",
+      "status": "PASS",
+      "features": 520,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 9,
+      "closed_trade_pnls_checked": 9,
+      "primary_daily_marks_checked": 4320
+    },
+    {
+      "symbol": "ICICIAMC",
+      "status": "PASS",
+      "features": 231,
+      "raw_buy_crosses": 3,
+      "entry_gates_checked": 5,
+      "closed_trade_pnls_checked": 3,
+      "primary_daily_marks_checked": 2008
+    },
+    {
+      "symbol": "ICICIBANK",
+      "status": "PASS",
+      "features": 5357,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 119,
+      "closed_trade_pnls_checked": 109,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "ICICIGI",
+      "status": "PASS",
+      "features": 2233,
+      "raw_buy_crosses": 23,
+      "entry_gates_checked": 58,
+      "closed_trade_pnls_checked": 58,
+      "primary_daily_marks_checked": 18312
+    },
+    {
+      "symbol": "ICICILIFE",
+      "status": "PASS",
+      "features": 2454,
+      "raw_buy_crosses": 22,
+      "entry_gates_checked": 45,
+      "closed_trade_pnls_checked": 45,
+      "primary_daily_marks_checked": 20280
+    },
+    {
+      "symbol": "IDBI",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 78,
+      "closed_trade_pnls_checked": 74,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "IDEA",
+      "status": "PASS",
+      "features": 4571,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 65,
+      "closed_trade_pnls_checked": 65,
+      "primary_daily_marks_checked": 39136
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "status": "PASS",
+      "features": 2674,
+      "raw_buy_crosses": 26,
+      "entry_gates_checked": 58,
+      "closed_trade_pnls_checked": 58,
+      "primary_daily_marks_checked": 22040
+    },
+    {
+      "symbol": "IEX",
+      "status": "PASS",
+      "features": 2233,
+      "raw_buy_crosses": 25,
+      "entry_gates_checked": 37,
+      "closed_trade_pnls_checked": 37,
+      "primary_daily_marks_checked": 18192
+    },
+    {
+      "symbol": "IFCI",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 42,
+      "closed_trade_pnls_checked": 42,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "IGIL",
+      "status": "PASS",
+      "features": 479,
+      "raw_buy_crosses": 7,
+      "entry_gates_checked": 15,
+      "closed_trade_pnls_checked": 15,
+      "primary_daily_marks_checked": 3992
+    },
+    {
+      "symbol": "IGL",
+      "status": "PASS",
+      "features": 5206,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 82,
+      "closed_trade_pnls_checked": 76,
+      "primary_daily_marks_checked": 45336
+    },
+    {
+      "symbol": "IIFL",
+      "status": "PASS",
+      "features": 4904,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 67,
+      "closed_trade_pnls_checked": 67,
+      "primary_daily_marks_checked": 42728
+    },
+    {
+      "symbol": "IKS",
+      "status": "PASS",
+      "features": 480,
+      "raw_buy_crosses": 5,
+      "entry_gates_checked": 9,
+      "closed_trade_pnls_checked": 9,
+      "primary_daily_marks_checked": 4000
+    },
+    {
+      "symbol": "INDHOTEL",
+      "status": "PASS",
+      "features": 5349,
+      "raw_buy_crosses": 54,
+      "entry_gates_checked": 50,
+      "closed_trade_pnls_checked": 50,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "INDIACEM",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 85,
+      "closed_trade_pnls_checked": 81,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "INDIAMART",
+      "status": "PASS",
+      "features": 1834,
+      "raw_buy_crosses": 21,
+      "entry_gates_checked": 59,
+      "closed_trade_pnls_checked": 59,
+      "primary_daily_marks_checked": 14840
+    },
+    {
+      "symbol": "INDIANB",
+      "status": "PASS",
+      "features": 4597,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 87,
+      "closed_trade_pnls_checked": 87,
+      "primary_daily_marks_checked": 39184
+    },
+    {
+      "symbol": "INDIGO",
+      "status": "PASS",
+      "features": 2672,
+      "raw_buy_crosses": 26,
+      "entry_gates_checked": 59,
+      "closed_trade_pnls_checked": 59,
+      "primary_daily_marks_checked": 22024
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 39,
+      "entry_gates_checked": 76,
+      "closed_trade_pnls_checked": 72,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "status": "PASS",
+      "features": 3297,
+      "raw_buy_crosses": 35,
+      "entry_gates_checked": 63,
+      "closed_trade_pnls_checked": 63,
+      "primary_daily_marks_checked": 27664
+    },
+    {
+      "symbol": "INFY",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 127,
+      "closed_trade_pnls_checked": 119,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "INOXINDIA",
+      "status": "PASS",
+      "features": 726,
+      "raw_buy_crosses": 7,
+      "entry_gates_checked": 22,
+      "closed_trade_pnls_checked": 22,
+      "primary_daily_marks_checked": 5976
+    },
+    {
+      "symbol": "INOXWIND",
+      "status": "PASS",
+      "features": 2799,
+      "raw_buy_crosses": 32,
+      "entry_gates_checked": 41,
+      "closed_trade_pnls_checked": 41,
+      "primary_daily_marks_checked": 23200
+    },
+    {
+      "symbol": "INTELLECT",
+      "status": "PASS",
+      "features": 2833,
+      "raw_buy_crosses": 26,
+      "entry_gates_checked": 47,
+      "closed_trade_pnls_checked": 47,
+      "primary_daily_marks_checked": 23632
+    },
+    {
+      "symbol": "IOB",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 59,
+      "entry_gates_checked": 62,
+      "closed_trade_pnls_checked": 60,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "IOC",
+      "status": "PASS",
+      "features": 5303,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 84,
+      "closed_trade_pnls_checked": 82,
+      "primary_daily_marks_checked": 46560
+    },
+    {
+      "symbol": "IPCALAB",
+      "status": "PASS",
+      "features": 5359,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 111,
+      "closed_trade_pnls_checked": 111,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "IRB",
+      "status": "PASS",
+      "features": 4348,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 73,
+      "closed_trade_pnls_checked": 72,
+      "primary_daily_marks_checked": 37192
+    },
+    {
+      "symbol": "IRCON",
+      "status": "PASS",
+      "features": 2000,
+      "raw_buy_crosses": 21,
+      "entry_gates_checked": 24,
+      "closed_trade_pnls_checked": 24,
+      "primary_daily_marks_checked": 16328
+    },
+    {
+      "symbol": "IRCTC",
+      "status": "PASS",
+      "features": 1768,
+      "raw_buy_crosses": 16,
+      "entry_gates_checked": 50,
+      "closed_trade_pnls_checked": 50,
+      "primary_daily_marks_checked": 14312
+    },
+    {
+      "symbol": "IREDA",
+      "status": "PASS",
+      "features": 742,
+      "raw_buy_crosses": 6,
+      "entry_gates_checked": 20,
+      "closed_trade_pnls_checked": 20,
+      "primary_daily_marks_checked": 6104
+    },
+    {
+      "symbol": "IRFC",
+      "status": "PASS",
+      "features": 1443,
+      "raw_buy_crosses": 16,
+      "entry_gates_checked": 20,
+      "closed_trade_pnls_checked": 20,
+      "primary_daily_marks_checked": 11712
+    },
+    {
+      "symbol": "ITC",
+      "status": "PASS",
+      "features": 5358,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 79,
+      "closed_trade_pnls_checked": 72,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "ITCHOTELS",
+      "status": "PASS",
+      "features": 452,
+      "raw_buy_crosses": 3,
+      "entry_gates_checked": 5,
+      "closed_trade_pnls_checked": 5,
+      "primary_daily_marks_checked": 3776
+    },
+    {
+      "symbol": "ITI",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 31,
+      "closed_trade_pnls_checked": 31,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "J&KBANK",
+      "status": "PASS",
+      "features": 5377,
+      "raw_buy_crosses": 55,
+      "entry_gates_checked": 57,
+      "closed_trade_pnls_checked": 53,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "JAINREC",
+      "status": "PASS",
+      "features": 285,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 7,
+      "closed_trade_pnls_checked": 7,
+      "primary_daily_marks_checked": 2440
+    },
+    {
+      "symbol": "JBMA",
+      "status": "PASS",
+      "features": 4154,
+      "raw_buy_crosses": 35,
+      "entry_gates_checked": 25,
+      "closed_trade_pnls_checked": 25,
+      "primary_daily_marks_checked": 41992
+    },
+    {
+      "symbol": "JINDALSAW",
+      "status": "PASS",
+      "features": 5405,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 66,
+      "closed_trade_pnls_checked": 66,
+      "primary_daily_marks_checked": 47328
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 42,
+      "entry_gates_checked": 103,
+      "closed_trade_pnls_checked": 103,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "JIOFIN",
+      "status": "PASS",
+      "features": 810,
+      "raw_buy_crosses": 9,
+      "entry_gates_checked": 18,
+      "closed_trade_pnls_checked": 18,
+      "primary_daily_marks_checked": 6648
+    },
+    {
+      "symbol": "JKCEMENT",
+      "status": "PASS",
+      "features": 4775,
+      "raw_buy_crosses": 42,
+      "entry_gates_checked": 63,
+      "closed_trade_pnls_checked": 63,
+      "primary_daily_marks_checked": 41088
+    },
+    {
+      "symbol": "JKTYRE",
+      "status": "PASS",
+      "features": 4565,
+      "raw_buy_crosses": 41,
+      "entry_gates_checked": 64,
+      "closed_trade_pnls_checked": 60,
+      "primary_daily_marks_checked": 39088
+    },
+    {
+      "symbol": "JMFINANCIL",
+      "status": "PASS",
+      "features": 4663,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 33,
+      "closed_trade_pnls_checked": 33,
+      "primary_daily_marks_checked": 39944
+    },
+    {
+      "symbol": "JPPOWER",
+      "status": "PASS",
+      "features": 4961,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 32,
+      "closed_trade_pnls_checked": 32,
+      "primary_daily_marks_checked": 42896
+    },
+    {
+      "symbol": "JSL",
+      "status": "PASS",
+      "features": 5612,
+      "raw_buy_crosses": 56,
+      "entry_gates_checked": 54,
+      "closed_trade_pnls_checked": 54,
+      "primary_daily_marks_checked": 45864
+    },
+    {
+      "symbol": "JSWCEMENT",
+      "status": "PASS",
+      "features": 317,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 6,
+      "closed_trade_pnls_checked": 6,
+      "primary_daily_marks_checked": 2696
+    },
+    {
+      "symbol": "JSWENERGY",
+      "status": "PASS",
+      "features": 3919,
+      "raw_buy_crosses": 35,
+      "entry_gates_checked": 54,
+      "closed_trade_pnls_checked": 54,
+      "primary_daily_marks_checked": 33600
+    },
+    {
+      "symbol": "JSWINFRA",
+      "status": "PASS",
+      "features": 781,
+      "raw_buy_crosses": 10,
+      "entry_gates_checked": 16,
+      "closed_trade_pnls_checked": 16,
+      "primary_daily_marks_checked": 6416
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "status": "PASS",
+      "features": 4977,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 125,
+      "closed_trade_pnls_checked": 123,
+      "primary_daily_marks_checked": 43024
+    },
+    {
+      "symbol": "JUBLFOOD",
+      "status": "PASS",
+      "features": 3915,
+      "raw_buy_crosses": 32,
+      "entry_gates_checked": 48,
+      "closed_trade_pnls_checked": 48,
+      "primary_daily_marks_checked": 33408
+    },
+    {
+      "symbol": "JUBLINGREA",
+      "status": "PASS",
+      "features": 1409,
+      "raw_buy_crosses": 17,
+      "entry_gates_checked": 36,
+      "closed_trade_pnls_checked": 36,
+      "primary_daily_marks_checked": 11440
+    },
+    {
+      "symbol": "JWL",
+      "status": "PASS",
+      "features": 3669,
+      "raw_buy_crosses": 41,
+      "entry_gates_checked": 20,
+      "closed_trade_pnls_checked": 20,
+      "primary_daily_marks_checked": 31560
+    },
+    {
+      "symbol": "JYOTICNC",
+      "status": "PASS",
+      "features": 709,
+      "raw_buy_crosses": 8,
+      "entry_gates_checked": 13,
+      "closed_trade_pnls_checked": 13,
+      "primary_daily_marks_checked": 5840
+    },
+    {
+      "symbol": "KAJARIACER",
+      "status": "PASS",
+      "features": 5377,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 71,
+      "closed_trade_pnls_checked": 67,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "status": "PASS",
+      "features": 1404,
+      "raw_buy_crosses": 14,
+      "entry_gates_checked": 28,
+      "closed_trade_pnls_checked": 28,
+      "primary_daily_marks_checked": 11400
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "status": "PASS",
+      "features": 5293,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 37,
+      "closed_trade_pnls_checked": 37,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "KAYNES",
+      "status": "PASS",
+      "features": 995,
+      "raw_buy_crosses": 7,
+      "entry_gates_checked": 19,
+      "closed_trade_pnls_checked": 19,
+      "primary_daily_marks_checked": 8128
+    },
+    {
+      "symbol": "KEC",
+      "status": "PASS",
+      "features": 4757,
+      "raw_buy_crosses": 41,
+      "entry_gates_checked": 45,
+      "closed_trade_pnls_checked": 45,
+      "primary_daily_marks_checked": 41104
+    },
+    {
+      "symbol": "KEI",
+      "status": "PASS",
+      "features": 4748,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 64,
+      "closed_trade_pnls_checked": 64,
+      "primary_daily_marks_checked": 41032
+    },
+    {
+      "symbol": "KFINTECH",
+      "status": "PASS",
+      "features": 968,
+      "raw_buy_crosses": 12,
+      "entry_gates_checked": 30,
+      "closed_trade_pnls_checked": 30,
+      "primary_daily_marks_checked": 7912
+    },
+    {
+      "symbol": "KIMS",
+      "status": "PASS",
+      "features": 1343,
+      "raw_buy_crosses": 13,
+      "entry_gates_checked": 25,
+      "closed_trade_pnls_checked": 25,
+      "primary_daily_marks_checked": 10912
+    },
+    {
+      "symbol": "KIRLOSBROS",
+      "status": "PASS",
+      "features": 3869,
+      "raw_buy_crosses": 34,
+      "entry_gates_checked": 28,
+      "closed_trade_pnls_checked": 28,
+      "primary_daily_marks_checked": 33040
+    },
+    {
+      "symbol": "KIRLOSENG",
+      "status": "PASS",
+      "features": 3694,
+      "raw_buy_crosses": 32,
+      "entry_gates_checked": 25,
+      "closed_trade_pnls_checked": 25,
+      "primary_daily_marks_checked": 31640
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 58,
+      "entry_gates_checked": 144,
+      "closed_trade_pnls_checked": 132,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "KPIL",
+      "status": "PASS",
+      "features": 5367,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 58,
+      "closed_trade_pnls_checked": 54,
+      "primary_daily_marks_checked": 47264
+    },
+    {
+      "symbol": "KPITTECH",
+      "status": "PASS",
+      "features": 1884,
+      "raw_buy_crosses": 19,
+      "entry_gates_checked": 34,
+      "closed_trade_pnls_checked": 34,
+      "primary_daily_marks_checked": 15240
+    },
+    {
+      "symbol": "KPRMILL",
+      "status": "PASS",
+      "features": 4453,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 52,
+      "closed_trade_pnls_checked": 50,
+      "primary_daily_marks_checked": 38192
+    },
+    {
+      "symbol": "KSB",
+      "status": "PASS",
+      "features": 5377,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 42,
+      "closed_trade_pnls_checked": 38,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "LALPATHLAB",
+      "status": "PASS",
+      "features": 2643,
+      "raw_buy_crosses": 23,
+      "entry_gates_checked": 50,
+      "closed_trade_pnls_checked": 48,
+      "primary_daily_marks_checked": 21792
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "status": "PASS",
+      "features": 2421,
+      "raw_buy_crosses": 27,
+      "entry_gates_checked": 54,
+      "closed_trade_pnls_checked": 54,
+      "primary_daily_marks_checked": 19856
+    },
+    {
+      "symbol": "LEMONTREE",
+      "status": "PASS",
+      "features": 2119,
+      "raw_buy_crosses": 27,
+      "entry_gates_checked": 25,
+      "closed_trade_pnls_checked": 25,
+      "primary_daily_marks_checked": 17280
+    },
+    {
+      "symbol": "LENSKART",
+      "status": "PASS",
+      "features": 260,
+      "raw_buy_crosses": 2,
+      "entry_gates_checked": 4,
+      "closed_trade_pnls_checked": 4,
+      "primary_daily_marks_checked": 2240
+    },
+    {
+      "symbol": "LGEINDIA",
+      "status": "PASS",
+      "features": 277,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 7,
+      "closed_trade_pnls_checked": 7,
+      "primary_daily_marks_checked": 2376
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 93,
+      "closed_trade_pnls_checked": 93,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "LICI",
+      "status": "PASS",
+      "features": 1124,
+      "raw_buy_crosses": 11,
+      "entry_gates_checked": 38,
+      "closed_trade_pnls_checked": 36,
+      "primary_daily_marks_checked": 9160
+    },
+    {
+      "symbol": "LINDEINDIA",
+      "status": "PASS",
+      "features": 5380,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 49,
+      "closed_trade_pnls_checked": 49,
+      "primary_daily_marks_checked": 47168
+    },
+    {
+      "symbol": "LLOYDSME",
+      "status": "PASS",
+      "features": 834,
+      "raw_buy_crosses": 8,
+      "entry_gates_checked": 17,
+      "closed_trade_pnls_checked": 17,
+      "primary_daily_marks_checked": 6840
+    },
+    {
+      "symbol": "LODHA",
+      "status": "PASS",
+      "features": 1391,
+      "raw_buy_crosses": 12,
+      "entry_gates_checked": 33,
+      "closed_trade_pnls_checked": 33,
+      "primary_daily_marks_checked": 11296
+    },
+    {
+      "symbol": "LT",
+      "status": "PASS",
+      "features": 5106,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 137,
+      "closed_trade_pnls_checked": 133,
+      "primary_daily_marks_checked": 44536
+    },
+    {
+      "symbol": "LTF",
+      "status": "PASS",
+      "features": 3514,
+      "raw_buy_crosses": 34,
+      "entry_gates_checked": 60,
+      "closed_trade_pnls_checked": 60,
+      "primary_daily_marks_checked": 30360
+    },
+    {
+      "symbol": "LTFOODS",
+      "status": "PASS",
+      "features": 4624,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 19,
+      "closed_trade_pnls_checked": 19,
+      "primary_daily_marks_checked": 39560
+    },
+    {
+      "symbol": "LTM",
+      "status": "PASS",
+      "features": 2501,
+      "raw_buy_crosses": 22,
+      "entry_gates_checked": 69,
+      "closed_trade_pnls_checked": 65,
+      "primary_daily_marks_checked": 20656
+    },
+    {
+      "symbol": "LTTS",
+      "status": "PASS",
+      "features": 2458,
+      "raw_buy_crosses": 26,
+      "entry_gates_checked": 59,
+      "closed_trade_pnls_checked": 59,
+      "primary_daily_marks_checked": 20312
+    },
+    {
+      "symbol": "LUPIN",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 56,
+      "entry_gates_checked": 136,
+      "closed_trade_pnls_checked": 126,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "M&M",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 56,
+      "entry_gates_checked": 137,
+      "closed_trade_pnls_checked": 119,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "M&MFIN",
+      "status": "PASS",
+      "features": 4733,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 78,
+      "closed_trade_pnls_checked": 78,
+      "primary_daily_marks_checked": 41072
+    },
+    {
+      "symbol": "MAHABANK",
+      "status": "PASS",
+      "features": 5150,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 20,
+      "closed_trade_pnls_checked": 18,
+      "primary_daily_marks_checked": 44760
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "status": "PASS",
+      "features": 3818,
+      "raw_buy_crosses": 38,
+      "entry_gates_checked": 31,
+      "closed_trade_pnls_checked": 31,
+      "primary_daily_marks_checked": 32632
+    },
+    {
+      "symbol": "MANKIND",
+      "status": "PASS",
+      "features": 882,
+      "raw_buy_crosses": 12,
+      "entry_gates_checked": 29,
+      "closed_trade_pnls_checked": 29,
+      "primary_daily_marks_checked": 7224
+    },
+    {
+      "symbol": "MARICO",
+      "status": "PASS",
+      "features": 5397,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 66,
+      "closed_trade_pnls_checked": 63,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "MARUTI",
+      "status": "PASS",
+      "features": 5289,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 138,
+      "closed_trade_pnls_checked": 126,
+      "primary_daily_marks_checked": 46280
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "status": "PASS",
+      "features": 1554,
+      "raw_buy_crosses": 19,
+      "entry_gates_checked": 50,
+      "closed_trade_pnls_checked": 50,
+      "primary_daily_marks_checked": 12600
+    },
+    {
+      "symbol": "MAZDOCK",
+      "status": "PASS",
+      "features": 1519,
+      "raw_buy_crosses": 15,
+      "entry_gates_checked": 47,
+      "closed_trade_pnls_checked": 43,
+      "primary_daily_marks_checked": 12320
+    },
+    {
+      "symbol": "MCX",
+      "status": "PASS",
+      "features": 3456,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 99,
+      "closed_trade_pnls_checked": 99,
+      "primary_daily_marks_checked": 29256
+    },
+    {
+      "symbol": "MEDANTA",
+      "status": "PASS",
+      "features": 999,
+      "raw_buy_crosses": 11,
+      "entry_gates_checked": 29,
+      "closed_trade_pnls_checked": 29,
+      "primary_daily_marks_checked": 8160
+    },
+    {
+      "symbol": "MEESHO",
+      "status": "PASS",
+      "features": 238,
+      "raw_buy_crosses": 2,
+      "entry_gates_checked": 4,
+      "closed_trade_pnls_checked": 4,
+      "primary_daily_marks_checked": 2064
+    },
+    {
+      "symbol": "MFSL",
+      "status": "PASS",
+      "features": 6419,
+      "raw_buy_crosses": 68,
+      "entry_gates_checked": 113,
+      "closed_trade_pnls_checked": 113,
+      "primary_daily_marks_checked": 52480
+    },
+    {
+      "symbol": "MGL",
+      "status": "PASS",
+      "features": 2514,
+      "raw_buy_crosses": 24,
+      "entry_gates_checked": 60,
+      "closed_trade_pnls_checked": 60,
+      "primary_daily_marks_checked": 20760
+    },
+    {
+      "symbol": "MINDACORP",
+      "status": "PASS",
+      "features": 2923,
+      "raw_buy_crosses": 29,
+      "entry_gates_checked": 39,
+      "closed_trade_pnls_checked": 39,
+      "primary_daily_marks_checked": 25936
+    },
+    {
+      "symbol": "MMTC",
+      "status": "PASS",
+      "features": 3875,
+      "raw_buy_crosses": 38,
+      "entry_gates_checked": 24,
+      "closed_trade_pnls_checked": 24,
+      "primary_daily_marks_checked": 33568
+    },
+    {
+      "symbol": "MOTHERSON",
+      "status": "PASS",
+      "features": 5213,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 50,
+      "closed_trade_pnls_checked": 39,
+      "primary_daily_marks_checked": 47240
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "status": "PASS",
+      "features": 4483,
+      "raw_buy_crosses": 41,
+      "entry_gates_checked": 68,
+      "closed_trade_pnls_checked": 68,
+      "primary_daily_marks_checked": 38120
+    },
+    {
+      "symbol": "MPHASIS",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 111,
+      "closed_trade_pnls_checked": 105,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "MRF",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 43,
+      "closed_trade_pnls_checked": 35,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "MRPL",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 45,
+      "closed_trade_pnls_checked": 41,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "MSUMI",
+      "status": "PASS",
+      "features": 1117,
+      "raw_buy_crosses": 11,
+      "entry_gates_checked": 16,
+      "closed_trade_pnls_checked": 16,
+      "primary_daily_marks_checked": 9424
+    },
+    {
+      "symbol": "MTARTECH",
+      "status": "PASS",
+      "features": 1413,
+      "raw_buy_crosses": 14,
+      "entry_gates_checked": 50,
+      "closed_trade_pnls_checked": 46,
+      "primary_daily_marks_checked": 11472
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "status": "PASS",
+      "features": 3604,
+      "raw_buy_crosses": 35,
+      "entry_gates_checked": 80,
+      "closed_trade_pnls_checked": 80,
+      "primary_daily_marks_checked": 30920
+    },
+    {
+      "symbol": "NAM-INDIA",
+      "status": "PASS",
+      "features": 2223,
+      "raw_buy_crosses": 20,
+      "entry_gates_checked": 45,
+      "closed_trade_pnls_checked": 45,
+      "primary_daily_marks_checked": 18112
+    },
+    {
+      "symbol": "NATCOPHARM",
+      "status": "PASS",
+      "features": 5357,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 57,
+      "closed_trade_pnls_checked": 57,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "NATIONALUM",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 52,
+      "closed_trade_pnls_checked": 46,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "NAUKRI",
+      "status": "PASS",
+      "features": 4662,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 55,
+      "closed_trade_pnls_checked": 55,
+      "primary_daily_marks_checked": 39712
+    },
+    {
+      "symbol": "NAVA",
+      "status": "PASS",
+      "features": 5375,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 46,
+      "closed_trade_pnls_checked": 46,
+      "primary_daily_marks_checked": 47296
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "status": "PASS",
+      "features": 4514,
+      "raw_buy_crosses": 42,
+      "entry_gates_checked": 59,
+      "closed_trade_pnls_checked": 55,
+      "primary_daily_marks_checked": 38680
+    },
+    {
+      "symbol": "NBCC",
+      "status": "PASS",
+      "features": 3402,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 62,
+      "closed_trade_pnls_checked": 62,
+      "primary_daily_marks_checked": 29080
+    },
+    {
+      "symbol": "NCC",
+      "status": "PASS",
+      "features": 5213,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 60,
+      "closed_trade_pnls_checked": 60,
+      "primary_daily_marks_checked": 45744
+    },
+    {
+      "symbol": "NESTLEIND",
+      "status": "PASS",
+      "features": 3915,
+      "raw_buy_crosses": 42,
+      "entry_gates_checked": 118,
+      "closed_trade_pnls_checked": 94,
+      "primary_daily_marks_checked": 33568
+    },
+    {
+      "symbol": "NETWEB",
+      "status": "PASS",
+      "features": 826,
+      "raw_buy_crosses": 11,
+      "entry_gates_checked": 32,
+      "closed_trade_pnls_checked": 28,
+      "primary_daily_marks_checked": 6776
+    },
+    {
+      "symbol": "NEULANDLAB",
+      "status": "PASS",
+      "features": 3886,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 39,
+      "closed_trade_pnls_checked": 39,
+      "primary_daily_marks_checked": 35624
+    },
+    {
+      "symbol": "NH",
+      "status": "PASS",
+      "features": 2634,
+      "raw_buy_crosses": 29,
+      "entry_gates_checked": 37,
+      "closed_trade_pnls_checked": 37,
+      "primary_daily_marks_checked": 21720
+    },
+    {
+      "symbol": "NHPC",
+      "status": "PASS",
+      "features": 3979,
+      "raw_buy_crosses": 39,
+      "entry_gates_checked": 57,
+      "closed_trade_pnls_checked": 55,
+      "primary_daily_marks_checked": 34240
+    },
+    {
+      "symbol": "NIACL",
+      "status": "PASS",
+      "features": 2218,
+      "raw_buy_crosses": 23,
+      "entry_gates_checked": 28,
+      "closed_trade_pnls_checked": 28,
+      "primary_daily_marks_checked": 18072
+    },
+    {
+      "symbol": "NLCINDIA",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 55,
+      "entry_gates_checked": 42,
+      "closed_trade_pnls_checked": 42,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "NMDC",
+      "status": "PASS",
+      "features": 4323,
+      "raw_buy_crosses": 41,
+      "entry_gates_checked": 57,
+      "closed_trade_pnls_checked": 56,
+      "primary_daily_marks_checked": 37152
+    },
+    {
+      "symbol": "NSLNISP",
+      "status": "PASS",
+      "features": 932,
+      "raw_buy_crosses": 7,
+      "entry_gates_checked": 5,
+      "closed_trade_pnls_checked": 5,
+      "primary_daily_marks_checked": 7624
+    },
+    {
+      "symbol": "NTPC",
+      "status": "PASS",
+      "features": 5038,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 91,
+      "closed_trade_pnls_checked": 81,
+      "primary_daily_marks_checked": 43776
+    },
+    {
+      "symbol": "NTPCGREEN",
+      "status": "PASS",
+      "features": 496,
+      "raw_buy_crosses": 3,
+      "entry_gates_checked": 5,
+      "closed_trade_pnls_checked": 5,
+      "primary_daily_marks_checked": 4128
+    },
+    {
+      "symbol": "NUVAMA",
+      "status": "PASS",
+      "features": 785,
+      "raw_buy_crosses": 10,
+      "entry_gates_checked": 31,
+      "closed_trade_pnls_checked": 31,
+      "primary_daily_marks_checked": 6448
+    },
+    {
+      "symbol": "NUVOCO",
+      "status": "PASS",
+      "features": 1305,
+      "raw_buy_crosses": 16,
+      "entry_gates_checked": 29,
+      "closed_trade_pnls_checked": 29,
+      "primary_daily_marks_checked": 10608
+    },
+    {
+      "symbol": "NYKAA",
+      "status": "PASS",
+      "features": 1251,
+      "raw_buy_crosses": 14,
+      "entry_gates_checked": 25,
+      "closed_trade_pnls_checked": 24,
+      "primary_daily_marks_checked": 10176
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "status": "PASS",
+      "features": 3739,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 74,
+      "closed_trade_pnls_checked": 69,
+      "primary_daily_marks_checked": 32000
+    },
+    {
+      "symbol": "OFSS",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 138,
+      "closed_trade_pnls_checked": 133,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "OIL",
+      "status": "PASS",
+      "features": 3892,
+      "raw_buy_crosses": 37,
+      "entry_gates_checked": 76,
+      "closed_trade_pnls_checked": 66,
+      "primary_daily_marks_checked": 34088
+    },
+    {
+      "symbol": "OLAELEC",
+      "status": "PASS",
+      "features": 519,
+      "raw_buy_crosses": 5,
+      "entry_gates_checked": 5,
+      "closed_trade_pnls_checked": 5,
+      "primary_daily_marks_checked": 4312
+    },
+    {
+      "symbol": "OLECTRA",
+      "status": "PASS",
+      "features": 2862,
+      "raw_buy_crosses": 27,
+      "entry_gates_checked": 29,
+      "closed_trade_pnls_checked": 29,
+      "primary_daily_marks_checked": 23712
+    },
+    {
+      "symbol": "ONESOURCE",
+      "status": "PASS",
+      "features": 455,
+      "raw_buy_crosses": 5,
+      "entry_gates_checked": 10,
+      "closed_trade_pnls_checked": 10,
+      "primary_daily_marks_checked": 3800
+    },
+    {
+      "symbol": "ONGC",
+      "status": "PASS",
+      "features": 5356,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 115,
+      "closed_trade_pnls_checked": 101,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "PAGEIND",
+      "status": "PASS",
+      "features": 4384,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 44,
+      "closed_trade_pnls_checked": 38,
+      "primary_daily_marks_checked": 39000
+    },
+    {
+      "symbol": "PARADEEP",
+      "status": "PASS",
+      "features": 1116,
+      "raw_buy_crosses": 9,
+      "entry_gates_checked": 5,
+      "closed_trade_pnls_checked": 5,
+      "primary_daily_marks_checked": 9096
+    },
+    {
+      "symbol": "PATANJALI",
+      "status": "PASS",
+      "features": 1696,
+      "raw_buy_crosses": 16,
+      "entry_gates_checked": 34,
+      "closed_trade_pnls_checked": 34,
+      "primary_daily_marks_checked": 13736
+    },
+    {
+      "symbol": "PAYTM",
+      "status": "PASS",
+      "features": 1245,
+      "raw_buy_crosses": 11,
+      "entry_gates_checked": 28,
+      "closed_trade_pnls_checked": 28,
+      "primary_daily_marks_checked": 10128
+    },
+    {
+      "symbol": "PCBL",
+      "status": "PASS",
+      "features": 1206,
+      "raw_buy_crosses": 14,
+      "entry_gates_checked": 17,
+      "closed_trade_pnls_checked": 17,
+      "primary_daily_marks_checked": 9816
+    },
+    {
+      "symbol": "PERSISTENT",
+      "status": "PASS",
+      "features": 3878,
+      "raw_buy_crosses": 38,
+      "entry_gates_checked": 92,
+      "closed_trade_pnls_checked": 90,
+      "primary_daily_marks_checked": 33112
+    },
+    {
+      "symbol": "PETRONET",
+      "status": "PASS",
+      "features": 5150,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 99,
+      "closed_trade_pnls_checked": 93,
+      "primary_daily_marks_checked": 44840
+    },
+    {
+      "symbol": "PFC",
+      "status": "PASS",
+      "features": 4581,
+      "raw_buy_crosses": 42,
+      "entry_gates_checked": 62,
+      "closed_trade_pnls_checked": 60,
+      "primary_daily_marks_checked": 39216
+    },
+    {
+      "symbol": "PFOCUS",
+      "status": "PASS",
+      "features": 4725,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 11,
+      "closed_trade_pnls_checked": 11,
+      "primary_daily_marks_checked": 40560
+    },
+    {
+      "symbol": "PGEL",
+      "status": "PASS",
+      "features": 3500,
+      "raw_buy_crosses": 33,
+      "entry_gates_checked": 42,
+      "closed_trade_pnls_checked": 42,
+      "primary_daily_marks_checked": 30120
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "status": "PASS",
+      "features": 4541,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 75,
+      "closed_trade_pnls_checked": 71,
+      "primary_daily_marks_checked": 38896
+    },
+    {
+      "symbol": "PIDILITIND",
+      "status": "PASS",
+      "features": 5377,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 97,
+      "closed_trade_pnls_checked": 91,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "PIIND",
+      "status": "PASS",
+      "features": 3580,
+      "raw_buy_crosses": 33,
+      "entry_gates_checked": 76,
+      "closed_trade_pnls_checked": 70,
+      "primary_daily_marks_checked": 30680
+    },
+    {
+      "symbol": "PINELABS",
+      "status": "PASS",
+      "features": 256,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 6,
+      "closed_trade_pnls_checked": 6,
+      "primary_daily_marks_checked": 2208
+    },
+    {
+      "symbol": "PIRAMALFIN",
+      "status": "PASS",
+      "features": 261,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 6,
+      "closed_trade_pnls_checked": 6,
+      "primary_daily_marks_checked": 2248
+    },
+    {
+      "symbol": "PNB",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 87,
+      "closed_trade_pnls_checked": 83,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "PNBHOUSING",
+      "status": "PASS",
+      "features": 2430,
+      "raw_buy_crosses": 21,
+      "entry_gates_checked": 55,
+      "closed_trade_pnls_checked": 55,
+      "primary_daily_marks_checked": 20088
+    },
+    {
+      "symbol": "POLICYBZR",
+      "status": "PASS",
+      "features": 1248,
+      "raw_buy_crosses": 11,
+      "entry_gates_checked": 27,
+      "closed_trade_pnls_checked": 25,
+      "primary_daily_marks_checked": 10152
+    },
+    {
+      "symbol": "POLYCAB",
+      "status": "PASS",
+      "features": 1886,
+      "raw_buy_crosses": 20,
+      "entry_gates_checked": 60,
+      "closed_trade_pnls_checked": 60,
+      "primary_daily_marks_checked": 15256
+    },
+    {
+      "symbol": "POLYMED",
+      "status": "PASS",
+      "features": 3464,
+      "raw_buy_crosses": 39,
+      "entry_gates_checked": 46,
+      "closed_trade_pnls_checked": 46,
+      "primary_daily_marks_checked": 29752
+    },
+    {
+      "symbol": "POONAWALLA",
+      "status": "PASS",
+      "features": 4809,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 49,
+      "closed_trade_pnls_checked": 49,
+      "primary_daily_marks_checked": 44288
+    },
+    {
+      "symbol": "POWERGRID",
+      "status": "PASS",
+      "features": 4407,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 78,
+      "closed_trade_pnls_checked": 68,
+      "primary_daily_marks_checked": 37984
+    },
+    {
+      "symbol": "POWERINDIA",
+      "status": "PASS",
+      "features": 1652,
+      "raw_buy_crosses": 17,
+      "entry_gates_checked": 37,
+      "closed_trade_pnls_checked": 37,
+      "primary_daily_marks_checked": 13384
+    },
+    {
+      "symbol": "PPLPHARMA",
+      "status": "PASS",
+      "features": 997,
+      "raw_buy_crosses": 10,
+      "entry_gates_checked": 19,
+      "closed_trade_pnls_checked": 19,
+      "primary_daily_marks_checked": 8304
+    },
+    {
+      "symbol": "PREMIERENE",
+      "status": "PASS",
+      "features": 554,
+      "raw_buy_crosses": 5,
+      "entry_gates_checked": 15,
+      "closed_trade_pnls_checked": 15,
+      "primary_daily_marks_checked": 4592
+    },
+    {
+      "symbol": "PRESTIGE",
+      "status": "PASS",
+      "features": 3734,
+      "raw_buy_crosses": 34,
+      "entry_gates_checked": 55,
+      "closed_trade_pnls_checked": 55,
+      "primary_daily_marks_checked": 31960
+    },
+    {
+      "symbol": "PRIVISCL",
+      "status": "PASS",
+      "features": 2780,
+      "raw_buy_crosses": 21,
+      "entry_gates_checked": 38,
+      "closed_trade_pnls_checked": 38,
+      "primary_daily_marks_checked": 23048
+    },
+    {
+      "symbol": "PTCIL",
+      "status": "PASS",
+      "features": 859,
+      "raw_buy_crosses": 10,
+      "entry_gates_checked": 28,
+      "closed_trade_pnls_checked": 28,
+      "primary_daily_marks_checked": 7040
+    },
+    {
+      "symbol": "PVRINOX",
+      "status": "PASS",
+      "features": 4801,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 84,
+      "closed_trade_pnls_checked": 84,
+      "primary_daily_marks_checked": 41456
+    },
+    {
+      "symbol": "PWL",
+      "status": "PASS",
+      "features": 254,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 5,
+      "closed_trade_pnls_checked": 5,
+      "primary_daily_marks_checked": 2192
+    },
+    {
+      "symbol": "RADICO",
+      "status": "PASS",
+      "features": 5304,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 73,
+      "closed_trade_pnls_checked": 73,
+      "primary_daily_marks_checked": 46400
+    },
+    {
+      "symbol": "RAILTEL",
+      "status": "PASS",
+      "features": 1423,
+      "raw_buy_crosses": 14,
+      "entry_gates_checked": 20,
+      "closed_trade_pnls_checked": 20,
+      "primary_daily_marks_checked": 11552
+    },
+    {
+      "symbol": "RAINBOW",
+      "status": "PASS",
+      "features": 1129,
+      "raw_buy_crosses": 11,
+      "entry_gates_checked": 29,
+      "closed_trade_pnls_checked": 29,
+      "primary_daily_marks_checked": 9200
+    },
+    {
+      "symbol": "RAMCOCEM",
+      "status": "PASS",
+      "features": 5338,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 93,
+      "closed_trade_pnls_checked": 93,
+      "primary_daily_marks_checked": 47296
+    },
+    {
+      "symbol": "RBLBANK",
+      "status": "PASS",
+      "features": 2473,
+      "raw_buy_crosses": 23,
+      "entry_gates_checked": 44,
+      "closed_trade_pnls_checked": 44,
+      "primary_daily_marks_checked": 20432
+    },
+    {
+      "symbol": "RECLTD",
+      "status": "PASS",
+      "features": 4317,
+      "raw_buy_crosses": 39,
+      "entry_gates_checked": 82,
+      "closed_trade_pnls_checked": 80,
+      "primary_daily_marks_checked": 37104
+    },
+    {
+      "symbol": "REDINGTON",
+      "status": "PASS",
+      "features": 4604,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 41,
+      "closed_trade_pnls_checked": 41,
+      "primary_daily_marks_checked": 39248
+    },
+    {
+      "symbol": "RELIANCE",
+      "status": "PASS",
+      "features": 6628,
+      "raw_buy_crosses": 82,
+      "entry_gates_checked": 313,
+      "closed_trade_pnls_checked": 313,
+      "primary_daily_marks_checked": 53672
+    },
+    {
+      "symbol": "RHIM",
+      "status": "PASS",
+      "features": 3438,
+      "raw_buy_crosses": 35,
+      "entry_gates_checked": 41,
+      "closed_trade_pnls_checked": 41,
+      "primary_daily_marks_checked": 29232
+    },
+    {
+      "symbol": "RITES",
+      "status": "PASS",
+      "features": 2040,
+      "raw_buy_crosses": 25,
+      "entry_gates_checked": 50,
+      "closed_trade_pnls_checked": 50,
+      "primary_daily_marks_checked": 16808
+    },
+    {
+      "symbol": "RKFORGE",
+      "status": "PASS",
+      "features": 4561,
+      "raw_buy_crosses": 39,
+      "entry_gates_checked": 58,
+      "closed_trade_pnls_checked": 58,
+      "primary_daily_marks_checked": 44096
+    },
+    {
+      "symbol": "RPOWER",
+      "status": "PASS",
+      "features": 4338,
+      "raw_buy_crosses": 40,
+      "entry_gates_checked": 49,
+      "closed_trade_pnls_checked": 45,
+      "primary_daily_marks_checked": 37272
+    },
+    {
+      "symbol": "RRKABEL",
+      "status": "PASS",
+      "features": 789,
+      "raw_buy_crosses": 6,
+      "entry_gates_checked": 12,
+      "closed_trade_pnls_checked": 12,
+      "primary_daily_marks_checked": 6480
+    },
+    {
+      "symbol": "RUBICON",
+      "status": "PASS",
+      "features": 275,
+      "raw_buy_crosses": 1,
+      "entry_gates_checked": 2,
+      "closed_trade_pnls_checked": 2,
+      "primary_daily_marks_checked": 2360
+    },
+    {
+      "symbol": "RVNL",
+      "status": "PASS",
+      "features": 1889,
+      "raw_buy_crosses": 20,
+      "entry_gates_checked": 28,
+      "closed_trade_pnls_checked": 28,
+      "primary_daily_marks_checked": 15280
+    },
+    {
+      "symbol": "SAGILITY",
+      "status": "PASS",
+      "features": 505,
+      "raw_buy_crosses": 6,
+      "entry_gates_checked": 4,
+      "closed_trade_pnls_checked": 4,
+      "primary_daily_marks_checked": 4200
+    },
+    {
+      "symbol": "SAIL",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 73,
+      "closed_trade_pnls_checked": 73,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "SAILIFE",
+      "status": "PASS",
+      "features": 481,
+      "raw_buy_crosses": 6,
+      "entry_gates_checked": 12,
+      "closed_trade_pnls_checked": 12,
+      "primary_daily_marks_checked": 4008
+    },
+    {
+      "symbol": "SAMMAANCAP",
+      "status": "PASS",
+      "features": 3155,
+      "raw_buy_crosses": 34,
+      "entry_gates_checked": 65,
+      "closed_trade_pnls_checked": 65,
+      "primary_daily_marks_checked": 26528
+    },
+    {
+      "symbol": "SANSERA",
+      "status": "PASS",
+      "features": 1282,
+      "raw_buy_crosses": 11,
+      "entry_gates_checked": 27,
+      "closed_trade_pnls_checked": 27,
+      "primary_daily_marks_checked": 10424
+    },
+    {
+      "symbol": "SARDAEN",
+      "status": "PASS",
+      "features": 3938,
+      "raw_buy_crosses": 38,
+      "entry_gates_checked": 49,
+      "closed_trade_pnls_checked": 47,
+      "primary_daily_marks_checked": 33752
+    },
+    {
+      "symbol": "SBICARD",
+      "status": "PASS",
+      "features": 1662,
+      "raw_buy_crosses": 15,
+      "entry_gates_checked": 43,
+      "closed_trade_pnls_checked": 43,
+      "primary_daily_marks_checked": 13464
+    },
+    {
+      "symbol": "SBILIFE",
+      "status": "PASS",
+      "features": 2233,
+      "raw_buy_crosses": 26,
+      "entry_gates_checked": 73,
+      "closed_trade_pnls_checked": 71,
+      "primary_daily_marks_checked": 18288
+    },
+    {
+      "symbol": "SBIN",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 129,
+      "closed_trade_pnls_checked": 115,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "SCHAEFFLER",
+      "status": "PASS",
+      "features": 5317,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 72,
+      "closed_trade_pnls_checked": 64,
+      "primary_daily_marks_checked": 47144
+    },
+    {
+      "symbol": "SCHNEIDER",
+      "status": "PASS",
+      "features": 3449,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 54,
+      "closed_trade_pnls_checked": 54,
+      "primary_daily_marks_checked": 29200
+    },
+    {
+      "symbol": "SCI",
+      "status": "PASS",
+      "features": 5358,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 52,
+      "closed_trade_pnls_checked": 52,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "SHREECEM",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 68,
+      "closed_trade_pnls_checked": 62,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "SHRIPISTON",
+      "status": "PASS",
+      "features": 2426,
+      "raw_buy_crosses": 24,
+      "entry_gates_checked": 28,
+      "closed_trade_pnls_checked": 24,
+      "primary_daily_marks_checked": 20304
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 100,
+      "closed_trade_pnls_checked": 94,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "SHYAMMETL",
+      "status": "PASS",
+      "features": 1345,
+      "raw_buy_crosses": 15,
+      "entry_gates_checked": 36,
+      "closed_trade_pnls_checked": 36,
+      "primary_daily_marks_checked": 10928
+    },
+    {
+      "symbol": "SIEMENS",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 124,
+      "closed_trade_pnls_checked": 122,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "SIGNATURE",
+      "status": "PASS",
+      "features": 784,
+      "raw_buy_crosses": 8,
+      "entry_gates_checked": 20,
+      "closed_trade_pnls_checked": 20,
+      "primary_daily_marks_checked": 6440
+    },
+    {
+      "symbol": "SJVN",
+      "status": "PASS",
+      "features": 3847,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 44,
+      "closed_trade_pnls_checked": 44,
+      "primary_daily_marks_checked": 32864
+    },
+    {
+      "symbol": "SOBHA",
+      "status": "PASS",
+      "features": 4623,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 100,
+      "closed_trade_pnls_checked": 100,
+      "primary_daily_marks_checked": 39552
+    },
+    {
+      "symbol": "SOLARINDS",
+      "status": "PASS",
+      "features": 4702,
+      "raw_buy_crosses": 39,
+      "entry_gates_checked": 44,
+      "closed_trade_pnls_checked": 40,
+      "primary_daily_marks_checked": 40960
+    },
+    {
+      "symbol": "SONACOMS",
+      "status": "PASS",
+      "features": 1345,
+      "raw_buy_crosses": 13,
+      "entry_gates_checked": 28,
+      "closed_trade_pnls_checked": 28,
+      "primary_daily_marks_checked": 10928
+    },
+    {
+      "symbol": "SRF",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 111,
+      "closed_trade_pnls_checked": 109,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "STARHEALTH",
+      "status": "PASS",
+      "features": 1230,
+      "raw_buy_crosses": 13,
+      "entry_gates_checked": 31,
+      "closed_trade_pnls_checked": 31,
+      "primary_daily_marks_checked": 10008
+    },
+    {
+      "symbol": "STLTECH",
+      "status": "PASS",
+      "features": 6329,
+      "raw_buy_crosses": 61,
+      "entry_gates_checked": 57,
+      "closed_trade_pnls_checked": 53,
+      "primary_daily_marks_checked": 51760
+    },
+    {
+      "symbol": "SUMICHEM",
+      "status": "PASS",
+      "features": 1696,
+      "raw_buy_crosses": 17,
+      "entry_gates_checked": 28,
+      "closed_trade_pnls_checked": 28,
+      "primary_daily_marks_checked": 13736
+    },
+    {
+      "symbol": "SUNDARMFIN",
+      "status": "PASS",
+      "features": 5357,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 91,
+      "closed_trade_pnls_checked": 85,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 57,
+      "entry_gates_checked": 156,
+      "closed_trade_pnls_checked": 150,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "SUNTV",
+      "status": "PASS",
+      "features": 4745,
+      "raw_buy_crosses": 42,
+      "entry_gates_checked": 83,
+      "closed_trade_pnls_checked": 73,
+      "primary_daily_marks_checked": 40888
+    },
+    {
+      "symbol": "SUPREMEIND",
+      "status": "PASS",
+      "features": 5391,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 73,
+      "closed_trade_pnls_checked": 73,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "SUZLON",
+      "status": "PASS",
+      "features": 4813,
+      "raw_buy_crosses": 39,
+      "entry_gates_checked": 42,
+      "closed_trade_pnls_checked": 42,
+      "primary_daily_marks_checked": 41872
+    },
+    {
+      "symbol": "SWANCORP",
+      "status": "PASS",
+      "features": 3422,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 29,
+      "closed_trade_pnls_checked": 29,
+      "primary_daily_marks_checked": 28824
+    },
+    {
+      "symbol": "SWIGGY",
+      "status": "PASS",
+      "features": 504,
+      "raw_buy_crosses": 3,
+      "entry_gates_checked": 10,
+      "closed_trade_pnls_checked": 6,
+      "primary_daily_marks_checked": 4192
+    },
+    {
+      "symbol": "SYNGENE",
+      "status": "PASS",
+      "features": 2733,
+      "raw_buy_crosses": 39,
+      "entry_gates_checked": 89,
+      "closed_trade_pnls_checked": 85,
+      "primary_daily_marks_checked": 22512
+    },
+    {
+      "symbol": "SYRMA",
+      "status": "PASS",
+      "features": 1053,
+      "raw_buy_crosses": 11,
+      "entry_gates_checked": 32,
+      "closed_trade_pnls_checked": 30,
+      "primary_daily_marks_checked": 8592
+    },
+    {
+      "symbol": "TARIL",
+      "status": "PASS",
+      "features": 4369,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 25,
+      "closed_trade_pnls_checked": 25,
+      "primary_daily_marks_checked": 37520
+    },
+    {
+      "symbol": "TATACAP",
+      "status": "PASS",
+      "features": 278,
+      "raw_buy_crosses": 3,
+      "entry_gates_checked": 4,
+      "closed_trade_pnls_checked": 2,
+      "primary_daily_marks_checked": 2384
+    },
+    {
+      "symbol": "TATACHEM",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 110,
+      "closed_trade_pnls_checked": 110,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "TATACOMM",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 98,
+      "closed_trade_pnls_checked": 88,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "TATACONSUM",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 81,
+      "closed_trade_pnls_checked": 77,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "TATAELXSI",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 49,
+      "entry_gates_checked": 103,
+      "closed_trade_pnls_checked": 103,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "TATAINVEST",
+      "status": "PASS",
+      "features": 5397,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 76,
+      "closed_trade_pnls_checked": 76,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "TATAPOWER",
+      "status": "PASS",
+      "features": 5395,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 62,
+      "closed_trade_pnls_checked": 60,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "TATASTEEL",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 113,
+      "closed_trade_pnls_checked": 105,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "TATATECH",
+      "status": "PASS",
+      "features": 741,
+      "raw_buy_crosses": 7,
+      "entry_gates_checked": 22,
+      "closed_trade_pnls_checked": 22,
+      "primary_daily_marks_checked": 6096
+    },
+    {
+      "symbol": "TBOTEK",
+      "status": "PASS",
+      "features": 630,
+      "raw_buy_crosses": 5,
+      "entry_gates_checked": 10,
+      "closed_trade_pnls_checked": 10,
+      "primary_daily_marks_checked": 5200
+    },
+    {
+      "symbol": "TCS",
+      "status": "PASS",
+      "features": 5081,
+      "raw_buy_crosses": 58,
+      "entry_gates_checked": 161,
+      "closed_trade_pnls_checked": 145,
+      "primary_daily_marks_checked": 44176
+    },
+    {
+      "symbol": "TDPOWERSYS",
+      "status": "PASS",
+      "features": 3495,
+      "raw_buy_crosses": 37,
+      "entry_gates_checked": 22,
+      "closed_trade_pnls_checked": 22,
+      "primary_daily_marks_checked": 30192
+    },
+    {
+      "symbol": "TECHM",
+      "status": "PASS",
+      "features": 4976,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 94,
+      "closed_trade_pnls_checked": 90,
+      "primary_daily_marks_checked": 40296
+    },
+    {
+      "symbol": "TECHNOE",
+      "status": "PASS",
+      "features": 1968,
+      "raw_buy_crosses": 22,
+      "entry_gates_checked": 20,
+      "closed_trade_pnls_checked": 20,
+      "primary_daily_marks_checked": 15912
+    },
+    {
+      "symbol": "TEGA",
+      "status": "PASS",
+      "features": 1229,
+      "raw_buy_crosses": 15,
+      "entry_gates_checked": 30,
+      "closed_trade_pnls_checked": 30,
+      "primary_daily_marks_checked": 10000
+    },
+    {
+      "symbol": "TEJASNET",
+      "status": "PASS",
+      "features": 2292,
+      "raw_buy_crosses": 21,
+      "entry_gates_checked": 22,
+      "closed_trade_pnls_checked": 22,
+      "primary_daily_marks_checked": 18824
+    },
+    {
+      "symbol": "TENNIND",
+      "status": "PASS",
+      "features": 253,
+      "raw_buy_crosses": 2,
+      "entry_gates_checked": 6,
+      "closed_trade_pnls_checked": 6,
+      "primary_daily_marks_checked": 2184
+    },
+    {
+      "symbol": "THANGAMAYL",
+      "status": "PASS",
+      "features": 3877,
+      "raw_buy_crosses": 31,
+      "entry_gates_checked": 13,
+      "closed_trade_pnls_checked": 13,
+      "primary_daily_marks_checked": 33304
+    },
+    {
+      "symbol": "THERMAX",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 96,
+      "closed_trade_pnls_checked": 96,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "TIINDIA",
+      "status": "PASS",
+      "features": 2225,
+      "raw_buy_crosses": 23,
+      "entry_gates_checked": 61,
+      "closed_trade_pnls_checked": 61,
+      "primary_daily_marks_checked": 18128
+    },
+    {
+      "symbol": "TIMKEN",
+      "status": "PASS",
+      "features": 4592,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 70,
+      "closed_trade_pnls_checked": 68,
+      "primary_daily_marks_checked": 39304
+    },
+    {
+      "symbol": "TITAGARH",
+      "status": "PASS",
+      "features": 4313,
+      "raw_buy_crosses": 42,
+      "entry_gates_checked": 45,
+      "closed_trade_pnls_checked": 43,
+      "primary_daily_marks_checked": 36912
+    },
+    {
+      "symbol": "TITAN",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 123,
+      "closed_trade_pnls_checked": 119,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "TMCV",
+      "status": "PASS",
+      "features": 258,
+      "raw_buy_crosses": 2,
+      "entry_gates_checked": 1,
+      "closed_trade_pnls_checked": 1,
+      "primary_daily_marks_checked": 2224
+    },
+    {
+      "symbol": "TMPV",
+      "status": "PASS",
+      "features": 6066,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 100,
+      "closed_trade_pnls_checked": 80,
+      "primary_daily_marks_checked": 53296
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "status": "PASS",
+      "features": 5377,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 82,
+      "closed_trade_pnls_checked": 72,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "TORNTPOWER",
+      "status": "PASS",
+      "features": 4659,
+      "raw_buy_crosses": 40,
+      "entry_gates_checked": 59,
+      "closed_trade_pnls_checked": 59,
+      "primary_daily_marks_checked": 39680
+    },
+    {
+      "symbol": "TRENT",
+      "status": "PASS",
+      "features": 5357,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 43,
+      "closed_trade_pnls_checked": 43,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "TRIDENT",
+      "status": "PASS",
+      "features": 5377,
+      "raw_buy_crosses": 55,
+      "entry_gates_checked": 32,
+      "closed_trade_pnls_checked": 32,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "TRITURBINE",
+      "status": "PASS",
+      "features": 3484,
+      "raw_buy_crosses": 40,
+      "entry_gates_checked": 30,
+      "closed_trade_pnls_checked": 30,
+      "primary_daily_marks_checked": 29960
+    },
+    {
+      "symbol": "TTML",
+      "status": "PASS",
+      "features": 5356,
+      "raw_buy_crosses": 50,
+      "entry_gates_checked": 40,
+      "closed_trade_pnls_checked": 38,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 44,
+      "entry_gates_checked": 87,
+      "closed_trade_pnls_checked": 83,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "UBL",
+      "status": "PASS",
+      "features": 4245,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 121,
+      "closed_trade_pnls_checked": 115,
+      "primary_daily_marks_checked": 36368
+    },
+    {
+      "symbol": "UCOBANK",
+      "status": "PASS",
+      "features": 5233,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 24,
+      "closed_trade_pnls_checked": 24,
+      "primary_daily_marks_checked": 45768
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "status": "PASS",
+      "features": 5102,
+      "raw_buy_crosses": 53,
+      "entry_gates_checked": 134,
+      "closed_trade_pnls_checked": 126,
+      "primary_daily_marks_checked": 44184
+    },
+    {
+      "symbol": "UNIONBANK",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 42,
+      "entry_gates_checked": 57,
+      "closed_trade_pnls_checked": 57,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "UNITDSPR",
+      "status": "PASS",
+      "features": 5373,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 122,
+      "closed_trade_pnls_checked": 122,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "UNOMINDA",
+      "status": "PASS",
+      "features": 4148,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 61,
+      "closed_trade_pnls_checked": 61,
+      "primary_daily_marks_checked": 39016
+    },
+    {
+      "symbol": "UPL",
+      "status": "PASS",
+      "features": 5146,
+      "raw_buy_crosses": 51,
+      "entry_gates_checked": 115,
+      "closed_trade_pnls_checked": 115,
+      "primary_daily_marks_checked": 45176
+    },
+    {
+      "symbol": "URBANCO",
+      "status": "PASS",
+      "features": 295,
+      "raw_buy_crosses": 3,
+      "entry_gates_checked": 4,
+      "closed_trade_pnls_checked": 4,
+      "primary_daily_marks_checked": 2520
+    },
+    {
+      "symbol": "USHAMART",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 52,
+      "entry_gates_checked": 42,
+      "closed_trade_pnls_checked": 42,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "UTIAMC",
+      "status": "PASS",
+      "features": 1519,
+      "raw_buy_crosses": 16,
+      "entry_gates_checked": 43,
+      "closed_trade_pnls_checked": 43,
+      "primary_daily_marks_checked": 12320
+    },
+    {
+      "symbol": "VAML",
+      "status": "PASS",
+      "features": 114,
+      "raw_buy_crosses": 1,
+      "entry_gates_checked": 2,
+      "closed_trade_pnls_checked": 2,
+      "primary_daily_marks_checked": 1072
+    },
+    {
+      "symbol": "VBL",
+      "status": "PASS",
+      "features": 2369,
+      "raw_buy_crosses": 25,
+      "entry_gates_checked": 57,
+      "closed_trade_pnls_checked": 55,
+      "primary_daily_marks_checked": 20080
+    },
+    {
+      "symbol": "VEDL",
+      "status": "PASS",
+      "features": 4983,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 96,
+      "closed_trade_pnls_checked": 96,
+      "primary_daily_marks_checked": 43536
+    },
+    {
+      "symbol": "VEDPOWER",
+      "status": "PASS",
+      "features": 114,
+      "raw_buy_crosses": 1,
+      "entry_gates_checked": 0,
+      "closed_trade_pnls_checked": 0,
+      "primary_daily_marks_checked": 1072
+    },
+    {
+      "symbol": "VIJAYA",
+      "status": "PASS",
+      "features": 1290,
+      "raw_buy_crosses": 15,
+      "entry_gates_checked": 37,
+      "closed_trade_pnls_checked": 35,
+      "primary_daily_marks_checked": 10488
+    },
+    {
+      "symbol": "VISL",
+      "status": "PASS",
+      "features": 114,
+      "raw_buy_crosses": 0,
+      "entry_gates_checked": 0,
+      "closed_trade_pnls_checked": 0,
+      "primary_daily_marks_checked": 1072
+    },
+    {
+      "symbol": "VMM",
+      "status": "PASS",
+      "features": 481,
+      "raw_buy_crosses": 2,
+      "entry_gates_checked": 0,
+      "closed_trade_pnls_checked": 0,
+      "primary_daily_marks_checked": 4008
+    },
+    {
+      "symbol": "VOGL",
+      "status": "PASS",
+      "features": 114,
+      "raw_buy_crosses": 0,
+      "entry_gates_checked": 0,
+      "closed_trade_pnls_checked": 0,
+      "primary_daily_marks_checked": 1072
+    },
+    {
+      "symbol": "VOLTAS",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 46,
+      "entry_gates_checked": 95,
+      "closed_trade_pnls_checked": 95,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "VTL",
+      "status": "PASS",
+      "features": 5357,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 52,
+      "closed_trade_pnls_checked": 52,
+      "primary_daily_marks_checked": 47304
+    },
+    {
+      "symbol": "WAAREEENER",
+      "status": "PASS",
+      "features": 516,
+      "raw_buy_crosses": 4,
+      "entry_gates_checked": 9,
+      "closed_trade_pnls_checked": 9,
+      "primary_daily_marks_checked": 4288
+    },
+    {
+      "symbol": "WELCORP",
+      "status": "PASS",
+      "features": 4926,
+      "raw_buy_crosses": 39,
+      "entry_gates_checked": 69,
+      "closed_trade_pnls_checked": 69,
+      "primary_daily_marks_checked": 42688
+    },
+    {
+      "symbol": "WELSPUNLIV",
+      "status": "PASS",
+      "features": 5180,
+      "raw_buy_crosses": 40,
+      "entry_gates_checked": 33,
+      "closed_trade_pnls_checked": 33,
+      "primary_daily_marks_checked": 45448
+    },
+    {
+      "symbol": "WHIRLPOOL",
+      "status": "PASS",
+      "features": 3915,
+      "raw_buy_crosses": 39,
+      "entry_gates_checked": 86,
+      "closed_trade_pnls_checked": 86,
+      "primary_daily_marks_checked": 33568
+    },
+    {
+      "symbol": "WIPRO",
+      "status": "PASS",
+      "features": 5338,
+      "raw_buy_crosses": 47,
+      "entry_gates_checked": 111,
+      "closed_trade_pnls_checked": 107,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "WOCKPHARMA",
+      "status": "PASS",
+      "features": 5378,
+      "raw_buy_crosses": 58,
+      "entry_gates_checked": 101,
+      "closed_trade_pnls_checked": 101,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "YESBANK",
+      "status": "PASS",
+      "features": 4920,
+      "raw_buy_crosses": 43,
+      "entry_gates_checked": 65,
+      "closed_trade_pnls_checked": 59,
+      "primary_daily_marks_checked": 42408
+    },
+    {
+      "symbol": "ZEEL",
+      "status": "PASS",
+      "features": 5344,
+      "raw_buy_crosses": 48,
+      "entry_gates_checked": 86,
+      "closed_trade_pnls_checked": 82,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "ZENSARTECH",
+      "status": "PASS",
+      "features": 5398,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 44,
+      "closed_trade_pnls_checked": 44,
+      "primary_daily_marks_checked": 47312
+    },
+    {
+      "symbol": "ZENTEC",
+      "status": "PASS",
+      "features": 2825,
+      "raw_buy_crosses": 33,
+      "entry_gates_checked": 45,
+      "closed_trade_pnls_checked": 45,
+      "primary_daily_marks_checked": 23248
+    },
+    {
+      "symbol": "ZFCVINDIA",
+      "status": "PASS",
+      "features": 3571,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 81,
+      "closed_trade_pnls_checked": 77,
+      "primary_daily_marks_checked": 30656
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "status": "PASS",
+      "features": 5319,
+      "raw_buy_crosses": 45,
+      "entry_gates_checked": 72,
+      "closed_trade_pnls_checked": 64,
+      "primary_daily_marks_checked": 47160
+    },
+    {
+      "symbol": "ZYDUSWELL",
+      "status": "PASS",
+      "features": 3952,
+      "raw_buy_crosses": 36,
+      "entry_gates_checked": 46,
+      "closed_trade_pnls_checked": 46,
+      "primary_daily_marks_checked": 33864
+    }
+  ]
+}

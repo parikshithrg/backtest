@@ -1,0 +1,15 @@
+{
+  "state": "COMPLETED_EXPLORATORY_INDIVIDUAL_STOCK_PF_COMPARISON",
+  "id": "TREND_MARKET_ALIGNMENT_PROPOSAL_V1",
+  "question": "Does the frozen trend rule improve net economic outcomes when entries require a lagged bullish broad-market trend?",
+  "control": "Unchanged SMA20/50 baseline with existing allocation, brackets and declared cost cases",
+  "single_incremental_condition": "Previous completed Nifty50 close above its previous200session SMA",
+  "sector_and_stock_leadership_filters": "Separate later hypotheses; not searched jointly here",
+  "parameters_optimized": false,
+  "primary_metric": "Individual stock profit factor after modeled costs with closed-trade sample counts; no universe-pooled-PF selection",
+  "evaluation_window": "Available historical2000\u20132026; development-only selection2000\u20132015 and later retrospective followthrough",
+  "pristine_OOS_claim": false,
+  "required_next_milestone": "ROBUSTNESS_STOCK_SELECTION_STABILITY_AND_SHARED_CAPITAL_EVALUATION",
+  "live_orders_admitted": false,
+  "result": "outputs/regime-comparison-20261222/REPORT.md"
+}

@@ -1,0 +1,16 @@
+{
+  "trial_id": "DAILY_RSI2_PULLBACK_V1",
+  "hypotheses_executed": 1,
+  "parameter_search": false,
+  "attempts": [
+    {
+      "path": "outputs/mean-reversion-20261228",
+      "manifest_sha256": "bcf5f90a79435e4f4cd1e788d8f7684dd0af52b9dd44898107c38bb84e4eb01d",
+      "state": "COMPLETE_CONDITIONAL_RESEARCH",
+      "independent_verification": "PASS"
+    }
+  ],
+  "synthetic_fixtures_are_not_research_trials": true,
+  "candidate_screen_is_not_validated_edge": true,
+  "prospective_observation_active": false
+}

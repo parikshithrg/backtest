@@ -1,0 +1,23 @@
+{
+  "schema": "CASH_INTRADAY_POLICY_V1",
+  "interval": "5minute",
+  "session_template": "75 IST bar starts 09:15..15:25; only published complete sessions",
+  "signals": "20/50 SMA true cross on completed five-minute closes, next-bar open; reset each day; no opening seeded trend",
+  "last_entry": "14:55",
+  "flatten": "15:10",
+  "price_basis_gate": "conditional source-reported execution hypothesis only after native five-minute aggregate open/high/low each match prepared raw NSE same-day fields within 0.05 INR; every intraday range within raw NSE range plus tolerance; exclude known mixed-timeframe discrepancy dates; no rescaling",
+  "price_basis_certified": false,
+  "selection_limitation": "availability and same-day full-session OHL consistency gates use end-of-session information; cohort is retrospective conditional research, never ex ante executable selection",
+  "eligibility": "default EQ_RESEARCH_HYPOTHESIS, current EQ only; historical intraday permission/shortability/circuit status not certified; STRICT_RECORDED blocks any session without dated explicit eligibility evidence; current BE and RR blocked",
+  "sizing": "whole shares from min(25000, available model equity) divided by completed previous-bar close plus adverse entry slippage; no borrowing, short gross proceeds not spendable; actual gap cost must fit entry budget and equity",
+  "capital": "100000 independent per stock and directional/path account, equity carried across sessions, no cross-stock capital sharing; no overnight positions; unresolved exit locks account",
+  "capacity": "entry quantity <= floor(previous completed five-minute volume * 0.01); assumed exit liquidity only on positive-volume non-flat bars, separately flagged; entry sizing never uses current-bar volume",
+  "liquidity": "zero-volume or single-price bar blocks market fills; if mandatory flatten cannot fill, retain unresolved position/claim and block subsequent sessions, no invented exit or model equity ranking",
+  "fill_model": "0.001 adverse market slippage, 0.05 modeled tick; reject new entries with modeled fill outside bar range; stops adverse market (not loss guarantee), targets conservative exact limit with strict price penetration; gap stop at open; STOP_FIRST and TARGET_FIRST retained when OHLC ambiguous",
+  "exit_priority": "opening stop/target, opposite prior-bar crossover, intrabar stop/target; flatten at15:10 open overrides further intrabar hypotheses; no same-bar reentry/reversal",
+  "cost_model": "current Zerodha NSE intraday tariff anchor, constant historical scenario not historical certified contract notes; component paise rounding per fill; no delivery DP fees or zero brokerage",
+  "optimisation": false,
+  "regime_filter": "NONE",
+  "strict_historical_execution_certified": false,
+  "source_preservation": "existing analytical profiles, daily delivery profile, raw warehouse and active raw selection unchanged"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "COMPLETE_CONDITIONAL_RESEARCH",
+  "stocks": 500,
+  "strategies": 5,
+  "chance_hypotheses": 5000,
+  "chance_holm_rejections": 0,
+  "cost_primary_rows": 10000,
+  "shared_cases": 20,
+  "shared_stock_rows": 10000,
+  "cost_boundary_claim_rows": 1948,
+  "shared_locked_claim_rows": 12,
+  "source_and_original_research_pins_preserved": 55,
+  "test_suite": {
+    "tests": 1055,
+    "passed": 1051,
+    "optional_numerical_skips": 4,
+    "separate_numerical_tests_passed": 6
+  },
+  "research_milestones_remaining": 1,
+  "product_milestones_remaining": 0,
+  "collection_milestones_remaining": 0,
+  "collection_milestone_denominator": 4,
+  "validated_edge": false,
+  "prospective_observation_active": false,
+  "live_orders": false,
+  "one_page_pdf_visually_checked": true
+}

@@ -1,0 +1,15 @@
+"""Combine scoped qualification components without manufacturing admissions."""
+from .data_store import digest,encoded
+
+def combine_window(request,identity,event,execution,benchmark):
+ wid=request['window_id'];symbol=request['symbol'];scope=[request['observed_from'],request['observed_to']]
+ for component in [identity,event,execution,benchmark]:
+  if component['window_id']!=wid or component['symbol']!=symbol:raise ValueError('Exact qualification window/symbol required')
+ if [identity['observed_from'],identity['observed_to']]!=scope or [event['observed_from'],event['observed_to']]!=scope or execution['window']!=scope or [benchmark['observed_from'],benchmark['observed_to']]!=scope:raise ValueError('Window boundaries changed')
+ if identity['native_vector_sha256']!=execution['source_row_manifest_sha256']:raise ValueError('Component source-vector disagreement')
+ if execution['observations']!=request['observations'] or identity['observations']!=request['observations']:raise ValueError('Observation count disagreement')
+ components=dict(native_identity='PASS' if identity['observed_native_label_state']=='PASS_SOURCE_OBSERVED_IDENTITY_INPUTS' else 'REVIEW',raw_OHLC_volume=execution['raw_OHLC_volume_component'],source_vector=execution['exact_source_window_binding'],reference_dates=execution['fixed_model_reference_date_coverage'],observed_clock=execution['conditional_observed_clock_component'],prior_Nifty50_prefix='PASS' if benchmark['past_only_Nifty50_prefix_available'] else 'REVIEW',recorded_event_terms='REVIEW' if event['unresolved_recorded_event_ids'] or event['same_date_unit_sequence_review'] else 'PASS',mandatory_claim_coverage=identity['mandatory_claim_completeness'],economic_legal_continuity=identity['economic_legal_continuity'],historical_information=identity['historical_information_availability'])
+ if any(value not in ('PASS','REVIEW','BLOCKED') for value in components.values()):raise ValueError('Unrecognized capability state')
+ # This source-component assessment is not the four-role admission process.
+ unresolved=[k for k,v in components.items() if v!='PASS']
+ return dict(symbol=symbol,window_id=wid,window=scope,observations=request['observations'],components=components,recorded_event_review_ids=event['unresolved_recorded_event_ids'],direct_integer_candidates=event['direct_integer_events'],issuer_compound_candidates=event['issuer_compound_terms'],claim_completeness='REVIEW' if identity['mandatory_claim_completeness']!='PASS' else 'SOURCE_ASSERTIONS_REQUIRE_INDEPENDENT_ADMISSION_REVIEW',quote_unit_timing='REVIEW',forward_unit_features_compiled=False,work_bucket='RECORDED_EVENT_OR_HOLDER_POLICY_AND_COVERAGE_REVIEW' if components['recorded_event_terms']!='PASS' else 'SOURCE_CLAIM_CONTINUITY_AND_ADMISSION_REVIEW',unresolved_components=unresolved,component_cache_key=digest(encoded(dict(request=request,identity=identity,event=event,execution=execution,benchmark=benchmark))),execution_admitted=False,normalized_executable_packet_issued=False,pristine_OOS=False)

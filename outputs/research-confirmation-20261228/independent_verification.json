@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "counts": {
+    "cost_paths": 10020,
+    "cost_closed_trades": 95174,
+    "shared_cases": 20,
+    "shared_trades": 1359,
+    "shared_marks": 54420,
+    "chance_hypotheses": 5000
+  },
+  "original_pins_preserved": 55,
+  "scope": "Independent output arithmetic, all original pins, all multiplicity values and every shared entry permission; not a second implementation of every execution or null resample."
+}

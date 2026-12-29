@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "report_url": "http://127.0.0.1:8521/research/four-arm-trend",
+  "visible_stock_rows": 500,
+  "visible_summary_rows": 4,
+  "unresolved_selection_reason_visible_for_ABB": true,
+  "publication_link_in_results_page": true,
+  "viewport390": {
+    "page_width": 375,
+    "horizontal_overflow": false,
+    "stock_rows": 500
+  },
+  "viewport_reset": true,
+  "console_errors_observed": []
+}

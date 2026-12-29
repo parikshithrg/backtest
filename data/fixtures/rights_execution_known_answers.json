@@ -1,0 +1,16 @@
+{
+ "schema":"manual-rights-execution-v1", "capital":"2000", "fee":"1", "parent":"TEST", "policy":"synthetic_previous_close_t0",
+ "sessions":["2020-01-06","2020-01-07","2020-01-08","2020-01-09","2020-01-10","2020-01-13","2020-01-14","2020-01-15"],
+ "parent_prices":["120","120","110","110","110","110","110","110"],
+ "cases":[
+  {"id":"subscribe_convert_sell","subscribe":true,"convert":true,"orders":[[0,"buy",10],[6,"exit",12]],"marks":[[2,"TEST-RE","50"],[3,"TEST-PP","70"],[4,"TEST-PP","90"],[5,"TEST-PP","110"]],
+   "expected":{"cash":["2000","799","799","759","719","679","679","1998"],"spendable":["2000","799","799","679","679","679","679","1998"],"reserved":["0","0","0","80","40","0","0","0"],"equity":["2000","1999","1999","1999","1999","1999","1999","1998"],"units":[0,10,10,10,10,10,12,0],"closed_trades":1,"gross":["0"],"net":["-2"],"subscription_cost":["120"]}},
+  {"id":"lapse_then_sell","subscribe":false,"convert":false,"orders":[[0,"buy",10],[6,"exit",10]],"marks":[[2,"TEST-RE","50"],[3,"TEST-RE","50"]],
+   "expected":{"cash":["2000","799","799","799","799","799","799","1898"],"spendable":["2000","799","799","799","799","799","799","1898"],"reserved":["0","0","0","0","0","0","0","0"],"equity":["2000","1999","1999","1999","1899","1899","1899","1898"],"units":[0,10,10,10,10,10,10,0],"closed_trades":1,"gross":["-100"],"net":["-102"],"subscription_cost":["0"]}},
+  {"id":"unknown_conversion_keeps_partly_paid","subscribe":true,"convert":false,"orders":[[0,"buy",10]],"marks":[[2,"TEST-RE","50"],[3,"TEST-PP","70"],[4,"TEST-PP","90"],[5,"TEST-PP","110"],[6,"TEST-PP","110"],[7,"TEST-PP","110"]],
+   "expected":{"cash":["2000","799","799","759","719","679","679","679"],"spendable":["2000","799","799","679","679","679","679","679"],"reserved":["0","0","0","80","40","0","0","0"],"equity":["2000","1999","1999","1999","1999","1999","1999","1999"],"units":[0,10,10,10,10,10,10,10],"closed_trades":0,"gross":[],"net":[],"subscription_cost":[]}},
+  {"id":"ex_day_buy_no_rights","subscribe":true,"convert":true,"orders":[[1,"buy",10],[6,"exit",10]],"marks":[],
+   "expected":{"cash":["2000","2000","899","899","899","899","899","1998"],"spendable":["2000","2000","899","899","899","899","899","1998"],"reserved":["0","0","0","0","0","0","0","0"],"equity":["2000","2000","1999","1999","1999","1999","1999","1998"],"units":[0,0,10,10,10,10,10,0],"closed_trades":1,"gross":["0"],"net":["-2"],"subscription_cost":["0"]}}
+ ],
+ "failure":{"id":"insufficient_full_funding","capital":"1250","outcome":"raise_insufficient_full_subscription_funding"}
+}

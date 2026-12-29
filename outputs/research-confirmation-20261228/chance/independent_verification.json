@@ -1,0 +1,10 @@
+{
+  "calendar_rows_with_wholly_unsupported_years": 30,
+  "status": "PASS",
+  "hypotheses": 5000,
+  "stocks": 500,
+  "source_pins": 1000,
+  "closed_trade_R_records_reconciled": 47423,
+  "adjustments_verified": "All5000 Holm and BH plus p-resolution, flags and source-ledger metrics",
+  "limitation": "Not an independent rerun of bootstrap random variates; known-answer tests cover formula and null centering."
+}

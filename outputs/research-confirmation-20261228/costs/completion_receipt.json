@@ -1,0 +1,17 @@
+{
+  "central_original_reproduction": "PASS_ALL_STOCKS_BOOKS_PATHS",
+  "claim_rows": 1948,
+  "elapsed_seconds": 127.3,
+  "parameter_search": false,
+  "primary_rows": 10000,
+  "rows": 10020,
+  "status": "COMPLETE_CONDITIONAL_RESEARCH",
+  "stocks": 500,
+  "implementation_tests": 3,
+  "notes": [
+    "HEAVY changes slippage, residual charge reserve and modeled observed-session cash release jointly, not a pure brokerage sensitivity",
+    "Original CENTRAL earlier-only selection permissions remain fixed",
+    "All attempted starts retained; first forkserver startup failed before calculations; accepted run uses explicit fork",
+    "No-loss samples and incomplete economic accounts remain separately flagged; no live orders"
+  ]
+}

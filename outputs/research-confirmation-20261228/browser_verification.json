@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "url": "http://127.0.0.1:8521/research/confirmation",
+  "stock_strategy_rows": 2500,
+  "shared_summary_rows": 5,
+  "calendar_warning_selected_rows": 15,
+  "pdf_link_visible": true,
+  "results_navigation_link_visible": true,
+  "console_errors_observed": [],
+  "pdf_one_page_render_visually_checked": true
+}

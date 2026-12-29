@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "research_artifacts_match_verified_files": [
+    {
+      "artifact": "results.html",
+      "bytes": 128881,
+      "source_exact": true
+    },
+    {
+      "artifact": "stock_scorecard.csv",
+      "bytes": 749984,
+      "source_exact": true
+    },
+    {
+      "artifact": "research_candidates.csv",
+      "bytes": 6325,
+      "source_exact": true
+    },
+    {
+      "artifact": "annual_earlier_selection.csv",
+      "bytes": 1600119,
+      "source_exact": true
+    },
+    {
+      "artifact": "unresolved_boundary_claims.csv",
+      "bytes": 120679,
+      "source_exact": true
+    },
+    {
+      "artifact": "REPORT.md",
+      "bytes": 6676,
+      "source_exact": true
+    }
+  ],
+  "prior_four_arm_report_available": true,
+  "published_original_jobs": 4,
+  "worker_online": true,
+  "unknown_artifact_refused": true
+}
