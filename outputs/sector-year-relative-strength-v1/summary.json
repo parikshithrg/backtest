@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETE_READ_ONLY_SECTOR_YEAR_RS_DIAGNOSTIC",
+  "stocks": 500,
+  "setup_closed_trades": 6288,
+  "setup_pending_entries": 240,
+  "source_pins_preserved": 4049,
+  "rs_closed_counts": {
+    "RS_POSITIVE": 3970,
+    "RS_NONPOSITIVE": 2318
+  },
+  "rs_pending_counts": {
+    "RS_POSITIVE": 159,
+    "RS_NONPOSITIVE": 81
+  },
+  "positive_sector_RS_stock_also_outperforms_nifty": true,
+  "stock_list_counts": {
+    "full_both_profitable_no_full_claims.csv": 100,
+    "positive_RS_both_profitable_no_slice_claims.csv": 99,
+    "full_and_positive_RS_both_profitable_no_full_claims.csv": 72
+  },
+  "sector_year_rows": 3888,
+  "stock_year_rows": 27000,
+  "stock_year_RS_sparse_rows": 5239,
+  "engine_rerun": false,
+  "rules_changed": false,
+  "selected_RS_filter": null,
+  "validated_edge": false,
+  "elapsed_seconds": 4.05
+}

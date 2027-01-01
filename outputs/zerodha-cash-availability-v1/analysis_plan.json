@@ -1,0 +1,81 @@
+{
+  "calendar": "NCL annual settlement holidays2024/2025/2026 + amendments2024Sep18 and2025Sep08 + documented trading closures. Weekendsnotsettlementdays. GeneralT1calendar not reconstructedmonthlysettlementnumber/exactpayouttimestamps",
+  "capital_cases": {
+    "ALL_IN_25K": "Additional25kmaxentryoutlayincludingfees;reducewhole-sharequantityonlywhenneeded;retain priorclosequantityupperbound and original gap-caprejection;100kinitialcash4maxslots",
+    "NOTIONAL_25K": "Existing prior-close sizing and25kmaxpurchasevalue,feesadditional;100kinitialcash4maxslots"
+  },
+  "cash_reuse_timing": "All recorded opening exits before opening entries;no later intraday exits can fund earlier opening entries;duecreditavailable atnext modeled opening (payouttime uncertainty retained)",
+  "costs": "Keepverifiedcurrenttariffunchanged;CENTRAL.10%/HEAVY.25%slippage;remove fundingdelaydifference",
+  "criteria": [
+    {
+      "action": "Do not promote or claim economic success/failure from stale marks. Stop this historical deployment evaluation; no parameter search, no dropping claims, no future observation activation. A bounded existing-evidence resolution would need explicit continuation.",
+      "label": "PAUSE_UNPRICEABLE_NOT_DEPLOYABLE",
+      "when": "any candidate/comparator case has any locked unresolved economic claim or stale final active-position reference mark"
+    },
+    {
+      "action": "Do not advance unchanged candidate; no favorable priority selection.",
+      "label": "RETIRE_SETUP_CANDIDATE",
+      "when": "accounts priceable under declared model but any candidate cost/priority case has full or recent net account change<=0"
+    },
+    {
+      "action": "RS gate has not earned a robust shared-capital role under this contract; comparator is not thereby validated.",
+      "label": "RETIRE_RS_GATE",
+      "when": "priceable and candidate absolute economics pass, but any matched cost/priority pair has recent incremental account change<=0 or candidate full-history maxdrawdown worse than comparator"
+    },
+    {
+      "action": "insufficient descriptive support for next stage;20not statistical validation, no threshold reduction to admit a name.",
+      "label": "PAUSE_SAMPLE_LIMITED",
+      "when": "priceable and economic criteria pass, but any candidate case has fewer20recentclosed trades or fewer2recentcalendar years with closed trades"
+    },
+    {
+      "action": "Prepare genuinely unseen observation contract only; no paper/live activation or edge claim.",
+      "label": "CONTINUE_TO_FUTURE_PROTOCOL_DESIGN_ONLY",
+      "when": "all above technical, absolute/incremental economic, drawdown and administrative sample checks pass across both priorities and both costs"
+    }
+  ],
+  "fresh_OOS": false,
+  "funding_change": "Replace CENTRAL5/HEAVY10stock-observationdelay with identical effective-dated broker reuse rules in both costs",
+  "no_borrowing": true,
+  "no_new_selection": true,
+  "no_parameter_search": true,
+  "old_results_preserved": true,
+  "parent": "nonpositive-rs-shared-2024-v1",
+  "prior_results_inspected": true,
+  "prospective_active": false,
+  "same_day_rules": {
+    "T1_or_unsettled_holdings": "No same-day reuse;next settlement after sale",
+    "same_day_trade": "principal after losses/charges immediately;positive net profit next settlement",
+    "settled_holdings_before_2024_10_07": "80% gross less full sale fee immediately;restnextsettlement",
+    "settled_holdings_from_2024_10_07": "100% net immediately",
+    "settlement_holiday_sale": "Conservatively next settlement;no immediate reuse"
+  },
+  "schema": "ZERODHA_REUSE_CASH_DIAGNOSTIC_V1",
+  "scope": "Both unchanged setups;500stocks;2024flatstart;bothslippages;bothsymbolpriorities",
+  "strategy_rules": {
+    "allocation_notional": "25000",
+    "borrowing": false,
+    "branch": "STOP_FIRST",
+    "cases": 8,
+    "cash_or_position_resets": false,
+    "cash_release": "existing concatenated retained stock observations, CENTRAL5/HEAVY10; model not certified historical settlement",
+    "costs": [
+      "CENTRAL",
+      "HEAVY"
+    ],
+    "end": "2026-12-24",
+    "fast": 20,
+    "initial_cash": "100000",
+    "initial_state": "FLAT_CASH_ONLY_NO_INHERITED_POSITIONS_PENDING_CASH_OR_LOCKS",
+    "max_positions": 4,
+    "path": "NATIVE",
+    "priorities": [
+      "SYMBOL_ASC",
+      "SYMBOL_DESC"
+    ],
+    "slow": 50,
+    "start": "2024-01-01",
+    "stop_fraction": "0.05",
+    "target_fraction": "0.10",
+    "unresolved": "existing source-boundary freeze locks slot and capital, no forced sale or cash release"
+  }
+}

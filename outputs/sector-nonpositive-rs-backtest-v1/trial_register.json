@@ -1,0 +1,17 @@
+{
+  "trial_id": "SECTOR_INDEX200_STOCK_CROSS20_50_LEADER_NONPOSITIVE_RS_V1",
+  "actual_execution_resimulation": true,
+  "only_new_entry_condition": "NONPOSITIVE_SECTOR20_RS_VS_IDENTICAL_ENDPOINT_NIFTY_RS_LE_ZERO",
+  "equality_admitted": true,
+  "unknown_rejected": true,
+  "RS_horizon": 20,
+  "parameter_search": false,
+  "baseline_replayed": true,
+  "prior_positive_RS_actual_release": "outputs/sector-positive-rs-backtest-v1",
+  "diagnostics_and_opposite_sign_already_viewed": true,
+  "complete_sign_family_reported": true,
+  "all_sectors_stocks_years_retained": true,
+  "prior_multiplicity_corrections_do_not_cover_this_hypothesis": true,
+  "validated_edge": false,
+  "selected_live_or_paper_policy": null
+}

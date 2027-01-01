@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE_EXPLORATORY_SCAN",
+  "rows": 7729,
+  "start": "1995-11-29",
+  "end": "2026-12-24",
+  "conditions": [
+    "GAP_UP_2",
+    "GAP_DOWN_2",
+    "GAP_UP_2_FADED",
+    "GAP_DOWN_2_RECOVERED",
+    "UP_BODY_2_UPPER_QUARTER",
+    "DOWN_BODY_2_LOWER_QUARTER",
+    "FRESH_20_CLOSE_HIGH",
+    "FRESH_20_CLOSE_LOW",
+    "FAILED_20_HIGH",
+    "FAILED_20_LOW",
+    "FIRST_5_DOWN",
+    "FIRST_5_UP",
+    "INSIDE_AFTER_UP",
+    "INSIDE_AFTER_DOWN"
+  ],
+  "result_rows": 896,
+  "gap_rows": 16,
+  "event_records": 31688,
+  "ohlc_invalid_rows": 0,
+  "known_low_conflict": "2017-07-10",
+  "indicators_used": [],
+  "strategy_run": false,
+  "costs_applied": false,
+  "new_unseen_data": false
+}

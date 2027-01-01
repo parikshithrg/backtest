@@ -1,0 +1,17 @@
+{
+  "kind": "EXPLORATORY_PRICE_PATTERN_SCAN",
+  "price_conditions": 8,
+  "forward_horizons": [
+    1,
+    5,
+    20,
+    60
+  ],
+  "parameter_optimization": false,
+  "all_summary_rows": 512,
+  "actual_strategy_runs": 0,
+  "indicator_inputs": [],
+  "source_sensitive": true,
+  "prior_attempt_retained": "initial_common_five_bar_eligibility.tar.gz",
+  "fresh_OOS": false
+}

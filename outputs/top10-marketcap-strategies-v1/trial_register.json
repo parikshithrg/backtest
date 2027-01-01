@@ -1,0 +1,37 @@
+{
+  "kind": "FIXED_CURRENT_NSE_TOP10_MULTI_METHOD_DISCOVERY_BATCH",
+  "primary_names_tested": 9,
+  "primary_missing": [
+    "Jio Platforms"
+  ],
+  "supplement": [
+    "KOTAKBANK rank11"
+  ],
+  "six_family_mapping": {
+    "trend": "SMA20_50",
+    "breakout": "CLOSE_CHANNEL20_10 simplified Turtle-inspired, not original Turtle",
+    "pullback": "RSI2_PULLBACK",
+    "mean_reversion": "SAME_RSI2_PULLBACK_NOT_EXTRA_TRIAL",
+    "leadership": [
+      "LEADER_REFERENCE",
+      "SECTOR200_LEADER",
+      "POSITIVE_RS",
+      "NONPOSITIVE_RS"
+    ],
+    "short_term_breakout": "OPENING_RANGE15, plus existing SMA20_50_5MIN comparator"
+  },
+  "daily_books": 7,
+  "intraday_books": 6,
+  "cost_cases": 2,
+  "stock_rows": 260,
+  "missing_history_slots": 26,
+  "parameter_search": false,
+  "all_attempts_retained": true,
+  "fresh_OOS": false,
+  "validated_edge": false,
+  "past_PF_admission": false,
+  "shared_portfolio": false,
+  "prospective_active": false,
+  "remaining_original_research_steps": 7,
+  "note": "Preserve all negative cases. Do not select best method per stock from this inspected batch."
+}

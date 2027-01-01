@@ -1,0 +1,27 @@
+{
+  "schema": "TOP10_MULTYEAR_STOCK_STRATEGY_STABILITY_V1",
+  "created_utc": "2026-12-30T04:44:46.619486+00:00",
+  "source": "outputs/top10-yearly-results-v1",
+  "primary_basis": "EXIT_YEAR",
+  "companion_basis": "ENTRY_YEAR",
+  "periods": {
+    "EARLIER": "start_of_saved_strategy_scope_through_2023-12-31",
+    "RECENT": "2024-01-01_through_2026-12-24",
+    "FULL": "entire_saved_scope"
+  },
+  "year_positive_both": "At least1closedtrade in each cost case, net_closed_profit strictly positive in both. No-trade/missing years cannot pass.",
+  "multi_year": "At least2distinct calendar years positive under both costs over full observed history. Report all positive/negative/zero/no-trade/missing years, not just winners.",
+  "period_continuity": "EARLIER and RECENT have >0closed trades and strictly positive aggregate closed net profit under BOTH costs, AND full-history multi_year criterion",
+  "recent_repeatability": "Period continuity plus at least2RECENT calendar years positive under BOTH costs; descriptive stronger group, not statistical validation",
+  "all_recent_years": "Report independently whether2024,2025,2026 each have positive closed net profit and >0closedtrades in BOTH costs. Partial2026 remains flagged.",
+  "small_samples": "Flag1-19closedtrades per year and per period;20 is not statistical qualification. Never discard sparse cases silently.",
+  "pending": "Carry existing full-snapshot and year-end open/unresolved flags; complete-account profit remains uncertified. Retrospectively claim-free groups are descriptions, not causal old entry permission.",
+  "pf": "Reconstruct period PF from summed annual gains/losses, never average year PFs.",
+  "pairing": "No equalization by deleting trades. Both costs retain their own native executed trades and funding clock.",
+  "universe": "Keep all130tested stock/strategy/direction combinations,13missingJio combinations; Kotak marked supplemental.",
+  "inference": "All inspected past history is discovery. No new hypotheses are tested or strategies selected for trading; no pvalue claim.",
+  "engine_rerun": false,
+  "rules_changed": false,
+  "parameter_search": false,
+  "prospective_active": false
+}

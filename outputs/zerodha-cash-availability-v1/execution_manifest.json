@@ -1,0 +1,16 @@
+{
+  "code_sha256": {
+    "docs/ZERODHA_CASH_AVAILABILITY.md": "1c30ebedcb46fd15d99ff804a250940a1d2e0f2292f14e91657fc9fbba7751bf",
+    "scripts/report_zerodha_shared_cash.py": "a4929411864b36c3df4ffa3f7d4a80ee9043f3b9eb390c95e9adf8e0b790fa4d",
+    "scripts/run_zerodha_shared_cash.py": "25c1dec0f6c1e753f8d78a4f3675d75d4ff1502f3d698b663afd7a973bdc1940",
+    "scripts/verify_zerodha_shared_cash.py": "35bf457d854f5a6f9ab2bfd7f2f13ec779c3a4011c49879f261e29da7f08eef5",
+    "scripts/zerodha_cash_policy.py": "4ccb3bcc144329f156546d5bb6d8bcc16d00dc4a129494dca278558c889d44bd",
+    "scripts/zerodha_shared_cash_adapter.py": "d47c3053e4db492bd1b79d54023e114bfc63028e77b91b6518bf1b4e02982bcd",
+    "tests/test_zerodha_shared_cash.py": "7f41f18bd39832c8a8df60c3bfb77d4bb0daf309e7575b35af0b2cb32d8b2054"
+  },
+  "economic_history_certified": false,
+  "independent_verification_sha256": "a0f1b8ec32877110c26a4c9ebf2751417380dfe6e3c3b441eed5090838993c49",
+  "source_manifest_sha256": "345400c1024ff11d6e22d7189ff7e1dc23dd5f245c63fb6202253f7c918f9ec5",
+  "source_policy": "Officialwebpagesinspectedandstructuredcalendartranscribed;shellnetworkunavailable",
+  "tests": "34PASS"
+}

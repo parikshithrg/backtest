@@ -1,0 +1,7 @@
+{
+  "file": "docs/RS_SHARED_CAPITAL_CONTRACT.md",
+  "temporary_post_run_outcome_append_restored": true,
+  "expected_frozen_sha256": "f6e2199c8da8f5a394151e77f67a9e014bd8645de4988dea410a7ba309021646",
+  "restored_sha256": "f6e2199c8da8f5a394151e77f67a9e014bd8645de4988dea410a7ba309021646",
+  "simulation_affected": false
+}

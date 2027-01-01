@@ -1,0 +1,36 @@
+{
+  "source": "scripts/verify_nonpositive_shared.py",
+  "source_sha256": "afb0a95571e683d2d976f460c903eb6c91b460056f17dd197135d19e6bffcd69",
+  "scope_transforms": [
+    {
+      "old": "OUT=ROOT/'outputs/nonpositive-rs-shared-capital-v1'",
+      "new": "OUT=ROOT/'outputs/nonpositive-rs-shared-2024-v1'"
+    },
+    {
+      "old": "assert len(yearrows)==108000",
+      "new": "assert len(yearrows)==12000"
+    },
+    {
+      "old": "assert len(annual)==216",
+      "new": "assert len(annual)==24"
+    },
+    {
+      "old": "assert len(lockrows)==28",
+      "new": "assert len(lockrows)==sum(int(c['locked_claims']) for c in cases)"
+    },
+    {
+      "old": "assert len(periodrows)==8000",
+      "new": "assert len(periodrows)==12000"
+    },
+    {
+      "old": "groups[t['symbol'],'EARLIER' if t['exit']['session']<='2023-12-31' else 'RECENT'].append(t)",
+      "new": "groups[t['symbol'],t['exit']['session'][:4]].append(t)"
+    }
+  ],
+  "additional_checks": [
+    "exact equality to every saved2024+source BUY opportunity",
+    "no pre2024fills,marks,sale-cash claims or inheritedlocks",
+    "2024startinitialcash100k,no capitalreset/forced liquidation"
+  ],
+  "fee_cash_inventory_mark_checks_unchanged": true
+}

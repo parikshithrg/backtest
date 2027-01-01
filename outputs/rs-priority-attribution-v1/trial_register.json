@@ -1,0 +1,10 @@
+{
+  "decision": "RETIRE_SETUP_CANDIDATE_UNCHANGED",
+  "engine_rerun": false,
+  "kind": "READ_ONLY_SAVED_LEDGER_ATTRIBUTION",
+  "new_strategy_trials": 0,
+  "no_standalone_causal_effect_claim": true,
+  "parent": "nonpositive-rs-shared-2024-v1",
+  "prior_results_inspected": true,
+  "rules_changed": false
+}

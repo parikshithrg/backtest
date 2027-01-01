@@ -1,0 +1,18 @@
+{
+  "REFERENCE": {
+    "filled_entries": 4618,
+    "closed_trades": 4437,
+    "targets": 1563,
+    "target_pct_closed_descriptive": "35.22650439486139283299526707",
+    "target_pct_all_entries_censoring_explicit": "33.84582070160242529233434387",
+    "median_stock_closed_net_R_without_known_boundary_claim": "-0.1780766001896167796498590378"
+  },
+  "SETUP": {
+    "filled_entries": 2833,
+    "closed_trades": 2720,
+    "targets": 971,
+    "target_pct_closed_descriptive": "35.69852941176470588235294118",
+    "target_pct_all_entries_censoring_explicit": "34.27462054359336392516766678",
+    "median_stock_closed_net_R_without_known_boundary_claim": "-0.2141241428847894075423684754"
+  }
+}

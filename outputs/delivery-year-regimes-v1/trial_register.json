@@ -1,0 +1,18 @@
+{
+  "study": "FIXED_MARKET_REGIME_DESCRIPTIVE_LABELS_V1",
+  "threshold_candidates_tried": 1,
+  "threshold_annualized": "0.20",
+  "axes": [
+    "TREND",
+    "VOLATILITY",
+    "JOINT"
+  ],
+  "joint_cells_reported": 8,
+  "unknown_reported": true,
+  "all_years_reported": true,
+  "trained_classifier": false,
+  "filtered_strategies_resimulated": 0,
+  "selected_filter": null,
+  "prior_history_viewed": true,
+  "prior_project_testing_correction_does_not_certify_this_study": true
+}

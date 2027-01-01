@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "counts": {
+    "source_ohlc_fields": 30916,
+    "all_summary_rows": 896,
+    "gap_day_rows": 16,
+    "event_windows": 31688
+  },
+  "source_and_previous_study_pins_preserved": 27,
+  "indicators_used": [],
+  "strategy_run": false,
+  "calibrated_statistical_significance_claim": false
+}

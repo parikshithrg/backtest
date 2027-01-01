@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE_EXPLORATORY_PRICE_PATTERN_SCAN",
+  "code_sha256": {
+    "scripts/explore_reliance_price_patterns_v2.py": "091949c4dc0824cb8ad30b5d49086efaf221d524194649c51048801a5d23feed",
+    "scripts/verify_reliance_price_patterns_v2.py": "07652afe30ae3fa181deb16f248ee244a92b27a93695f2425d58e914db6dfad5",
+    "scripts/report_reliance_price_patterns_v2.py": "17f6af3f4078409618ca7b0170efea1c15ae7c77b71fb6de9fd5e7f26218b659",
+    "tests/test_reliance_price_patterns_v2.py": "31caa6a282bb4efe3b8bfa19837917fb26aa93c9b7afdd3541d632afd3197045"
+  },
+  "artifacts": {
+    "REPORT.md": "e3f85a77d8433cb2776bc859a65c296e1108986baa2ab5c2ced01820c249fc37",
+    "analysis_plan.json": "55878fe25508f314ae5789fc3d5cacea59a99e28234bd4938ec02066123d1c99",
+    "conditional_results.csv": "571f97cecfee8ab7ba71f1921abaa9e3e33487b10205bb58ffbe5eb798146ce9",
+    "event_outcomes.csv": "c78e25dc701306d49b70cddedc031bd8362fd72c98d221174aa6dfa4dd65bd87",
+    "gap_day_results.csv": "7d97bd880a89a3472c3384dc05326e27600d698b070e03427c6fb352baba19ce",
+    "input_capsule.tar.gz": "5d705442c67b025e9b1c3fbd504b5ec9eb28f872c68f46dbff2619396822ba86",
+    "ohlc_price_path.csv": "511d7d9ea1e240f983d16de18dfca8aa16048050349b414e055a37484c77ed9a",
+    "preservation_pins.json": "df4c8ccf2182af21f8fdee6e90ebaf76d2de0314365ab09e57b0af45145b61db",
+    "run.log": "e04c251cdc500c0356142d94fe24fb4e4b50f00e51648824be0dc76080cd97cf",
+    "summary.json": "fe45987806ba92f66e77f85867ce2282ad9344dfb0c05b864291b5f356abb896",
+    "tests.log": "f8f7b0ac7f2b53ac4e96000f166430c488f2c37e059ad5502b09d60f29d363b8",
+    "trial_register.json": "a92ba466b64cb4f1297eefd381bed88935bb3ba9b1b154d54568f4a18d805893",
+    "verification.json": "66803c6b37f6d762a0f0e5ad83a06dac99c5785ab1395b2360eddd0dba199b46",
+    "verification.log": "c65bd93c6c91daf8b9ffebac949a56225adcbe24a8da6615dc886f76dd2508c3"
+  },
+  "strategy_run": false
+}

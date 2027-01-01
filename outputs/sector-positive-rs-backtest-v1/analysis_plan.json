@@ -1,0 +1,15 @@
+{
+  "scope": "ACTUAL_FIXED_RS_ENTRY_FILTER_RERUN",
+  "policy": "config/research/sector_positive_rs_v1.json",
+  "policy_sha256": "98b961f1e0a57816e2bc2ee5f43ef9f9ad1141dce821c4e08387a6e73020c4cf",
+  "source_pins": 4084,
+  "stocks": 500,
+  "workers": 4,
+  "no_source_refresh": true,
+  "baseline_replay_required": true,
+  "filtered_vs_previous_postfilter_entry_comparison": true,
+  "all_year_sector_stock_outputs": true,
+  "no_pooled_PF_headline": true,
+  "known_claims_and_open_retained": true,
+  "no_fresh_OOS_or_significance_claim": true
+}

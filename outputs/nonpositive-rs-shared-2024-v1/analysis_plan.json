@@ -1,0 +1,87 @@
+{
+  "schema": "UNCHANGED_RS_SHARED_2024_FLAT_CONTRACT_V1",
+  "created_utc": "2026-12-30T05:44:50.822839+00:00",
+  "candidate": "NONPOSITIVE_RS",
+  "comparator": "SECTOR200_LEADER",
+  "source_release": "outputs/sector-nonpositive-rs-backtest-v1",
+  "source_policy": "config/research/sector_nonpositive_rs_v1.json",
+  "source_universe": "EXISTING_FROZEN_NIFTY500_500_SYMBOLS_NOT_TOP10_NOT_PF_SCREEN",
+  "admission": "Use saved pre-entry candidate setup and comparator reference flags; exact SMA actions/exits retained; unknown rejected as before",
+  "shared": {
+    "initial_cash": "100000",
+    "allocation_notional": "25000",
+    "max_positions": 4,
+    "borrowing": false,
+    "start": "2024-01-01",
+    "end": "2026-12-24",
+    "fast": 20,
+    "slow": 50,
+    "stop_fraction": "0.05",
+    "target_fraction": "0.10",
+    "branch": "STOP_FIRST",
+    "path": "NATIVE",
+    "costs": [
+      "CENTRAL",
+      "HEAVY"
+    ],
+    "priorities": [
+      "SYMBOL_ASC",
+      "SYMBOL_DESC"
+    ],
+    "cases": 8,
+    "cash_or_position_resets": false,
+    "unresolved": "existing source-boundary freeze locks slot and capital, no forced sale or cash release",
+    "cash_release": "existing concatenated retained stock observations, CENTRAL5/HEAVY10; model not certified historical settlement",
+    "initial_state": "FLAT_CASH_ONLY_NO_INHERITED_POSITIONS_PENDING_CASH_OR_LOCKS"
+  },
+  "fees": "reuse unchanged verified Zerodha/NSE fill_fee with same-day delivery-to-intraday reclassification as verified_fee_kernel; isolated fee-only shared adapter; old shared/product/research code untouched",
+  "costs": "CENTRAL0.10pct adverse fill slippage/5observation credit;HEAVY0.25pct/10;current verified tariff applied historically",
+  "primary_comparison": "2024-01-01_to2026-12-24shared-account marked-equity change, candidate minus comparator under each matched cost/priority; model conditional on flags and priced account",
+  "periods": [
+    "FULL_EQUALS_RECENT_2024_2026",
+    "CALENDAR_2024",
+    "CALENDAR_2025",
+    "PARTIAL_2026"
+  ],
+  "criteria_order": [
+    {
+      "label": "PAUSE_UNPRICEABLE_NOT_DEPLOYABLE",
+      "when": "any candidate/comparator case has any locked unresolved economic claim or stale final active-position reference mark",
+      "action": "Do not promote or claim economic success/failure from stale marks. Stop this historical deployment evaluation; no parameter search, no dropping claims, no future observation activation. A bounded existing-evidence resolution would need explicit continuation."
+    },
+    {
+      "label": "RETIRE_SETUP_CANDIDATE",
+      "when": "accounts priceable under declared model but any candidate cost/priority case has full or recent net account change<=0",
+      "action": "Do not advance unchanged candidate; no favorable priority selection."
+    },
+    {
+      "label": "RETIRE_RS_GATE",
+      "when": "priceable and candidate absolute economics pass, but any matched cost/priority pair has recent incremental account change<=0 or candidate full-history maxdrawdown worse than comparator",
+      "action": "RS gate has not earned a robust shared-capital role under this contract; comparator is not thereby validated."
+    },
+    {
+      "label": "PAUSE_SAMPLE_LIMITED",
+      "when": "priceable and economic criteria pass, but any candidate case has fewer20recentclosed trades or fewer2recentcalendar years with closed trades",
+      "action": "insufficient descriptive support for next stage;20not statistical validation, no threshold reduction to admit a name."
+    },
+    {
+      "label": "CONTINUE_TO_FUTURE_PROTOCOL_DESIGN_ONLY",
+      "when": "all above technical, absolute/incremental economic, drawdown and administrative sample checks pass across both priorities and both costs",
+      "action": "Prepare genuinely unseen observation contract only; no paper/live activation or edge claim."
+    }
+  ],
+  "individual_stock_reporting": "all500x8cases PF/net/counts/closedgross/fees/opens/locks/coverage, all years;no pooledPF headline",
+  "no_new_selection": true,
+  "no_parameter_search": true,
+  "no_feature_or_ui_expansion": true,
+  "no_new_data": true,
+  "historical_data_already_viewed": true,
+  "fresh_OOS": false,
+  "prospective_active": false,
+  "diagnostic": "User explicitly authorized a separate2024initial condition after the long-history configuration froze on missing research rows; not date optimization, not repair of oldaccount",
+  "unchanged_criteria_source": "outputs/nonpositive-rs-shared-capital-v1/analysis_plan.json",
+  "historical_trade_window_changed_only": true,
+  "warmup": "Retain original pre2024indicator prefix and saved pre-entry signals;flataccount does not reset SMA warmup",
+  "no_midstudy_reset": true,
+  "long_history_source_preserved": true
+}

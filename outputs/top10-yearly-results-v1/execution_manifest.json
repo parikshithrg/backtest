@@ -1,0 +1,17 @@
+{
+  "schema": "READ_ONLY_YEARLY_ATTRIBUTION_MANIFEST_V1",
+  "source_release": "outputs/top10-marketcap-strategies-v1",
+  "plan_sha256": "00d4f53e5166bb3825783c66120954415ddb9a1a13b501a0bd2c9791eb48dba1",
+  "source_release_receipt_sha256": "ebcedb3d085d6d603fec4d9c622054370c924964d923074e57f47f17100ffcb8",
+  "code_pins": {
+    "scripts/split_top10_yearly.py": "54f9aea2467641c087390a7e527df39463d0ac6c106da5ada041cd42b4893791",
+    "scripts/verify_top10_yearly.py": "8ade55b63657719e90ab4b6dc94dc44e891c7a3e388490516bb42be30dc3cb37",
+    "tests/test_top10_yearly.py": "947d84505f03d624e3c985d39d0d2e58672b09246e4e5d87bec132a21eb47870",
+    "docs/TOP10_YEARLY_RESULTS.md": "a39d75f1cc169fba8ad05e3517709e8edd6ce158b3f177fd8bc38d723c032625"
+  },
+  "rules_changed": false,
+  "economic_engine_rerun": false,
+  "new_strategy_trial": false,
+  "yearly_cash_reset": false,
+  "fresh_OOS": false
+}

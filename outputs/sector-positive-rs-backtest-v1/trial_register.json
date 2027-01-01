@@ -1,0 +1,14 @@
+{
+  "trial_id": "SECTOR_INDEX200_STOCK_CROSS20_50_LEADER_POSITIVE_RS_V1",
+  "actual_execution_resimulation": true,
+  "only_new_entry_condition": "STRICT_POSITIVE_SECTOR20_RS_VS_SAME_ENDPOINT_NIFTY",
+  "RS_horizon": 20,
+  "RS_threshold": 0,
+  "parameter_search": false,
+  "baseline_replayed": true,
+  "previous_diagnostic_already_viewed": true,
+  "all_sectors_stocks_years_retained": true,
+  "prior_multiplicity_corrections_do_not_cover_this_hypothesis": true,
+  "validated_edge": false,
+  "selected_live_or_paper_policy": null
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "READ_ONLY_MULTYEAR_COMPARISON_V1",
+  "plan_sha256": "b9a4cf1c26fe8a7d78bdf10a109245c31259d275f9a73c3de4bb9eb44b89c0d4",
+  "source_release": "outputs/top10-yearly-results-v1",
+  "source_receipt_sha256": "3b88f323f485d33f0cfd4df349c1ddb9963642eec71566787688174c1fbcd2e5",
+  "code_pins": {
+    "scripts/analyse_top10_multiyear.py": "246ddd8888511e2367df06a19f8147f6c41e187f309e45742a172a60178cc3e9",
+    "scripts/verify_top10_multiyear.py": "0117a1b3b8b8583fdf20374d8a09655996c73ed57c437e6f209f3d008023bd66",
+    "tests/test_top10_multiyear.py": "0c2220cc75149658cdce646fc542b08f99787e6ef865b7e3df27ed4b0f0ad1e9",
+    "docs/TOP10_MULTIYEAR_COMPARISON.md": "918ae2559ba4924901efb928ef108e7c49b8553a70b175093f1055dcb9cd2939"
+  },
+  "rules_changed": false,
+  "engine_rerun": false,
+  "new_strategy_trial": false,
+  "selection_for_trading": false,
+  "fresh_OOS": false
+}

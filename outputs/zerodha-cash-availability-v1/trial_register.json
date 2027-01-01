@@ -1,0 +1,18 @@
+{
+  "actual_scenario_runs": 16,
+  "additional_budget_interpretation": "ALL_IN_25K quantityreducedonlyasneededtoincludeentryfees;mainNOTIONALunchanged",
+  "funding_model_changed": true,
+  "new_decisions": {
+    "ALL_IN_25K": "CONTINUE_TO_FUTURE_PROTOCOL_DESIGN_ONLY",
+    "NOTIONAL_25K": "CONTINUE_TO_FUTURE_PROTOCOL_DESIGN_ONLY"
+  },
+  "new_strategy_variants": 0,
+  "old_stress_decision_preserved": true,
+  "parameter_search": false,
+  "parent": "nonpositive-rs-shared-2024-v1",
+  "prior_results_inspected": true,
+  "prospective_active": false,
+  "schema": "CASH_MODEL_CORRECTION_TRIAL_V1",
+  "selection_after_outcomes": false,
+  "strategy_rules_changed": false
+}

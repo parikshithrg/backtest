@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "source_pins_preserved": 4049,
+  "independent_sector_RS_date_checks": 55765,
+  "unchanged_closed_trade_checks": 6288,
+  "pending_source_clock_checks": 240,
+  "stock_RS_rows": 4000,
+  "dense_stock_year_rows": 27000,
+  "sector_year_RS_rows": 3888,
+  "calendar_context_rows": 459,
+  "full_survivors_unchanged": 100,
+  "positive_RS_subset_survivors": 99,
+  "intersection": 72,
+  "all_partitions_reconcile": true,
+  "year_end_information_not_used_at_entry": true,
+  "engine_rerun": false,
+  "rules_changed": false,
+  "validated_edge": false
+}

@@ -1,0 +1,12 @@
+{
+  "common_years_required": 2,
+  "engine_rerun": false,
+  "fresh_OOS": false,
+  "full_net_positive_all_cases_required": true,
+  "kind": "READ_ONLY_DESCRIPTIVE_CLASSIFICATION",
+  "new_selection_for_trading": false,
+  "new_strategy_trials": 0,
+  "prior_results_inspected": true,
+  "rule_change": false,
+  "source": "zerodha-cash-availability-v1/ALL_IN_25K"
+}

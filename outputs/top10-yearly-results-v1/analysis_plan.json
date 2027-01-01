@@ -1,0 +1,37 @@
+{
+  "schema": "TOP10_STOCK_STRATEGY_YEARLY_READ_ONLY_V1",
+  "source_release": "outputs/top10-marketcap-strategies-v1",
+  "created_utc": "2026-12-30T04:36:57.940217+00:00",
+  "primary_grouping": "CALENDAR_EXIT_YEAR_FULL_ROUND_TRIP_CLOSED_NET_PNL",
+  "companion_grouping": "ENTRY_YEAR_EVENTUAL_CLOSED_COHORT_RIGHT_CENSORED",
+  "daily_years": [
+    2000,
+    2026
+  ],
+  "intraday_years": [
+    2015,
+    2026
+  ],
+  "end": "2026-12-24",
+  "primary_path": "STOP_FIRST_NATIVE_ONLY",
+  "costs": [
+    "CENTRAL",
+    "HEAVY"
+  ],
+  "scope": "All seven daily strategies and both5min strategies with three directional books; nine available primary stocks, missing Jio slot, Kotak supplemental",
+  "metrics": [
+    "net_profit_factor",
+    "closed_trades",
+    "closed_net_profit_INR"
+  ],
+  "small_sample": "closed_trades<20, label not statistical validation",
+  "coverage": "No source/qualification evidence gives blank performance, never an assumed zero-return year. Modeled closed zero where a source-supported book exists is marked no closed trades. Availability is conditional observed coverage, not full exchange calendar.",
+  "open_positions": "positions crossing calendar year end shown separately from final-snapshot terminal opens and boundary claims. Claim known_on uses existing modeled boundary timestamp, not verified publication knowledge. Keep full-snapshot account claims on every row as retrospective limitation, never causal admission.",
+  "unresolved_pnl": "not valued or silently assigned zero; closed-net-only totals",
+  "annual_reset": false,
+  "economic_engine_rerun": false,
+  "strategy_or_execution_changes": false,
+  "new_selection": false,
+  "fresh_OOS": false,
+  "validated_edge": false
+}

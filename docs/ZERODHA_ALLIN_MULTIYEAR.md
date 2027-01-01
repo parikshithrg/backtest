@@ -1,0 +1,15 @@
+# Corrected fee-inclusive multi-year classification
+
+[Report](../outputs/zerodha-allin-multiyear-v1/REPORT.md) · [All stock classifications](../outputs/zerodha-allin-multiyear-v1/all_stock_classifications.csv) · [Common-year matches](../outputs/zerodha-allin-multiyear-v1/common_year_matches.csv)
+
+## Fee-inclusive corrected multi-year stock profitability — descriptive classification complete
+
+Outputs: outputs/zerodha-allin-multiyear-v1/REPORT.md. Read-only classification of unchanged ALL_IN_25K accounts:100kinitialcash,25kentryincludingfees,max4positions,correctedfunding,bothcosts/ASC-DESC,2024through24Dec2026. Primarydefinition:positiveclosednet/atleastonecloseinEACHoftheSAME2+exityearsacrossALL4cases AND positivefullclosednetall4. No-tradeyearsnotprofitable;partial2026labelretained;no newbacktestrun/tradingselection/parameterchange.
+
+NONPOSITIVE_RS:31stocksfullpositiveall4butonly2primarycommon-yearmatches:GLAND(2025/2026,3closes/case,centralPF13.991/net4415.30,heavyPF11.596/net4351.50),WHIRLPOOL(2024/2026,2closes/case,INFcentral2606.26/heavy2537.69). SECTOR200_LEADERcomparator:23fullpositiveall4,1primarymatchZENSARTECH(2024/2026,2closes/case,INFcentral4803.14/heavy4810.24). ASC/DESCtradeledgersidenticalwithinbothcostcasesforeachprimary;notindependentreplicates. Allprimaryalsohavenonegativeannualclosednet,butmissingyearsarenotprofitable. Allflatfinalsnapshot;originalsource/economicflagsremain. NONEprofitableinbothcompleted2024and2025yearsunderall4cases;allprimaryrequirepartial2026. WHIRLPOOL2024HEAVYprofitonly79.36;GLAND2025includesNov2024entryclosedJan2025plus2025loss. WHIRLPOOL2026same-daytargetretainsexistingdailyOHLCexecutionassumptions.
+
+MARUTIcomparatorisweakernearcaseonly:2positiveyearsineachcasebutnotSAME2;CENTRALASC2025positive/2026negative,CDESC2025nocloses/2026positive. Do notrelaxdefinitiontoadmitit. Allprimaryannualsamples1–2closes/full2–3percase;allSMALL_SAMPLE,inherited20thresholdadministrativeNOTsignificance. Noedge/freshOOS/admissionclaim;fouralternativeaccountsmustnotbecombinedtoinflatesample.
+
+Files:all_stock_classifications.csv(1000stock/setupinclfailures),all_stock_case_results.csv(4000),common_year_matches.csv(3),matchedyearly36cells,matchedtrades28alternative-caseledgerrecords,nearcaseCSVandreport. Independentoriginal-tradeauditPASS:4000stock-casejoins,12000yearjoins,1000classificationchecks,36matchedcells/28traderecords,6identicalpriority-ledgerpairs.9309source/parent/corepins preserved. Noeconomicexecutionrerun,secondexecutionengine,feature,UI/feedchange,Gitpublicationororders.
+
+Requested identification complete:0remaining tasks. Original4researchroadmapitemsconditional;prospectiveINACTIVE;product0remaining;collection0/4remaining(0%bymilestonecount,notcleanhistory).

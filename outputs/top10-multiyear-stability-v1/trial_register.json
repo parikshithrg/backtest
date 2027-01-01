@@ -1,0 +1,13 @@
+{
+  "kind": "READ_ONLY_YEAR_SIGN_AND_PERIOD_PROFIT_DESCRIPTION_NOT_NEW_STRATEGY_TRIAL",
+  "all_143_combinations_preserved": true,
+  "posthoc_identification_not_ex_ante_admission": true,
+  "new_entries": false,
+  "selection_resimulation": false,
+  "parameter_search": false,
+  "current_marketcap_retrospective_universe": true,
+  "fresh_OOS": false,
+  "validated_edge": false,
+  "prospective_active": false,
+  "remaining_research_steps": 7
+}

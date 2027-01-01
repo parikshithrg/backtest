@@ -1,0 +1,12 @@
+{
+  "indices": 17,
+  "dates": 55765,
+  "indices_ge200": 12,
+  "NSE_internal_conflicts": 0,
+  "discarded_provider_disagreement_rows": 3111,
+  "replaced_capped_parent_requests": 14,
+  "supplemental_requests": 52,
+  "preservation_pins": 3506,
+  "canonical_source": "NSE_ONLY_NO_KITE_STITCH",
+  "strategy_outcomes_not_run": true
+}

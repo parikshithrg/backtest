@@ -1,0 +1,12 @@
+{
+  "analysis_plan_sha256": "bf99f37bbe8057400d8b3018d32ade1513242f2b710d61616e870df76ffcb695",
+  "code_sha256": {
+    "docs/ZERODHA_ALLIN_YEARLY.md": "1c7770c8828b10494d7c660d07a34a1b4198f224b51f2b363c98b6dec04c9390",
+    "scripts/report_zerodha_allin_yearly.py": "274e201c5779015e1b579a039eb1a19933243423f79d939c3b8ce02bfa36cdb4",
+    "scripts/verify_zerodha_allin_yearly.py": "f124f176d45988928d05c547add9fbab2709737a7cec798940f0b8aa31c556b4"
+  },
+  "parent_receipt_sha256": "dc5e87aaa90a91e88669d1698c37d73dc49c56adf15bdc4a67d7fa7f4beefbf9",
+  "source_pins_file": "preservation_pins.json",
+  "source_strategy_execution": false,
+  "verification_sha256": "7e2f5eb37c848ee8e8327eb9b7da70df809b9b05ece094de152efad13b6305b5"
+}

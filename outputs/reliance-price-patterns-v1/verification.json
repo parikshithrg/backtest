@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "counts": {
+    "source_close_rows": 7729,
+    "daily_returns": 7723,
+    "condition_horizon_period_sampling_rows": 512,
+    "individual_event_windows": 16210,
+    "maximum_drawdown_crosscheck": 1
+  },
+  "source_pins_preserved": 4,
+  "indicators_used": [],
+  "strategy_run": false
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "ACTUAL_UNCHANGED_STRATEGY_SHARED_CAPITAL_COMPARISON",
+  "universe": 500,
+  "books": [
+    "NONPOSITIVE_RS",
+    "SECTOR200_LEADER"
+  ],
+  "costs": [
+    "CENTRAL",
+    "HEAVY"
+  ],
+  "priorities": [
+    "SYMBOL_ASC",
+    "SYMBOL_DESC"
+  ],
+  "cases": 8,
+  "start": "2000-01-01",
+  "end": "2026-12-24",
+  "decision": "PAUSE_UNPRICEABLE_NOT_DEPLOYABLE",
+  "case_outcomes_all_retained": true,
+  "parameter_search": false,
+  "date_search": false,
+  "no_resets": true,
+  "past_PF_stock_selection": false,
+  "same_rules_and_verified_fees": true,
+  "extra_recent_start_case_executed": false,
+  "priceability_of_stale_locked_marks": false,
+  "failed_verifier_precision_attempt_retained": true,
+  "post_run_contract_doc_append_restored_to_exact_frozen_hash": true,
+  "validated_edge": false,
+  "fresh_OOS": false,
+  "prospective_active": false,
+  "conditional_remaining_steps": 5
+}

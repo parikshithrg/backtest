@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-29T18:23:05.641442+05:30",
+  "page_count": 10,
+  "rendered_pages": 10,
+  "visual_inspection": "All ten pages inspected using three rendered contact sheets; tables, footers and page breaks visible without clipping.",
+  "contact_sheets": [
+    "tmp/pdfs/contact-1.png",
+    "tmp/pdfs/contact-2.png",
+    "tmp/pdfs/contact-3.png"
+  ],
+  "text_extraction": "All ten pages contain extracted text; key stock names and protocol names verified.",
+  "pdf_sha256": "c5233a687fa57330fabb3789ba9da90f08006ed1b6e1cd2fa09161596eea9f40"
+}

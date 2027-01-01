@@ -1,0 +1,38 @@
+{
+  "status": "COMPLETE_READ_ONLY_DIAGNOSTICS",
+  "audit": {
+    "status": "PASS",
+    "filled_entry_records": 14882,
+    "closed_trade_records": 14290,
+    "stock_book_cost_rows": 2000,
+    "stock_entry_cohort_rows": 6000,
+    "stock_findings": 500,
+    "source_artifacts_preserved": 504,
+    "raw_packet_hashes_checked_by_workers": 500,
+    "all_stock_and_entry_cohort_count_and_pnl_reconciliations": true,
+    "gross_charge_net_R_bridges_reconciled": true,
+    "scope": "Read-only output analysis, not a new backtest or independent execution simulation."
+  },
+  "focused_tests_passed": 6,
+  "sample_and_pairing": {
+    "max_closed_setup_trades_per_stock": 17,
+    "stocks_with_setup_closed_trades": 457,
+    "stocks_ge20_setup_closed": 0,
+    "recent_stocks_with_closed_trades": 454,
+    "recent_stocks_fewer5": 304,
+    "paired_reference_stock_count": 395,
+    "paired_stocks_leader_better": 202,
+    "paired_stocks_leader_worse": 193,
+    "median_paired_difference_R": "0.01202410128464422061002211557"
+  },
+  "rules_changed": false,
+  "engine_rerun": false,
+  "front_end_changes": false,
+  "research_milestones_remaining": 1,
+  "product_milestones_remaining": 0,
+  "collection_milestones_remaining": 0,
+  "collection_milestone_denominator": 4,
+  "prospective_observation_active": false,
+  "live_orders": false,
+  "validated_edge": false
+}

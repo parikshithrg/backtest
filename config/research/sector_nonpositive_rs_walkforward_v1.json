@@ -1,0 +1,70 @@
+{
+  "schema": "FIXED_NONPOSITIVE_RS_EXPANDING_ANNUAL_SELECTION_V1",
+  "trial_id": "NONPOSITIVE_RS_EXPANDING_STOCK_SELECTION_2016_2026_V1",
+  "source_release": "outputs/sector-nonpositive-rs-backtest-v1",
+  "strategy_policy": "config/research/sector_nonpositive_rs_v1.json",
+  "config": {
+    "strategy": "SMA_CROSSOVER",
+    "mode": "INDEPENDENT",
+    "start": "2000-01-01",
+    "end": "2026-12-24",
+    "fast": 20,
+    "slow": 50,
+    "initial_cash": "100000",
+    "allocation_notional": "25000",
+    "stop_fraction": "0.05",
+    "target_fraction": "0.10",
+    "regime": "NONE",
+    "costs": [
+      "CENTRAL",
+      "HEAVY"
+    ],
+    "branches": [
+      "STOP_FIRST"
+    ]
+  },
+  "strategy_rules_changed": false,
+  "selection": {
+    "first_year": 2016,
+    "last_year": 2026,
+    "reselect": "JAN1_ANNUALLY",
+    "training": "EXPANDING_ALL_AVAILABLE_SAME_STOCK_CENTRAL_NONPOSITIVE_SHADOW_TRADES_ENTERED_AND_EXITED_STRICTLY_BEFORE_JAN1",
+    "primary_exploratory_minimum_closed_trades": 5,
+    "strict_reference_minimum_closed_trades": 20,
+    "PF": "STRICTLY_GT1_OR_NO_CLOSED_LOSS_WITH_POSITIVE_GAINS",
+    "known_claims": "REJECT_IF_CENTRAL_SHADOW_BOUNDARY_CLAIM_KNOWN_ON_STRICTLY_BEFORE_CUTOFF;DO_NOT_USE_FUTURE_CLAIMS",
+    "ranking": "NO_TOP_N_OR_PF_RANK_CAP",
+    "cost_selection": "CENTRAL_ONLY_ANNUAL_LIST_LOCKED_IDENTICALLY_FOR_HEAVY;NO_RESELECTION_USING_LATER_RESULTS",
+    "no_trades": "NOT_SELECTED_NOT_PROOF_OF_LOSS",
+    "sample_note": "5_TRADES_IS_EXPLORATORY_NOT_VALIDATED;20_STANDARD_RETAINED_AND_EXPECTED_EMPTY_FROM_PRIOR_MAX13",
+    "previous_positions": "EXIT_RULES_UNCHANGED_NO_FORCED_YEAR_END_OR_DESELECTION_EXIT",
+    "book_start": "NO_SELECTED_BUYS_BEFORE2016;NO_ANNUAL_CASH_RESET;INDEPENDENT_SOURCE_EPISODE_CASH_UNCHANGED"
+  },
+  "books": [
+    "REFERENCE_SHADOW",
+    "SELECTED5",
+    "STRICT20"
+  ],
+  "robustness": [
+    "ACTUAL_CENTRAL_AND_HEAVY_WITH_IDENTICAL_SELECTION",
+    "YEARLY_AND_2020_2023_VS2024_2026_STOCK_WISE",
+    "FIXED_LEDGER_LARGEST_NET_WINNER_OMISSION_NOT_RESIMULATION",
+    "LEAVE_ONE_EXIT_YEAR_OUT_FIXED_LEDGER_NOT_CONFIDENCE_INTERVAL",
+    "TRAINING_LARGEST_WINNER_OMISSION_FLAG_NOT_ENTRY_GATE",
+    "YEAR_TO_YEAR_ADMISSION_SET_STABILITY",
+    "PREFIX_FUTURE_OUTCOME_AND_FUTURE_CLAIM_INVARIANCE",
+    "SOURCE_BASELINE_FINANCIAL_PATH_REPLAY"
+  ],
+  "parameter_search": false,
+  "selection_protocols_fixed_before_this_run": true,
+  "history_and_hypothesis_previously_viewed": true,
+  "no_pristine_OOS": true,
+  "not_a_statistical_probability_or_multiplicity_controlled_edge": true,
+  "no_shared_portfolio_claim": true,
+  "fees_and_slippage_cases_unchanged": true,
+  "final_report_scope": "ALL_NINE_SESSION_STAGES_MODIFIED2026_12_29_COST_CORRECTION_THROUGH_THIS_WALKFORWARD;REPEATED_FIXTURES_NOT_UNIQUE_STATISTICAL_TESTS",
+  "data_end": "2026-12-24",
+  "front_end_change": false,
+  "live_orders": false,
+  "prospective_active": false
+}

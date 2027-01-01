@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-29",
+  "setup_unchanged": true,
+  "selection": "Annual expanding CENTRAL shadow PF>1, training entry and exit before cutoff; known-before claims only",
+  "protocols": {
+    "STRICT20": "Inherited strict reference; zero admissions",
+    "SELECTED5": "Explicit exploratory diagnostic minimum declared before new outcomes; not optimized or validated"
+  },
+  "both_cost_lists_identical": true,
+  "past_history_and_RS_sign_results_already_viewed": true,
+  "report_stages": 11,
+  "fresh_OOS": false,
+  "validated_edge": false,
+  "live_or_paper_activation": false,
+  "new_parameter_search": false,
+  "omissions": "Fixed-ledger arithmetic; not new execution or confidence intervals"
+}

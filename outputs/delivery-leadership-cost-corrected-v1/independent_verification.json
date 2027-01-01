@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "counts": {
+    "fills_component_checked": 29220,
+    "trade_pnl_checked": 14314,
+    "same_day_buy_reclassifications": 612
+  },
+  "independent_fee_method": "EXACT_FRACTIONS_HALF_UP_NO_COST_MODULE_IMPORT",
+  "baseline_artifacts_preserved": 509,
+  "all_prior_study_input_code_pins_preserved": 1538,
+  "stock_rows_checked": 2000,
+  "entry_cohort_rows": 6000,
+  "cash_path_audits": "ALL_PASS_DURING_SIMULATION",
+  "same_day_DP_waived": true,
+  "delivery_DP_charged_once_per_symbol_day_per_independent_path": true
+}

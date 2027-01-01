@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "counts": {
+    "paths": 2004,
+    "entry_fills": 14906,
+    "closed_trades": 14314,
+    "signals": 16555
+  },
+  "old_source_and_code_pins_preserved": 1538,
+  "scope": "All filled-entry permissions, signal clocks, outcome counts, net PnL/R and individual PF reconciled independently from output; existing engine performs per-path cash/mark audit; not a second execution implementation."
+}

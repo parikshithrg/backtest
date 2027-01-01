@@ -1,0 +1,25 @@
+{
+  "recommendation": "NONPOSITIVE_RS_DESERVES_NEXT_RESEARCH_STEP_CONDITIONALLY_NOT_DEPLOYMENT",
+  "comparator": "SECTOR200_LEADER_WITHOUT_RS_SIGN_GATE",
+  "reason": "Only candidate with positive closed net economics under both costs,positive full-history removal of2024,and favorable2024-2026 closed sample;full history all inspected,not confirmatory.",
+  "reservations": [
+    "HEAVY2025_2026_CLOSED_NET_MINUS1904_77_AND_NEGATIVE_MEAN_R",
+    "FULL_NONPOSITIVE_UNRESOLVED30CENTRAL_31HEAVY_PLUS10OPEN_EACH",
+    "ONLY_TWO_BOTH_COST_CLOSED_PROFIT_NO_CLAIM_NAMES_WITH_MIN10_CLOSED_EACH_AND_NONE_MIN20",
+    "CURRENT_UNIVERSE_SECTOR_BACKCAST_PRICE_ACTION_PUBLICATION_CALENDAR_DISTRIBUTION_FLAGS",
+    "HEAVY_IS_JOINT_EXECUTION_STRESS",
+    "INDEPENDENT_ACCOUNTS_NOT_SHARED_PORTFOLIO",
+    "POSTHOC_SIGN_FAMILY_INSPECTED_NO_FRESH_OOS"
+  ],
+  "rules_unchanged": true,
+  "past_PF_stock_screen_not_admitted": true,
+  "step1_complete": true,
+  "next": "STEP2_FREEZE_ONE_EXPERIMENT_CONTRACT_ONLY;STEP3_ECONOMIC_ATTRIBUTION_AND_CLAIM_LIMITS_THEN_EXISTING_SHARED_CAPITAL_STEP5",
+  "next_step_executed": false,
+  "remaining_proposed_research_steps": 7,
+  "product_remaining": 0,
+  "original_collection_remaining": 0,
+  "original_collection_denominator": 4,
+  "prospective_active": false,
+  "validated_edge": false
+}

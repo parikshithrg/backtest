@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "source_pins_preserved": 4087,
+  "gate_opportunities_checked": 16555,
+  "baseline_replayed_trade_records": 6324,
+  "baseline_exact_financial_paths": 14796,
+  "all_path_trade_accounting_checks": 10314,
+  "all_path_fills_checked": 21027,
+  "filtered_buy_clock_and_positive_RS_checks": 4149,
+  "native_closed_trade_records": 10258,
+  "stock_result_rows": 2000,
+  "stock_year_rows": 54000,
+  "sector_year_rows": 1944,
+  "actual_filtered_equals_old_diagnostic_closed_records": 3970,
+  "all_cash_audits": "PASS",
+  "config_other_than_RS_unchanged": true,
+  "no_Nifty_SMA_gate": true,
+  "actual_execution_resimulation": true,
+  "validated_edge": false
+}

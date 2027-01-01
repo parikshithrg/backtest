@@ -1,0 +1,12 @@
+{
+  "allocation_mode": "ALL_IN_25K",
+  "annual_cash_reset": false,
+  "engine_reruns": 0,
+  "fresh_OOS": false,
+  "grouping": "EXIT_YEAR",
+  "kind": "READ_ONLY_YEARLY_REGROUPING",
+  "new_strategy_trials": 0,
+  "prospective_active": false,
+  "source": "zerodha-cash-availability-v1",
+  "strategy_rules_changed": false
+}

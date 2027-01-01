@@ -1,0 +1,143 @@
+{
+  "schema": "TOP10_MARKETCAP_FROZEN_RESEARCH_V1",
+  "created_utc": "2026-12-30T04:03:59.890835+00:00",
+  "ranking": {
+    "source": "https://dhan.co/stocks/market/top-10-stocks-by-market-cap/",
+    "as_of": "2026-12-29 15:59 IST",
+    "scope": "NSE-listed ordinary equities, total market capitalization, secondary broker snapshot, not official NSE verification",
+    "rows": [
+      {
+        "rank": 1,
+        "symbol": "RELIANCE",
+        "market_cap_INR_crore": 1652323,
+        "scope": "PRIMARY_NSE_TOP10"
+      },
+      {
+        "rank": 2,
+        "symbol": "HDFCBANK",
+        "market_cap_INR_crore": 1311576,
+        "scope": "PRIMARY_NSE_TOP10"
+      },
+      {
+        "rank": 3,
+        "symbol": "JIO_PLATFORMS_UNAVAILABLE",
+        "market_cap_INR_crore": 1263387,
+        "scope": "PRIMARY_NSE_TOP10"
+      },
+      {
+        "rank": 4,
+        "symbol": "BHARTIARTL",
+        "market_cap_INR_crore": 1219394,
+        "scope": "PRIMARY_NSE_TOP10"
+      },
+      {
+        "rank": 5,
+        "symbol": "ICICIBANK",
+        "market_cap_INR_crore": 1178775,
+        "scope": "PRIMARY_NSE_TOP10"
+      },
+      {
+        "rank": 6,
+        "symbol": "SBIN",
+        "market_cap_INR_crore": 1001631,
+        "scope": "PRIMARY_NSE_TOP10"
+      },
+      {
+        "rank": 7,
+        "symbol": "TCS",
+        "market_cap_INR_crore": 893921,
+        "scope": "PRIMARY_NSE_TOP10"
+      },
+      {
+        "rank": 8,
+        "symbol": "BAJFINANCE",
+        "market_cap_INR_crore": 678816,
+        "scope": "PRIMARY_NSE_TOP10"
+      },
+      {
+        "rank": 9,
+        "symbol": "LT",
+        "market_cap_INR_crore": 576087,
+        "scope": "PRIMARY_NSE_TOP10"
+      },
+      {
+        "rank": 10,
+        "symbol": "SUNPHARMA",
+        "market_cap_INR_crore": 520056,
+        "scope": "PRIMARY_NSE_TOP10"
+      },
+      {
+        "rank": 11,
+        "symbol": "KOTAKBANK",
+        "market_cap_INR_crore": 513299,
+        "scope": "SUPPLEMENTAL_NEXT_AVAILABLE_NOT_REPLACEMENT"
+      }
+    ],
+    "missing": "Jio Platforms is not JIOFIN; retain exclusion, no synthetic history",
+    "retrospective_current_size_selection": true,
+    "historical_top10_membership": false
+  },
+  "daily": {
+    "start": "2000-01-01",
+    "end": "2026-12-24",
+    "allocation_notional": "25000",
+    "initial_cash": "100000",
+    "stop_fraction": "0.05",
+    "target_fraction": "0.10",
+    "costs": [
+      "CENTRAL",
+      "HEAVY"
+    ],
+    "branches": [
+      "STOP_FIRST"
+    ],
+    "engine": "UNCHANGED_verified_fee_kernel",
+    "strategies": {
+      "SMA20_50": "Existing fresh bullish stock20/50 cross, bearish cross exit",
+      "LEADER_REFERENCE": "Existing leadership reference with common known sector endpoints, no sector200 gate",
+      "SECTOR200_LEADER": "Existing stock20>sector20 plus sector close>SMA200 on stock20/50 cross",
+      "POSITIVE_RS": "Existing sector200 leadership plus sector20/Nifty RS>0",
+      "NONPOSITIVE_RS": "Existing sector200 leadership plus sector20/Nifty RS<=0",
+      "RSI2_PULLBACK": "Existing RSI2 crosses from>=10 to<10, close>SMA200; exit close>SMA5. One identical pullback/mean-reversion implementation, not two trials.",
+      "CLOSE_CHANNEL20_10": "NEW one fixed close-channel interpretation: close>max(previous20 adjusted closes) => BUY, close<min(previous10 adjusted closes)=>EXIT. Strict comparisons, next observed open, inherited50close warmup. Not original Turtle system: no ATR sizing, pyramiding, skip rule, high-low channel, or futures."
+    }
+  },
+  "intraday": {
+    "start": "2015-01-01",
+    "end": "2026-12-24",
+    "allocation_notional": "25000",
+    "initial_cash": "100000",
+    "stop_fraction": "0.05",
+    "target_fraction": "0.10",
+    "costs": {
+      "CENTRAL": "0.001 adverse fill slippage",
+      "HEAVY": "0.0025 adverse fill slippage; same intraday cash clock"
+    },
+    "books": [
+      "LONG_ONLY",
+      "SHORT_ONLY",
+      "LONG_SHORT"
+    ],
+    "branches": [
+      "STOP_FIRST"
+    ],
+    "engine": "UNCHANGED_intraday_engine.Book",
+    "strategies": {
+      "SMA20_50_5MIN": "Existing same-day reset completed5min20/50 cross; nextbar open",
+      "OPENING_RANGE15": "NEW fixed first3 completed5min bar high/low09:15-09:30; fresh close crosses strictly above upper=>LONG/below lower=>SHORT; nextbar open; existing opposite-direction exit, no samebar reversal, no entry after14:55, flatten15:10; thresholds fixed entire session"
+    }
+  },
+  "unsupported": [
+    "RELATIVE_VALUE: no paired-account/spread execution",
+    "EVENT_MOMENTUM: no qualified historical event-surprise timestamps",
+    "MARKET_MAKING: no orderbook/queue/inventory",
+    "DISCRETIONARY_MACRO: no complete frozen executable thesis rule"
+  ],
+  "parameter_search": false,
+  "shared_capital": false,
+  "past_PF_selection": false,
+  "fresh_OOS": false,
+  "validated_edge": false,
+  "prospective_active": false,
+  "frontend_changes": false
+}

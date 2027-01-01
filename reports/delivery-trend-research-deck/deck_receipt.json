@@ -1,0 +1,27 @@
+{
+  "title": "Delivery Trend Research: Corrected Capital, Stock Results and Multi-Year Evidence",
+  "page_id": "page_4559d3edcbbc8191b80b931eeb9f8845",
+  "artifactRef": "artifact_external_bbf87ede-0d4d-4e59-a11a-92ebeb3f65d6",
+  "stateVersion": 11,
+  "slide_count": 44,
+  "native_tables": 22,
+  "native_table_cells_verified": 392,
+  "native_charts": 4,
+  "chart_series_verified": 10,
+  "rendered_and_visually_reviewed_slides": 44,
+  "source_values_match": true,
+  "all_elements_within_canvas": true,
+  "rules_changed": false,
+  "engine_rerun": false,
+  "source_outputs": [
+    "zerodha-cash-availability-v1",
+    "zerodha-allin-yearly-v1",
+    "zerodha-allin-multiyear-v1"
+  ],
+  "authoring_sources_sha256": {
+    "evidence.json": "ee1ea1914bbadb8111f42a3fd8097c77b05c69c0bdb300ba0a203a0dfc203008",
+    "slides.json": "2363a763379bbb2f86719f3b8851cc3187e2a4f17589f6229113f9758e1828a5",
+    "make_content.py": "a0dd306c19088e65e6548e2551b29042ffc1d5808e282f06899a4e9da1998254",
+    "author.mjs": "edf3a30cc9f7856df36902eee16244515737637a3df24dad83e0403658a014f9"
+  }
+}

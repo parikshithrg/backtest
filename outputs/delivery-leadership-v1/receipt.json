@@ -1,0 +1,51 @@
+{
+  "status": "COMPLETE_CONDITIONAL_RESEARCH",
+  "manifest_sha256": "c233a61b55732f6187c8e4d1880c78f8338c6e8992b58f53284a19479200751d",
+  "stocks": 500,
+  "primary_rows": 2000,
+  "all_path_rows": 2004,
+  "new_focused_tests": 10,
+  "legacy_four_arm_regression_tests": 10,
+  "tests_passed": 20,
+  "independent_output_audit": {
+    "status": "PASS",
+    "counts": {
+      "paths": 2004,
+      "entry_fills": 14906,
+      "closed_trades": 14314,
+      "signals": 16555
+    },
+    "old_source_and_code_pins_preserved": 1538,
+    "scope": "All filled-entry permissions, signal clocks, outcome counts, net PnL/R and individual PF reconciled independently from output; existing engine performs per-path cash/mark audit; not a second execution implementation."
+  },
+  "comparison": {
+    "REFERENCE": {
+      "filled_entries": 4618,
+      "closed_trades": 4437,
+      "targets": 1563,
+      "target_pct_closed_descriptive": "35.22650439486139283299526707",
+      "target_pct_all_entries_censoring_explicit": "33.84582070160242529233434387",
+      "median_stock_closed_net_R_without_known_boundary_claim": "-0.1780766001896167796498590378"
+    },
+    "SETUP": {
+      "filled_entries": 2833,
+      "closed_trades": 2720,
+      "targets": 971,
+      "target_pct_closed_descriptive": "35.69852941176470588235294118",
+      "target_pct_all_entries_censoring_explicit": "34.27462054359336392516766678",
+      "median_stock_closed_net_R_without_known_boundary_claim": "-0.2141241428847894075423684754"
+    }
+  },
+  "setup_complete_PF_gt1_min20_stocks": 0,
+  "setup_primary_unresolved_central": 104,
+  "setup_primary_unresolved_central_stocks": 77,
+  "setup_primary_unresolved_heavy": 107,
+  "setup_primary_unresolved_heavy_stocks": 83,
+  "front_end_changes": false,
+  "validated_edge": false,
+  "research_milestones_remaining": 1,
+  "prospective_observation_active": false,
+  "collection_remaining": 0,
+  "collection_denominator": 4,
+  "live_orders": false
+}

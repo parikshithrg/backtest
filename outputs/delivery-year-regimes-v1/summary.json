@@ -1,0 +1,25 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE_REGIME_STUDY",
+  "stocks": 500,
+  "benchmark_dates": 6708,
+  "closed_trades": 5432,
+  "pending_entries": 228,
+  "unknown_label_closed": 0,
+  "unknown_label_pending": 0,
+  "regime_counts": {
+    "ABOVE_RISING_200__VOL_LE20": 4566,
+    "ABOVE_NONRISING_200__VOL_LE20": 310,
+    "ABOVE_NONRISING_200__VOL_GT20": 64,
+    "ABOVE_RISING_200__VOL_GT20": 492
+  },
+  "source_pins_preserved": 559,
+  "stock_regime_rows": 17000,
+  "stock_year_regime_rows": 14471,
+  "information_clock_checks": 5660,
+  "rules_changed": false,
+  "engine_rerun": false,
+  "filter_resimulation": false,
+  "frontend_changed": false,
+  "validated_edge": false,
+  "elapsed_seconds": 4.25
+}

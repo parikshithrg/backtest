@@ -1,0 +1,113 @@
+{
+  "checked_at_utc": "2026-12-29T04:29:33.515296+00:00",
+  "sources": [
+    {
+      "url": "https://zerodha.com/brokerage-calculator/",
+      "supports": "Live synthetic delivery and intraday examples; calculator excludes DP"
+    },
+    {
+      "url": "https://zerodha.com/charges/",
+      "supports": "Retail brokerage, taxes, SEBI/GST/stamp and DP tariff"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/content/circulars/FA73061.pdf",
+      "supports": "NSE/FA/73061;27Feb2026,effective1Mar2026:cash transaction306.99+IPFT.01=307percroreeachside"
+    },
+    {
+      "url": "https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies",
+      "supports": "Delivery/intradaySTT,SEBIfee,stamp,GST"
+    },
+    {
+      "url": "https://support.zerodha.com/category/account-opening/resident-individual/ri-charges/articles/what-do-dp-charges-mean",
+      "supports": "StandardDP13+18%GST,symbol/day;discountedtiersnotinferred"
+    },
+    {
+      "url": "https://support.zerodha.com/category/account-opening/resident-individual/ri-charges/articles/brokerage-charged-for-partial-delivery",
+      "supports": "CNCsame-daysquareoffchargedasintraday"
+    },
+    {
+      "url": "https://support.zerodha.com/category/trading-and-markets/trading-faqs/general/articles/how-to-do-btst",
+      "supports": "BTSTDPchargesapply"
+    }
+  ],
+  "live_browser_examples": [
+    {
+      "kind": "DELIVERY",
+      "buy": "1000",
+      "sell": "1000",
+      "q": 25,
+      "brokerage": "0",
+      "STT": "50",
+      "exchange": "1.54",
+      "GST": "0.29",
+      "SEBI": "0.05",
+      "stamp": "4",
+      "total_excluding_DP": "55.88"
+    },
+    {
+      "kind": "DELIVERY",
+      "buy": "1000",
+      "sell": "1100",
+      "q": 25,
+      "brokerage": "0",
+      "STT": "53",
+      "exchange": "1.61",
+      "GST": "0.30",
+      "SEBI": "0.05",
+      "stamp": "4",
+      "total_excluding_DP": "58.96"
+    },
+    {
+      "kind": "DELIVERY",
+      "buy": "1000",
+      "sell": "950",
+      "q": 25,
+      "brokerage": "0",
+      "STT": "49",
+      "exchange": "1.50",
+      "GST": "0.28",
+      "SEBI": "0.05",
+      "stamp": "4",
+      "total_excluding_DP": "54.83"
+    },
+    {
+      "kind": "DELIVERY",
+      "buy": "1019.6",
+      "sell": "1019.6",
+      "q": 25,
+      "brokerage": "0",
+      "STT": "51",
+      "exchange": "1.56",
+      "GST": "0.29",
+      "SEBI": "0.05",
+      "stamp": "4",
+      "total_excluding_DP": "56.90"
+    },
+    {
+      "kind": "INTRADAY",
+      "buy": "1000",
+      "sell": "1000",
+      "q": 25,
+      "brokerage": "15",
+      "STT": "6",
+      "exchange": "1.54",
+      "GST": "2.99",
+      "SEBI": "0.05",
+      "stamp": "1",
+      "total_excluding_DP": "26.58"
+    },
+    {
+      "kind": "INTRADAY",
+      "buy": "1000",
+      "sell": "1100",
+      "q": 25,
+      "brokerage": "15.75",
+      "STT": "7",
+      "exchange": "1.61",
+      "GST": "3.13",
+      "SEBI": "0.05",
+      "stamp": "1",
+      "total_excluding_DP": "28.54"
+    }
+  ]
+}

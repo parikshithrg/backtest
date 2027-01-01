@@ -1,0 +1,21 @@
+{
+  "source_file": "src/backtests/product_shared.py",
+  "source_sha256": "f9b0e8c65f55de6a9479122d057ebeec4d52eac59db083dc5446934d4eaf0a5e",
+  "adapter_sha256": "7e57a93f562bd3f34ea5f91863153ad2e8acc86b26d0997635d97b90c7a23d65",
+  "transforms": [
+    {
+      "old": "def simulate_instruments(instruments,arm,scenario,branch,priority,*,config):",
+      "new": "def simulate_instruments(instruments,arm,scenario,branch,priority,*,config,cost_profile=None):"
+    },
+    {
+      "old": "            fee=stress_cost((),row['session'],q,price,s);gross=q*price;proceeds=gross-fee['total']",
+      "new": "            if cost_profile is None:fee=stress_cost((),row['session'],q,price,s)\n            else:\n                same_day=entry['session']==row['session']\n                fee=fill_fee('sell',q,price,intraday=same_day)\n                if same_day:\n                    actual_buy_fee=fill_fee('buy',entry['quantity'],entry['price'],intraday=True)\n                    adjustment=entry['costs']['total']-actual_buy_fee['total']\n                    if spendable+adjustment<0:raise ValueError('Unsupported same-day shared fee funding deficit; no borrowing')\n                    cash+=adjustment;spendable+=adjustment\n                    entry['provisional_delivery_costs']=entry['costs'];entry['costs']=actual_buy_fee\n                    entry['same_day_fee_reclassification_on']=row['session'];entry['same_day_fee_cash_adjustment']=adjustment\n            gross=q*price;proceeds=gross-fee['total']"
+    },
+    {
+      "old": "                fee=stress_cost((),day,q,price,s);outlay=notional+fee['total'];stop,target=levels(price)",
+      "new": "                fee=stress_cost((),day,q,price,s) if cost_profile is None else fill_fee('buy',q,price);outlay=notional+fee['total'];stop,target=levels(price)"
+    }
+  ],
+  "non_fee_function_body_unchanged": true,
+  "old_module_modified": false
+}

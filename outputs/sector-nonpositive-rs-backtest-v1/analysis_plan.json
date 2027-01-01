@@ -1,0 +1,19 @@
+{
+  "scope": "ACTUAL_FIXED_NONPOSITIVE_RS_ENTRY_FILTER_RERUN",
+  "policy": "config/research/sector_nonpositive_rs_v1.json",
+  "policy_sha256": "d912ce51d79c8894c6818568301afbc4fcf51ebe51aaa28993b87dfa72542447",
+  "source_pins": 4623,
+  "stocks": 500,
+  "workers": 4,
+  "RS_condition": "LE_ZERO_INCLUSIVE_UNKNOWN_REJECTED",
+  "only_change_from_positive_filter": "SIGN_AND_EQUALITY_CONVENTION_POSITIVE_TO_NONPOSITIVE",
+  "baseline_replay_required": true,
+  "compare_with_positive_actual_run": true,
+  "filtered_vs_previous_nonpositive_postfilter_entry_comparison": true,
+  "all_sectors_stocks_and27years": true,
+  "known_claims_and_open_retained": true,
+  "no_source_refresh": true,
+  "history_and_diagnostics_previously_viewed": true,
+  "no_parameter_search": true,
+  "no_fresh_OOS_or_significance_claim": true
+}

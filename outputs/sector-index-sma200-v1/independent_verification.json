@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "source_pins_preserved": 3509,
+  "independent_sector_date_checks": 55765,
+  "independent_stock_crossover_and_gate_checks": 16555,
+  "all_path_trade_accounting_checks": 16017,
+  "all_path_fill_checks": 32580,
+  "buy_source_gate_checks": 16563,
+  "paths_checked": 29592,
+  "stock_year_rows": 54000,
+  "stocks": 500,
+  "nifty50_admission_dependency": false,
+  "actual_engine_resimulation": true,
+  "all_path_cash_audits": "PASS",
+  "unknown_and_unmapped_block_entry": true,
+  "validated_edge": false
+}

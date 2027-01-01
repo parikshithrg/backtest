@@ -1,0 +1,25 @@
+{
+  "source": "scripts/run_nonpositive_shared.py",
+  "source_sha256": "42a3e8788264fefb40dae47d1e05e68d32debad152a7405a144023d1cd6f34c7",
+  "task_transforms": [
+    {
+      "old": "config.update(mode='SHARED',max_positions=4,priority='SYMBOL_ASC')",
+      "new": "config.update(mode='SHARED',max_positions=4,priority='SYMBOL_ASC',start='2024-01-01')"
+    },
+    {
+      "old": "for year in range(2000,2027):",
+      "new": "for year in range(2024,2027):"
+    }
+  ],
+  "main_transform": {
+    "old": "ROOT/'tests/test_rs_shared_capital.py'",
+    "new": "ROOT/'tests/test_rs_shared_2024.py'"
+  },
+  "unchanged_helpers": [
+    "run_nonpositive_shared.score",
+    "run_nonpositive_shared.decision",
+    "verified_shared_fee_adapter.simulate_instruments",
+    "product_shared.build_instruments"
+  ],
+  "original_module_modified": false
+}

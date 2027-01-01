@@ -1,0 +1,33 @@
+{
+  "artifacts": {
+    "REPORT.md": "10dba851940a835fa40fbafa9e6303bc3a9254561c9b7e269a034a5dc8f79050",
+    "all_stock_year_comparison.csv": "514c6fd8cecf4dd3b50bd88353f4af1e9218a49e449e5f07000dc5f0cecc30d6",
+    "all_stock_year_results.csv": "9691274bf7bd486834965b1978329d4f714821be8de661087fc56e939dec37ab",
+    "analysis_plan.json": "bf99f37bbe8057400d8b3018d32ade1513242f2b710d61616e870df76ffcb695",
+    "closed_trade_ledger.csv": "6810ac14b5687ea8f0871ce7aea87627b87340a25bda4d5bdda4c47710fb2f26",
+    "execution_manifest.json": "bfa9d67e7fb156fd074125659e44d4383e14141c50341ad01961bdb5afa752fe",
+    "input_capsule.tar.gz": "64785150feda82c214078b49139a238aba48d8f104a29c48671282f7df36e436",
+    "nonpositive_rs_central_symbol_asc.csv": "f8592e3d27c7583ca972306ae12531c594cb2b2094df381d72691709a78f5d8d",
+    "nonpositive_rs_central_symbol_desc.csv": "c177c7ae89c4a17fdf45da4d511113be7a4699a447fa795d12cbcea83904c3fe",
+    "nonpositive_rs_heavy_symbol_asc.csv": "37243e65cfdaa74af311c087af6024004343362dc91e7ec4ae7dd4a6938adb1f",
+    "nonpositive_rs_heavy_symbol_desc.csv": "a9f0d5ed628453aec8393f0abcc5c743b384523a7d4eb3af1137dbf57cd945e7",
+    "nonpositive_rs_yearly_long.csv": "013f06770b7919917e81cbb7593acbd6e1ff17f5d446b500297df8ac5c0af9e1",
+    "nonpositive_rs_yearly_wide.csv": "450639ccd745eb0ffa34793d45f5f0644432fbd1c4daa20af6dbed1b831e5fe2",
+    "portfolio_years.csv": "d5da5e64c5be91692427be9fde485c6821a2f705c516f331e93147a750b27fb1",
+    "preservation_pins.json": "9f5cb00db22da9eb1c80593171caf3dcffe60aff5e003041cdff444e13912384",
+    "run.log": "b3ff3cb17d32e1b6836b1b5eb03119529562bbac69f59432c817a87c9ab983b9",
+    "sector200_leader_central_symbol_asc.csv": "3403de1617adb198bb434c3862760fd06bc0fcd6235f313568a469df71487cf4",
+    "sector200_leader_central_symbol_desc.csv": "f0347c727c189538fe809bac2c7e3b4ae6327bf00afaffa423145f5c2a6a698c",
+    "sector200_leader_heavy_symbol_asc.csv": "044a4032c854829e82e34870b602dcae4393c16561a4492453882848655033c4",
+    "sector200_leader_heavy_symbol_desc.csv": "77d0b043bf5b02d4b13c98b5811fd319a10d4030de938f060c0f142330449254",
+    "sector200_leader_yearly_long.csv": "28f922a5db4dc326ba847cbfc3611ed69fbb39bff8d4d7bc64b4ca4f84d40a9a",
+    "sector200_leader_yearly_wide.csv": "cd5b1dfd83e36389d7f8163ff8fe24f5f7a57c91d64cda603b796bbeee734335",
+    "summary.json": "91b45dff0a4d0109fd3edbaaff6872cc27b850b3960da9a9e6a72f203d73e033",
+    "trial_register.json": "b6b8798672ae54d32729685bc8f7678e10859539620c4820afb96547932255bc",
+    "verification.json": "7e2f5eb37c848ee8e8327eb9b7da70df809b9b05ece094de152efad13b6305b5",
+    "verification.log": "6f10faa2144fd43a2e0c70ad140b66ae62883fe81b439fcf8005ea68a60e064e"
+  },
+  "parent_preserved": true,
+  "rules_unchanged": true,
+  "status": "COMPLETE_VERIFIED_READ_ONLY_PUBLICATION"
+}

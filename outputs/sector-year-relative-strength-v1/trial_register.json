@@ -1,0 +1,14 @@
+{
+  "scope": "DESCRIPTIVE_SECTOR_YEAR_RS_ANALYSIS",
+  "source": "sector-index-sma200-v1",
+  "RS_horizon": "EXISTING20SECTOROBSERVATIONS_SAME_ENDPOINTS",
+  "RS_threshold": 0,
+  "threshold_search": false,
+  "entry_filter_applied": false,
+  "engine_rerun": false,
+  "annual_RS_context_never_used_at_entry": true,
+  "full_history_previously_viewed": true,
+  "prior_project_multiplicity_adjustments_do_not_certify_new_slices": true,
+  "validated_edge": false,
+  "live_orders": false
+}

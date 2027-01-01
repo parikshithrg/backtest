@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "source_pins_preserved": 509,
+  "full_stock_cost_cases": 1000,
+  "original_entry_cohort_cases": 3000,
+  "annual_stock_cost_cases": 1000,
+  "yearly_rows": 27000,
+  "largest_winner_source_checks": 1000,
+  "stocks": 500,
+  "survivor_set_reconciliation": true,
+  "engine_rerun": false,
+  "rules_changed": false,
+  "frontend_changed": false,
+  "tests_passed": 8
+}

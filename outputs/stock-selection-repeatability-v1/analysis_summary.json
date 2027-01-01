@@ -1,0 +1,134 @@
+{
+  "status": "COMPLETE_CONDITIONAL_REPEATABILITY",
+  "selected": {
+    "book": "SELECTED5",
+    "cost": "CENTRAL",
+    "closed_trades": 55,
+    "net_pnl": "19284.39",
+    "sum_net_R": "16.2759946418590545679156824321728903558141027885169131470263",
+    "mean_net_R": "0.295927175306528264871194226039507097378438232518489329945933",
+    "stocks_with_closed": 31,
+    "equal_active_stock_mean_net_R": "0.136304383726763641075348324614127506910154077633353098075032",
+    "open_entries": 1,
+    "unresolved_entries": 0,
+    "sample_flag": "20_PLUS",
+    "assigned_stock_years": 175,
+    "net_R_per_assigned_stock_year": "0.0930056836677660261023753281838450877475091587915252179830074"
+  },
+  "selected_heavy": {
+    "book": "SELECTED5",
+    "cost": "HEAVY",
+    "closed_trades": 57,
+    "net_pnl": "15298.83",
+    "sum_net_R": "12.8527758868824444564109953369538738913655160716567154688936",
+    "mean_net_R": "0.225487296261095516779140269069366208620447650379942376647256",
+    "stocks_with_closed": 31,
+    "equal_active_stock_mean_net_R": "0.128054888147882773255061865849096315163538380466628220593354",
+    "open_entries": 0,
+    "unresolved_entries": 0,
+    "sample_flag": "20_PLUS",
+    "assigned_stock_years": 175,
+    "net_R_per_assigned_stock_year": "0.0734444336393282540366342590683078508078029489808955169651063"
+  },
+  "comparisons": [
+    {
+      "cost": "CENTRAL",
+      "period": "ALL_2016_2026",
+      "selected_net_R_per_slot": "0.0930056836677660261023753281838450877475091587915252179830074",
+      "random_median": "0.085349467993481568474581599758190903432177731605091114453168",
+      "random_min": "-0.0163152228040392166575690749081783744650387582581539593904375",
+      "random_max": "0.218144015399249974942895698372034650908064038696672520332235",
+      "random_count": 199,
+      "random_at_least_selected": 84,
+      "conditional_tail_rank_plus_one": "0.425",
+      "formal_calibrated_pvalue": false,
+      "selected_minus_random_median": "0.0076562156742844576277937284256541843153314271864341035298394",
+      "random_positive_count": 197
+    },
+    {
+      "cost": "CENTRAL",
+      "period": "OMIT_2024",
+      "selected_net_R_per_slot": "0.00768224855748232675621206369770782309570307273944973501182401",
+      "random_median": "0.0346723739421266695368652334925143947895895514977673865373282",
+      "random_min": "-0.0597267074678589934219831169119408923388692340982460531398450",
+      "random_max": "0.183046048101977988252041961570418379821881747617313687284927",
+      "random_count": 199,
+      "random_at_least_selected": 145,
+      "conditional_tail_rank_plus_one": "0.73",
+      "formal_calibrated_pvalue": false,
+      "selected_minus_random_median": "-0.0269901253846443427806531697948065716938864787583176515255042",
+      "random_positive_count": 162
+    },
+    {
+      "cost": "HEAVY",
+      "period": "ALL_2016_2026",
+      "selected_net_R_per_slot": "0.0734444336393282540366342590683078508078029489808955169651063",
+      "random_median": "0.0650852453113164267201371919286455704695158008106672310829149",
+      "random_min": "-0.0425332805337949884174507079877596987252140769434081063787336",
+      "random_max": "0.205187672410509163350317707681028197751192715370210647569692",
+      "random_count": 199,
+      "random_at_least_selected": 77,
+      "conditional_tail_rank_plus_one": "0.39",
+      "formal_calibrated_pvalue": false,
+      "selected_minus_random_median": "0.0083591883280118273164970671396622803382871481702282858821914",
+      "random_positive_count": 184
+    },
+    {
+      "cost": "HEAVY",
+      "period": "OMIT_2024",
+      "selected_net_R_per_slot": "-0.0148473072899686203333877089843563515640314178666198138795950",
+      "random_median": "0.00666949910108691400854689444224781734809391284808234861471231",
+      "random_min": "-0.0851191292817229788081993219203499038749210263663620224639388",
+      "random_max": "0.168369899569701044289279687174015243265079761100959006010157",
+      "random_count": 199,
+      "random_at_least_selected": 148,
+      "conditional_tail_rank_plus_one": "0.745",
+      "formal_calibrated_pvalue": false,
+      "selected_minus_random_median": "-0.0215168063910555343419346034266041689121253307147021624943073",
+      "random_positive_count": 118
+    }
+  ],
+  "standardized": [
+    {
+      "cost": "CENTRAL",
+      "omitted_entry_year": "NONE",
+      "selected_slot_weight": 175,
+      "selected_R_per_slot": "0.0930056836677660261023753281838450877475091587915252179830074",
+      "unselected_standardized_R_per_slot": "0.0704606320557116232080170790615985909201939482332015709597309",
+      "selected_minus_unselected": "0.0225450516120544028943582491222464968273152105583236470232765"
+    },
+    {
+      "cost": "CENTRAL",
+      "omitted_entry_year": 2024,
+      "selected_slot_weight": 147,
+      "selected_R_per_slot": "0.00768224855748232675621206369770782309570307273944973501182401",
+      "unselected_standardized_R_per_slot": "0.0420261543386265215710021275696739864966253344692185241744431",
+      "selected_minus_unselected": "-0.0343439057811441948147900638719661634009222617297687891626191"
+    },
+    {
+      "cost": "HEAVY",
+      "omitted_entry_year": "NONE",
+      "selected_slot_weight": 175,
+      "selected_R_per_slot": "0.0734444336393282540366342590683078508078029489808955169651063",
+      "unselected_standardized_R_per_slot": "0.0348847216185843172426397641741360524829663225282950468833778",
+      "selected_minus_unselected": "0.0385597120207439367939944948941717983248366264526004700817285"
+    },
+    {
+      "cost": "HEAVY",
+      "omitted_entry_year": 2024,
+      "selected_slot_weight": 147,
+      "selected_R_per_slot": "-0.0148473072899686203333877089843563515640314178666198138795950",
+      "unselected_standardized_R_per_slot": "0.00133519562913071890093163905619304235754141772662672407941354",
+      "selected_minus_unselected": "-0.0161825029190993392343193480405493939215728355932465379590085"
+    }
+  ],
+  "selected_unique": 49,
+  "selected_both_profitable": 14,
+  "max_selected_later_central": 4,
+  "max_selected_later_heavy": 3,
+  "random_tail_is_not_formal_pvalue": true,
+  "controls_are_not_independent_market_histories": true,
+  "setup_changed": false,
+  "fresh_OOS": false,
+  "validated_edge": false
+}

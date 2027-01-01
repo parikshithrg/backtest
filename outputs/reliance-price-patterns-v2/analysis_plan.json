@@ -1,0 +1,54 @@
+{
+  "kind": "PRICE_ONLY_EXPLORATION_EXTENSION",
+  "symbol": "RELIANCE",
+  "data": "Same7729dailyobservations1995to2026,nofetch",
+  "features": "Onlydailyopenhighlowcloseanddates;noconventionalindicators,nosignalengine",
+  "conditions": [
+    "GAP_UP_2",
+    "GAP_DOWN_2",
+    "GAP_UP_2_FADED",
+    "GAP_DOWN_2_RECOVERED",
+    "UP_BODY_2_UPPER_QUARTER",
+    "DOWN_BODY_2_LOWER_QUARTER",
+    "FRESH_20_CLOSE_HIGH",
+    "FRESH_20_CLOSE_LOW",
+    "FAILED_20_HIGH",
+    "FAILED_20_LOW",
+    "FIRST_5_DOWN",
+    "FIRST_5_UP",
+    "INSIDE_AFTER_UP",
+    "INSIDE_AFTER_DOWN"
+  ],
+  "definitions": "All thresholdsfixedhere:2%gap/body,upper/lower25%bar,prior20sessionextremes,first5consecutiveup/downcloses,strictinsidepreviousrange. No optimizing basedonoutcomes.",
+  "forward_horizons": [
+    1,
+    5,
+    20,
+    60
+  ],
+  "outcome": "Futureclose/eventclose;gap-dayanalysisseparatelysame-dayclose/open;neitherisatradingstrategy",
+  "sampling": [
+    "ALL",
+    "NONOVERLAPPING_GREEDY_BY_EVENT_DATE"
+  ],
+  "eras": [
+    "FULL",
+    "PRE2010",
+    "2010_2019",
+    "2020_ONWARD"
+  ],
+  "source_bases": [
+    "PRIMARY",
+    "LEGACY_OVERLAP_SENSITIVITY"
+  ],
+  "source_policy": "Samepre2000CSVandpost2000currentnativeNSEpacket;documentedbonusesunitneutral;returnwindowscannotcrosssame5event/sourceboundaries",
+  "high_low_policy": "RequirevalidOHLConcurrent/lookbackrelevantbars;exclude2017-07-10knownunresolvedlowfromfamiliesusinglowandtheirlookbacks.O/C-onlyconditionsretainit.",
+  "fresh_extreme": "Todaycloseexceedsprior20closesandpreviousbarwasnotitselfa20closeextreme;causalfirstbreakout",
+  "failed_extreme": "Todayopensat/insideprior20highlow,printsnewrangeextreme,closesbackinside;conditionknownonlyatclose",
+  "benchmark": "Alladmissibleeventdatesforthesamefamily/lookback/era/source/horizon;rawdriftreference,nocalibratedriskmatchedbenchmark",
+  "no_parameter_optimization": true,
+  "all_attempts_retained": true,
+  "prior_full_history_inspected": true,
+  "new_strategy_runs": 0,
+  "fresh_OOS": false
+}

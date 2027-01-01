@@ -1,0 +1,11 @@
+{
+  "max_closed_setup_trades_per_stock": 17,
+  "stocks_with_setup_closed_trades": 457,
+  "stocks_ge20_setup_closed": 0,
+  "recent_stocks_with_closed_trades": 454,
+  "recent_stocks_fewer5": 304,
+  "paired_reference_stock_count": 395,
+  "paired_stocks_leader_better": 202,
+  "paired_stocks_leader_worse": 193,
+  "median_paired_difference_R": "0.01202410128464422061002211557"
+}

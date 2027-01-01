@@ -1,16 +1,251 @@
 # Backtests
 
+## Fee-inclusive corrected multi-year stock profitability — descriptive classification complete
+
+Outputs: outputs/zerodha-allin-multiyear-v1/REPORT.md. Read-only classification of unchanged ALL_IN_25K accounts:100kinitialcash,25kentryincludingfees,max4positions,correctedfunding,bothcosts/ASC-DESC,2024through24Dec2026. Primarydefinition:positiveclosednet/atleastonecloseinEACHoftheSAME2+exityearsacrossALL4cases AND positivefullclosednetall4. No-tradeyearsnotprofitable;partial2026labelretained;no newbacktestrun/tradingselection/parameterchange.
+
+NONPOSITIVE_RS:31stocksfullpositiveall4butonly2primarycommon-yearmatches:GLAND(2025/2026,3closes/case,centralPF13.991/net4415.30,heavyPF11.596/net4351.50),WHIRLPOOL(2024/2026,2closes/case,INFcentral2606.26/heavy2537.69). SECTOR200_LEADERcomparator:23fullpositiveall4,1primarymatchZENSARTECH(2024/2026,2closes/case,INFcentral4803.14/heavy4810.24). ASC/DESCtradeledgersidenticalwithinbothcostcasesforeachprimary;notindependentreplicates. Allprimaryalsohavenonegativeannualclosednet,butmissingyearsarenotprofitable. Allflatfinalsnapshot;originalsource/economicflagsremain. NONEprofitableinbothcompleted2024and2025yearsunderall4cases;allprimaryrequirepartial2026. WHIRLPOOL2024HEAVYprofitonly79.36;GLAND2025includesNov2024entryclosedJan2025plus2025loss. WHIRLPOOL2026same-daytargetretainsexistingdailyOHLCexecutionassumptions.
+
+MARUTIcomparatorisweakernearcaseonly:2positiveyearsineachcasebutnotSAME2;CENTRALASC2025positive/2026negative,CDESC2025nocloses/2026positive. Do notrelaxdefinitiontoadmitit. Allprimaryannualsamples1–2closes/full2–3percase;allSMALL_SAMPLE,inherited20thresholdadministrativeNOTsignificance. Noedge/freshOOS/admissionclaim;fouralternativeaccountsmustnotbecombinedtoinflatesample.
+
+Files:all_stock_classifications.csv(1000stock/setupinclfailures),all_stock_case_results.csv(4000),common_year_matches.csv(3),matchedyearly36cells,matchedtrades28alternative-caseledgerrecords,nearcaseCSVandreport. Independentoriginal-tradeauditPASS:4000stock-casejoins,12000yearjoins,1000classificationchecks,36matchedcells/28traderecords,6identicalpriority-ledgerpairs.9309source/parent/corepins preserved. Noeconomicexecutionrerun,secondexecutionengine,feature,UI/feedchange,Gitpublicationororders.
+
+Requested identification complete:0remaining tasks. Original4researchroadmapitemsconditional;prospectiveINACTIVE;product0remaining;collection0/4remaining(0%bymilestonecount,notcleanhistory).
+
+
+## Fee-inclusive corrected results: stock-by-stock yearly split complete
+
+Read-only publication: outputs/zerodha-allin-yearly-v1/REPORT.md. Uses only the saved ALL_IN_25K corrected funding accounts: ₹1,00,000 initial shared cash, maximum ₹25,000 entry outlay including charges, four maximum simultaneous positions. Both unchanged setups, CENTRAL/HEAVY costs and ASC/DESC priorities. No execution rerun, rule change, new selection or annual cash reset.
+
+500 stocks × 3 exit years × 2 setups × 4 cost/priority cases = 12,000 detailed stock-year rows; 3,000 side-by-side comparison rows. Candidate and comparator each have 1,500 wide stock-year rows and four separate 1,500-row cost/priority exports. PF, closes, net after charges, gross/fees, cross-year entries, original source flags, and actual year-end open-position/mark/lock/staleness fields are included. Closed results belong to exit year; no forced year-end liquidation. Full-run ending flags are separate from each year-end snapshot. 2026 ends24December and is partial.
+
+All annual samples have0–4closes:10,741 NO_CLOSED_TRADES cells and1,259 SMALL_SAMPLE cells across both setups/costs/priorities. Candidate alone5,504empty/496small. Threshold20is inherited administrative reporting, not significance. BlankPF means no closes;INF means no closed losses. No individual-stock edge or freshOOS claim. GLAND2025centralPF6.9158/2/net2010.59,heavyPF5.7320/2/net1943.29;2026onewincentral2404.71/heavy2408.21. VIJAYA2025central−2646.95/2,heavy−2719.81/2;2026CENTRALASC2/net1070.78 versusDESC1/net2377.44,illustrating order sensitivity.
+
+Independent verification PASS:12,000stock-yearPF/count/net/fee/flag joins,12,000widecasecells,1,430parenttradeassignments,24annualcarried-account joins,76year-endopen-position records and8individualcaseexports.0year-endlocks/0staleyear-endactive marks.9,282parent/source/core pins preserved. Historical source/economic and broker payout/EPI uncertainty flags remain. Requested yearly split complete:0remaining tasks. Original4research roadmap items conditional; prospectiveINACTIVE;product0remaining;collection0/4remaining(0%bymilestonecount,notcleanhistory). No Git publication, UI/feed changes or live/paper orders.
+
+
+## Corrected Zerodha cash availability — rerun complete
+
+User requested actualbrokerfundingrules and unchangedstrategy reruns plus100k/25k/fourpositions. Outputs: outputs/zerodha-cash-availability-v1/REPORT.md. Old5/10stock-sessioncredits were stressassumptions,NOT Zerodha settlement;mustnotbe realisticbaseline. OfficialZerodha:80%settledholdingsgrossbefore7Oct2024,100%fromthen;T1/BTSTsalecreditnextsettlement;intradayprincipalreusable,netprofitsdeferred;settlementholidayconservativelydeferred.NCLannual2024/25/26calendars+Sep2024/Sep2025amendments+documentedtradingclosures;notallmonthlypayouttimestamps/EPIlatencycertified. Samefundingpolicybothcosts. Charges/currenttariffunchanged,CENTRAL.10%/HEAVY.25%slippage. Newisolatedcashadapter hasASTreverseproof;oldcore/feeadapter/sources/resultsunchanged.
+
+16actualcases:bothbooks ×2costs ×ASC/DESC ×NOTIONAL_25K(existing25kpurchasevaluefeesextra)/ALL_IN_25K(additional25kentryoutlayincludingfees,onlywhole-sharequantityreductionwithinoriginalpriorcloseupperbound,originalgapcapretained).Each100kinitialcash4maxslots,no borrowing;same500stocks,2024flatstartto24Dec2026,pre2024warmup/savedeligibility;20/50cross,sector200/stockleadership,candidatenonpositiveRS,5%stop10%target,bearcross,STOP_FIRST,NATIVEunchanged.MainNOTIONALcomparisonchangesfundingonly;additionalbudgetinterpretationsizingexplicitlychanged. All16reachmax4slots;notforcedsimultaneousfourtrades.
+
+CandidateNOTIONALCASC136closed/net8116.68/account+8087.58;CDESC138/net22751.33/account+24871.08;HASC137/net5640.05/account+5576.95;HDESC141/net22661.73/account+24645.28. AdditionalALL_IN C ASC136/net8125.02/account+8095.92,CDESC138/net22537.08/account+24656.83,HASC137/net5523.89/account+5460.79,HDESC141/net22607.48/account+24565.79. Allcandidatecasespositive,allmatchedcomparatorincrementspositiveanddrawdownslower. Comparatorstillnegative3of4cost/ordercellsperbudget. CandidatepassesinheritedadministrativetriagetoCONTINUE_TO_FUTURE_PROTOCOL_DESIGN_ONLYbothbudgets;noactivation/edgeclaim. PreservepriorstresscontractRETIRE_SETUP_CANDIDATE;doNOTuseitasthecorrectedrealisticbrokerassessment. Prioritysensitivityremains20.32/13.67centralDDand18.31/13.39heavyDDallin.
+
+8000individualstockPF/count/net/sourceflagrows,24000stockyears,2000widecomparisonrows,2850closedtrades/salecredits,48annualcarryrows.31candidate namespositiveallfourcost/ordercasesperbudgetbutallindividualsamples<=5closes;NOT shortlist/admission. GLAND3closesPF13.99/net4415.30central,PF11.60/net4351.50heavy;WHIRLPOOL2/INF2606.26central2537.69heavy;VIJAYA/GRANULES/CASTROLINDadverseexamplesretained. 40ordinaryopenrecordsacross16alternativeaccounts,0knownboundarylocks/0stalefinalactivemarks;futureexitfeesnotcharged. Originalsurvivorship/action/identity/publication/distribution/adjustmentflagsretained;notcertifiedhistory/freshOOS.
+
+16newfixtures+18inheritedfee/2024regressions=34testsPASS.Independent500sourceaudit,7348exactparentadmissionflags,2890causalentriesandphasefunding,5740fees,2850credit/tradeaccounts,11856dailycash/unit/marks,8000stockmetrics,24000stockyears,8matchedpairsPASS.9240manifestpins preserved.Independentcashformulareconstruction,NOT secondexecutionengine. NoGitpublication,live/paperorders,UI/feedchanges.0requestedrerunsremaining;4originalroadmapitemsconditional;product0;collection0/4remaining(0%bymilestonecount,NOTcleanhistory);prospectiveINACTIVE.
+
+
+## Symbol-priority attribution — complete
+
+Read-only attribution of the eight saved 2024-start cases is complete: [report](outputs/rs-priority-attribution-v1/REPORT.md). No economic rerun or rule change. All272matchedclosedtrades match quantities, prices, fees, exits andP&L exactly. NONPOSITIVE_RS HEAVY gap₹17,497.74 =DESC-only36closes/+₹11,847.16 minusASC-only29/−₹5,650.58;70commonclosed/+₹1,938.45each. DESC pays₹578.01moreclosedfees.62of65divergententriesblockedbyspendablecashinothercase,3bypositioncap. Firstsplit14Feb2024:bothflat,cash₹99,388.23,spendable₹29,508.35,pending₹69,879.88;ASCfundsBSE−₹1,261.99,DESCWHIRLPOOL+₹79.36.10-observationcreditdelayisexistingstressassumption,notbroker-settlementfact. Latercash/holdingpathspropagate;notstandalonecausaltrade-removal effects.
+
+Stockdrivers HEAVY DESC−ASC:GLAND+4762.17,WOCKPHARMA+4595.60,GRANULES+2710.74;VIJAYA−2703.84,CASTROLIND−2429.75,BALRAMCHIN−2412.91.Allstock/casesmax4closes;noedge/retrospectiveDESCpromotion. Full2000stock-pairrowswithPF/count/net,709entrycontributions,12yearly/2964dailygaps;11fixturesPASS;independent5928openingstates/6272entrydecisions,all272commonclosedexact,500parentstockrowsmatch.57parentartifact+9150source/corepins preserved.14ordinaryopenrecordsacross8alternatives,0boundarylocks/stalefinalmarks;historicaleconomicreviewsretained. NotnewOOS orindependentexecutionengine.
+
+RETIRE_SETUP_CANDIDATE unchanged.0mandatorynext runs;4originalroadmapitems(3,4,6,7)inactive/conditional;product0;collection0/4remaining(0%bymilestonecount,notcleanliness);prospectiveINACTIVE.NoUI/feed/broker/corechanges,liveorders,Gitcommit/push.
+
+
+## 2024-start flat shared-capital diagnostic — complete; do not advance
+
+User explicitly authorized a separate 1 January 2024 flat account after the old long-history run froze on missing research rows. Outputs: outputs/nonpositive-rs-shared-2024-v1/REPORT.md. Existing500-stock universe; no PF/top10/sector selection. Same candidate NONPOSITIVE_RS and SECTOR200_LEADER comparator, pre-entry saved flags, full pre2024 SMA/sector warmup, next open,25k entry notional,100kshared cash,4slots,no borrowing,5%stop,10%target,bearishcross exit,STOP_FIRST,NATIVE. Both costs (CENTRAL0.1%/5observationcredit;HEAVY0.25%/10), ASC/DESC priorities. No inherited positions, cash claims or locks; no mid-study cash/position resets. Same fee adapter and decision helper, no source/product/UI/feed change. Eight actual cases completed in19.6seconds; initial preflight missing copied adapter-provenance file stopped before economic execution, log retained.
+
+All eight cases have ZERO known boundary locks and ZERO stale final active marks. Ordinary open positions remain2/3/1/1candidate and1/2/3/1comparator acrossCASC/CDESC/HASC/HDESC,14alternative scenario records in total, marked at24Dec2026; future exit fees not charged until sale. This does not clear historical price/action/publication/distribution reviews. Source_status in CSV is old full-history source provenance, NOT an inherited current holding. Actual ending_locked_claim/current positions distinguish new account state.
+
+Candidate NONPOSITIVE_RS: CENTRALASC126closed/net4047.72,accountchange4179.46(+4.18%),MDD17.66%;CENTRALDESC128closed/net37747.63,change38217.06(+38.22%),MDD9.59%;HEAVYASC99closed/net−3712.13,change−3775.23(−3.78%),MDD14.84%;HEAVYDESC106closed/net13785.61,change13722.51(+13.72%),MDD9.41%. Comparator accountchangesCAS C−51483.21/CDESC−32634.63/HASC−14367.92/HDESC−1458.84;closed126/134/114/136;MDD52.59/44.35/17.56/22.75%. Candidate improves on comparator in all4pairs (increment₹55662.67/70851.69/10592.69/15181.35) and lowers drawdown each. HEAVYASC candidate gross afterfills2798.95 minus6511.08closedfees =−3712.13closednet;ordinary open adds−63.10. Cost cases differ in fills/funding, not pure fee subtraction.
+
+Inherited predeclared criteria apply unchanged. Priceability and administrative sample gates pass (candidate99–128closed across3activeyears); absolute profitability across ALL cost/priority cases fails HEAVYASC. Decision RETIRE_SETUP_CANDIDATE from advancement under this contract, not proof no RS strategy can work. Do NOT promote DESC because it won or add a ranking/filter to rescue outcomes. Comparator negativeall4. All individual stock/case samples max4closed;4000rowsallsmall, no ticker-specific edge/shortlist. This is inspected-history discovery, not newOOS, live/paper activation or changing the original failed2000-start account.
+
+Results: portfolio_cases.csv,paired_comparisons.csv,portfolio_years.csv(24carry-forwardrows),stock_results.csv(4000),stock_year_results.csv(12000),stock_period_results.csv(12000),969closed_trade_ledgerrecords,ending_positions.csv(14),locked_positions.csv(empty/header),executionfills/rejections,gross_fee_decomposition.csv,sample_flags.csv,priority_stock_contribution_difference.csv(all500). Stock contribution sorting explains alphabetical priority sensitivity only, never admission/ranking. Both raw market-data and historical source flags retained; no newcollection or feature.
+
+Eight new prefix/initialcondition fixtures plus18inherited fee/criteria regression fixtures PASS(26). Independent original-source audit PASS:500sources,7348pre-entryflagchecks,exactpost2024opportunityset paritybothbooks,8flatstartchecks,983buys,1952verifiedfills,969trade/creditchecks,5928dailycash/unit/markchecks,4000stockPF/count/netrows,12000stockyears;publication checks add24annualcarry,12000stockperiods,14ordinaryopenmarks,8gross/fee/accountjoins and4000smallflags.9150source/core/prior-resultpins preserved. Old runner and fee adapter byte unchanged; new runner derived by only startdate/year-output-range and test-provenance-path edits, ASTproof recorded. No second independent execution engine claimed. Capsule/receipt/trialregister preserve both initial-date trials and failedpreflight.
+
+Requested diagnostic complete. The unchanged candidate has0mandatory next runs because it fails its advancement screen. Original roadmap outputs1,2,5and8complete;4otheritems(3,4,6,7)remain inactive/conditional, not an obligation for retired candidate. Product0;collection0/4remaining(0%by milestonecount,not historicaldatacleanliness). Existing prospective reservationINACTIVE. No automatic newhypothesis,Gitcommit/push,UI/feed/broker changes or liveorders.
+
+
+## Unchanged RS shared-capital comparison — completed; PAUSE
+
+User authorized unchanged NONPOSITIVE_RS versus SECTOR200_LEADER, both costs, shared capital and frozen continue/retire criteria, no feature expansion. outputs/nonpositive-rs-shared-capital-v1/REPORT.md; contract docs/RS_SHARED_CAPITAL_CONTRACT.md and analysis_plan.json frozen before new outcomes. Universe existing500(noPF/top10selection);one100ksharedaccount,25knotionalentry,4slots,no borrowing;20/50cross,sector>SMA200,stock20>sector20,candidateRS<=0vscomparatornoRSgate;nextopen,5%stop,10%target,bearishcross exit,STOP_FIRST,NATIVE. Full2000–24Dec2026,ASC/DESC×CENTRAL0.1%/5credit vsHEAVY0.25%/10. No cash/position resets or retrospective boundary liquidations. Eight actual runs completed in53.3seconds with2bounded processes.
+
+Critical result: all4candidate cases eventually have4permanently frozen positions;all4comparator cases3. Underlying28lockrecords all map to MISSING_PUBLISHED_DAILY_RESEARCH_ROW barriers. These are data/model continuity locks, NOT observed real-world inability to sell or unsettled broker holdings. NP CENTRAL bothorders5closed/−3313.73;HEAVYASC8/−3491.68,DESC8/−3519.31. Candidate allslotsfrozenby2012(ASC/CENTRAL)or2014(HEAVYDESC);lastclose2010-08-20;ZERO2024–2026closed. Comparator CENTRALASC10/−19665.20,DESC13/−22749.22;HEAVYASC61/−25179.29,DESC78/−13746.75;onlyHEAVYDESC2recentcloses/−1459.52. Reference marks carry ancient prices, are NOT economic values or conservative bounds; flat recent equity and marked drawdown are not reliable performance evidence. Do not claim NP better because it loses less in the truncated closed subset.
+
+Applied predeclared decision PAUSE_UNPRICEABLE_NOT_DEPLOYABLE. No promotion or economic edge conclusion. Retire this long-history input/test configuration as useful deployment evidence, keep RS hypothesis economically inconclusive. Criteria: no locked/stale valuations first; if modelpriceable, retire candidate if anycasefull/recentnet<=0;retireRSgate if anypairrecentincrement<=0 orcandidateMDDworse;pauseif<20recentclosedor<2activeyears;onlyallpassadvancesfutureprotocolDESIGN,neveractivation.20is administrative,not significance. No threshold/order/date tuned. Optional future2024flatstart would be a separatelyregistered initial-condition diagnostic preservingthisfailure, NOT a silent reset; NOT EXECUTED.
+
+Necessary exact-fee integration: original product_shared has legacyfee reserves, so scripts/verified_shared_fee_adapter.py is an isolated clone with only3declaredsignature/fee transformations. Reuses unchanged verifiedfill_fee and same-day reclassification from verified_fee_kernel. No global monkeypatch/productioncore/API/UI modifications. ASTreverse-derivation proof;legacyNoneparityallcost/orders;single-stock verified-kernel fee/trade/dailycashparity inclsamday,slots/lockfixtures.33testsPASS(18new+5oldshared+10fees). IndependentauditPASS:500source stocks,33110admissionflags,216actualbuys,404verifiedfeefills,188credit/tradechecks,53672dailycash/unit/markchecks,4000stockrows,108000stockyears,8000stockperiods,216annualcarryrows,28boundaryreasonjoins,4casepairs.9098source/core/prior-resultpins unchanged. Accounting verification NOT economic valuation certification.
+
+Files portfolio_cases.csv,paired_comparisons.csv,decision_scorecard.csv,stock_results.csv(all500×8individualPF/count/net/flags),stock_year_results.csv,stock_period_results.csv,portfolio_years.csv,locked_positions.csv,ending_positions.csv,execution_fills.csv,execution_rejections.csv,8caseJSONshards,trialregister/inputcapsule/receipt. Verifier's first publication-check attempt used default28digit precision outside its60digit audit context; exactPF assertionfailed; verifier-only context fixed, failurelog/code retained, no economic rerun or outcome changed.
+
+Steps1,2,5ofearlier8-stepsequence now have completed outputs. Five conditional steps remain(3,4,6,7,8), progressionPAUSED, not obligation for five more studies. Step8finalstrategydecision remains unresolved;currenttechnicalpause is explicit. Product0;collection0/4remaining(0%by milestonecount,notcleanliness). ProspectiveINACTIVE. No newfeeds,UI,selection/parameters,Gitcommit/push,paper/liveorders.
+
+
+## Top market-cap multi-year comparison — complete
+
+User requested identifying stock/strategy combinations remaining profitable across multiple years under both costs, earlier versus2024–2026, unchanged rules. Read-only outputs/top10-multiyear-stability-v1/REPORT.md. Main basis EXITyear; ENTRYyear sensitivity retained. No simulation, new fills, annual resets, strategy changes, selection rule or new data. Frozen definitions: positive year requires>=1closedtrade and net>0in BOTH costs; multi-year>=2such years; period continuity additionally earlier(savedstart–2023)and2024–24Dec2026 totals both positive; recent repetition adds>=2recent positive years. All117primary tested combinations,13supplementalKotak and13missingJio retained; all outcomes inspected discovery, not OOS.
+
+Primary:59combinations have>=2positive years;10have both earlier and recent aggregate profit under both costs;8also>=2positive recentyears;onlyHDFCBANK LEADER_REFERENCE positive in all3recentyears. Its recent6/6closed havePF2.29/2.10,net3956.86/3686.75,onefull-history unresolvedentrypercost. No primary RSI2/intraday combination passes both-period continuity (some intraday earlier coverage absent; nonqualification is not necessarily loss). Kotak0continuity. Four continuity combinations have no known unresolved/terminal-open positions:HDFCnonpositiveRS(earlier6,recent2closed),BAJnonpositiveRS(4/1),SUNnonpositiveRS(5/1),SUNsector200leadership(16/4). None has20recentclosedtrades. These are retrospective descriptions, never historical entry eligibility.
+
+Ten continuity combinations: HDFC SMA20_50,LEADER_REFERENCE,SECTOR200_LEADER,NONPOSITIVE_RS;BAJ CLOSE_CHANNEL20_10,NONPOSITIVE_RS;SUN SMA20_50,LEADER_REFERENCE,SECTOR200_LEADER,NONPOSITIVE_RS. BAJchannel onlycandidatewith>=20recentclosedpercost(23/22)butHEAVYPF1.04/net472.23and7unresolvedentrieseach;2024lost. BAJ/SUNnonpositiveRSrecentprofit eachfromonly1trade,not recent repetition. SUNsector200passesEXITyear but failsENTRYyear continuity;earlierHEAVYexitprofitonly180.05. Other9passbothaccountingviews,not independent confirmations. SUNLEADER_REFERENCEearlierHEAVYonly47.07/PFrounds1.00. HDFSMAandSUNSMAnegative2026despitepositivecombinedrecent. REL/LTplainSMAamong12earlierprofitable/recentfailing combinations. Preserve all losers;do not pick eachstock'sbestmethod retrospectively.
+
+New files:exit_year_combinations.csv(all143),exit_year_period_results.csv(858),exit_year_signs.csv(2871),entrycompanions,entry_exit_attribution_comparison.csv,primary_continuity_candidates.csv(10),primary_recent_repeatability.csv(8),primary_multi_year_positive_years.csv(59),candidate_recent_yearly.csv(30),primary_earlier_profit_later_failure.csv(12). IndividualPF/count/netprofit retained bothcosts;per-year/per-periodsmall-sample/source/open/unresolvedflags retained. UnknownclaimP&Lexcluded/notzero;2026partial. Noedge/liveadmission.
+
+Twelveknown-answerfixturesPASS;independentoriginaltrade-attributionauditPASS:1716periodmetrics,5742yearsign/sourceflagchecks,1716combinationperiodjoins,286combinationlabels,143attributioncomparisons,30recentcandidateyearrows.58priorannualartifactpinsand9062source/corepinsunchanged. No second execution engine claimed. Source core/previousresults/site untouched;documentation/capsule/receipt/trialregister saved.
+
+Requestedcomparisoncomplete;earlier8stepsequencehas7stepsremaining,Step2notadvanced. Product0;collection0/4remaining(0%by milestonecount,not historicaldatacleanliness). ProspectiveINACTIVE. NoGitcommit/push/UI/liveactions.
+
+
+## Top market-cap annual stock/strategy results — complete
+
+User requested annual PF, closed-trade counts and net profit under both cost cases, unchanged rules, with small samples/open/unresolved positions visible. Read-only release: outputs/top10-yearly-results-v1/REPORT.md. No economic simulation, signal change, cost change, annual cash reset or new trade. Seven daily books and two five-minute methods × three directional books are included. Nine available primary NSE top-ten names, missing Jio Platforms and separate rank-eleven Kotak supplement remain explicit.
+
+Primary view is calendar EXIT year, assigning a completed trade's full round-trip net P&L/costs to closure year; not MTM annual return, tax statement or fee-payment-year accounting. Companion ENTRY-year cohorts preserve the previous convention and include later observed exits; they remain right-censored. Daily2000–2026, intraday2015–2026, actual observed support only. 2026partialthrough24December. Source gaps/excluded sector/no admitted intraday/no qualified signal evidence give blank performance where no outcome/held-position evidence exists. Source-supported no-trade books have zero closed count/net and undefinedPF. No-loss PF is INF, not certain profit.
+
+Both views contain5742long rows or2871side-by-side rows, across11ranked/supplemental/missing symbols. Each stock has separate readable Markdown tables and both-cost CSV. All28125closed-trade records are exact source copies across alternative strategy/cost/direction books, not28125independent market opportunities. Pending280source position records remain unvalued (not zero) across those separate books. Period-end open positions include trades closing in later years; boundary-unresolved counts follow existing modeled known_on clocks, not certified historical publication. Full-snapshot unresolved-account context also appears on every old-year row and is explicitly retrospective; never use it as historical admission knowledge. Small sample label1–19closed;0trades distinguished;20not validation.
+
+Eleven known-answer accounting/clock fixtures PASS. Independent original-shard audit checks10440actual annual rows acrossbothviews,5742paired rows,520whole-history reconciliations,all28125trade attributions,280pendingrecords and1044missing-year slots. Oldrelease83artifact pins plus9062source/core/prior-result pins preserved. Main CSV:yearly_exit_both_costs.csv;companion:yearly_entry_both_costs.csv;pending_positions.csv has individual accounts. All original source flags and failures retained. Read-only reporting, not a second execution engine or newedge/OOS claim.
+
+Annual split complete. Earlier edge-research sequence still7stepsremaining;Step2not advanced. Product0;collection0/4remaining(0%by milestonecount,not historical cleanliness). Prospective reservationINACTIVE. No site change,Gitcommit/push,live/paperactivation.
+
+
+## Top market-cap strategy batch — complete with limitations
+
+User authorized building/running all feasible earlier strategy families on the top ten market-cap stocks. Frozen plan and report: outputs/top10-marketcap-strategies-v1. Ranking is the dated Dhan secondary NSE snapshot, 29 December 2026 15:59 IST, not official exchange-certified history. Nine primary names exist in the frozen dataset; Jio Platforms is absent and must not be mapped to JIOFIN. Kotak Bank (rank eleven) is a separate supplement. Never describe this as ten primary names tested or historical top-ten membership.
+
+Seven daily books (plain SMA20/50, four existing sector/leadership books, RSI2 pullback and new close-channel20/10) and two five-minute methods (existing SMA20/50 and new first15minute opening-range breakout), with three intraday directional books and both costs, produce260stock rows plus26explicit missing Jio slots. Six families covered; RSI2 represents pullback and mean reversion once. Close-channel is Turtle-inspired only: not the original ATR-sized/pyramided/high-low Turtle system. Unsupported: paired relative value, event momentum, market making, discretionary macro. This user-requested scoped signal work does not authorize UI/feeds/live expansion. All new adapters are in scripts; original economic cores untouched.
+
+Rules fixed before outcomes:25k entry,100k independent capital,5%stop,10%target,STOP_FIRST. Daily CENTRAL0.1%/5observation release and HEAVY0.25%/10. Intraday0.1%/0.25%slippage with same clock. Current verified daily tariff; original intraday tariff anchor. Same RSI signal but corrected fee kernel differs from old original RSI run. All original data/execution/publication/calendar/claims flags persist. Eighty sector financial replays exact. Intraday coverage gates are retrospective OHL/source checks, not causal trading permissions.
+
+Full-history RELIANCE plain SMA PF1.261/71 and1.256/72, no known claims, but2024–2026 PF.347/.330 on8each. NONPOS HDFC4.60/8→4.45/8,BAJ2.73/5→3.05/5,SUN2.81/6→2.71/6 remain sparse. RSI2 no primary stock positive both; close-channel only BAJ positive both but7claims per cost. No primary intraday stock/book positive both. Do not select each stock's best method after inspecting this batch. This does not establish or replace the universe candidate contract.
+
+Published_stock_wise_results.csv is the enriched canonical view. Original execution-only rows are retained;16sector status overlays restore BHARTIARTL/LT EXCLUDED_LT200_VALID_SECTOR_OBSERVATIONS, never zero-return strategy evidence. Four sector source flags/statuses are checked against saved original releases. Ten new known-answer/causal signal fixtures plus10RSI,10fee,14intraday fixtures pass (44total). Independent source-signal/trade/PF/cash checks PASS,80exact sector replays,9012+preservationpins. Audit is not a second independent execution engine. Failed syntax-only test and verifier alternate-path omission logs retained; no economic-policy correction or search.
+
+Batch complete;7steps remain in the earlier8step research sequence (Step2not executed). Product0;collection0/4remaining(0%by milestone count,not historical cleanliness). Prospective reservation INACTIVE. No newOOS/edge claim, UI change, Git commit/push or live order.
+
+
+## Common-coverage evidence consolidation — Step 1 complete
+
+Four frozen setup books are consolidated without rerunning the economic engine or changing any strategy, source data or website. Evidence: [report](outputs/common-coverage-evidence-v1/REPORT.md), [all 500 stock comparisons](outputs/common-coverage-evidence-v1/stock_comparison_compact.csv), and [protocol](docs/COMMON_COVERAGE_EVIDENCE.md).
+
+The shared domain contains 9,947 known crossover opportunities across 329 stocks and 4,195 stock-year slots. All actual source entries are inside it; no saved trades were trimmed or resimulated. The other 171 names remain explicit. The nonpositive sector-RS setup without historical-PF admission deserves further study against sector200 plus stock leadership. Its full-history closed results are positive under both costs, but HEAVY 2025–2026 is −₹1,904.77; 30/31 full-history unresolved entries and 10 open entries per cost remain. Only BALRAMCHIN and DIVISLAB combine positive closed results under both costs, no known claims, and at least 10 closed trades each. Neither reaches 20; this is a retrospective description, not a selection rule or validated edge.
+
+Ten focused tests and independent reconciliation PASS; 8,846 frozen pins preserved. No feature expansion, parameter tuning, new OOS claim or live/paper activation. Next proposed step: freeze one candidate/comparator contract, not yet executed. Step 1 of 8 complete; 7 proposed research steps remain, conditional on findings. Product: 0 remaining. Original collection: 0/4 remaining (0% by milestone count, not clean-history percentage). The existing prospective-shadow reservation remains INACTIVE and is included in this sequence, not additional.
+
+
+## Proposed next research - find an edge without feature expansion
+
+[Eight-step research plan](docs/EDGE_RESEARCH_PLAN.md). Planning only; no new experiment was run. Start with one common-coverage evidence matrix from the existing frozen setup books, then decide whether one candidate merits a fixed contract, economic/stability review and an exact shared-capital comparison. Earlier-PF stock admission is not promoted. Confirmation needs genuinely unseen observations; the existing prospective reservation remains inactive. Product and collection milestones are unchanged.
+
+
+## Latest research — stock-selection repeatability
+
+[Complete study](outputs/stock-selection-repeatability-v1/REPORT.md) · [All selected stock results](outputs/stock-selection-repeatability-v1/selected_stock_findings.csv) · [All500 stock findings](outputs/stock-selection-repeatability-v1/all500_stock_findings.csv) · [Matched random comparisons](outputs/stock-selection-repeatability-v1/matched_random_comparisons.csv).
+
+Earlier-only PF selection has not demonstrated dependable value. With199matched random selections,84central/77higher-cost controls match or beat its primary score. Without2024,145/148 do so and higher-cost selected returns turn negative.49selected names,31later-traded;max4/3trades perstock remains insufficient. Exact priorselected execution replay,28functionalfixtures and independent source/assignment/accounting checks PASS;6244oldpins preserved. No feature expansion or validated edge.
+
+One prospective-shadow research milestone remains INACTIVE. Product0; originalcollection0/4remaining (0% by milestone count, not data cleanliness).
+
+
+## Latest research — nonpositive-RS annual walk-forward
+
+[Complete session report](outputs/nonpositive-rs-walkforward-v1/FINAL_REPORT.md) · [Printable 10-page PDF](outputs/nonpositive-rs-walkforward-v1/output/pdf/Final_Research_Report_2026-12-29.pdf) · [Stock-wise later results](outputs/nonpositive-rs-walkforward-v1/stock_wise_later_compact.csv) · [Protocol and audit](docs/NONPOSITIVE_RS_WALKFORWARD.md).
+
+Earlier-only annual stock selection reruns the unchanged setup. Strict20 admits nobody. Exploratory minimum5 admits49 names;31 later trade,14 remain closed-profitable under both execution cases, but samples reach only4/3 trades per stock. Selected CENTRAL55 closed/+0.296 mean netR;HEAVY57/+0.225. Omitting2024 entries turns HEAVY negative (−0.051R). All11 stages today, including failures, are reported.24 focused/regression fixtures and independent accounting/selection checks pass;5184 source pins preserved. This does not establish a reliable stock-specific edge.
+
+One prospective-shadow research milestone remains inactive. Product0; original collection0/4 remaining (0% by milestone count, not data cleanliness).
+
+
 GitHub: [parikshithrg/backtest](https://github.com/parikshithrg/backtest). See [repository setup and data scope](docs/REPOSITORY_GUIDE.md) for a fresh clone; raw warehouses and runtime databases stay local.
 
 Working stock history begins **1 January 2000**, or later first available observation. Pre-2000 raw archives are preserved; commodity, FX and index ranges are unchanged. Policy: `data/public_collection/stock_history_scope.json`.
 
 Independent backtesting research project. Created 23 November 2026.
 
+## Latest experiment — actual nonpositive sector-RS entry filter
+
+[Actual nonpositive-RS report](outputs/sector-nonpositive-rs-backtest-v1/REPORT.md) · [All500stock findings](outputs/sector-nonpositive-rs-backtest-v1/stock_findings.csv) · [Sector-year results, both costs](outputs/sector-nonpositive-rs-backtest-v1/sector_year_summary.csv) · [All three viewed alternatives](outputs/sector-nonpositive-rs-backtest-v1/comparison_across_filters.csv).
+
+RS<=0is now an actual entry condition,including equality;unknown data remains rejected. All other sector200setup/execution rules stay fixed and baseline replay is exact. Nonpositive1158CENTRALclosed/+0.106R and1160HEAVY/+0.068R,with10open each and30/31claims. Actual executions match priorNONPOSdiagnostics;2022and2025still lose. Only2of121both-case profitable/no-known-claim stocks have10trades in both;none20,max13.19focused/regressiontests and independent source/gate/ledger checksPASS;4626pins preserved. These are inspected historical results,not a validated edge or activated policy.
+
+One prospective-shadow research milestone remains inactive. Product0;originalcollection0/4remaining(0%by milestone count,not data cleanliness);sector coverage gaps and claims remain.
+
+## Latest experiment — actual positive sector-RS entry filter
+
+[Actual execution report](outputs/sector-positive-rs-backtest-v1/REPORT.md) · [All500stock findings](outputs/sector-positive-rs-backtest-v1/stock_findings.csv) · [Sector-year results, both costs](outputs/sector-positive-rs-backtest-v1/sector_year_summary.csv) · [Fixed rules and replay](docs/SECTOR_POSITIVE_RS_BACKTEST.md).
+
+The positive sector20RS versus same-endpoint Nifty return is now an actual entry gate;all other sector200setup and execution rules stay fixed. Baseline replay is exact. Filtered1996CENTRALclosed/−0.012R and1974HEAVY/−0.042R,with7open each and72/73claims. Fresh actual executions match the prior diagnostic subset economically;the filter does not improve this study. All500stocks and27entryyears published;99both-cost closed-profitable/no-known-claim stocks remain sparse,none with20filtered closed trades in both cases.18focused/regressiontests and independent allgate/ledger checksPASS;4087pins preserved. No validatededge or live trading.
+
+One prospective-shadow research milestone remains inactive. Product0;originalcollection0/4remaining(0%by milestone count,not data cleanliness);sector gaps and claims remain.
+
+## Latest analysis — sectors, years and positive relative strength
+
+[Sector/year/RS report](outputs/sector-year-relative-strength-v1/REPORT.md) · [Sector-year table, both costs](outputs/sector-year-relative-strength-v1/sector_year_summary.csv) · [All500stock findings](outputs/sector-year-relative-strength-v1/stock_overview.csv) · [Rules for reading RS](docs/SECTOR_YEAR_RS_DIAGNOSTICS.md).
+
+The sector-index setup remains unchanged. Exact pre-entry20-sector-session RS versus Nifty is a diagnostic label, not a new filter. Auto,FMCG,Media,Metal retain positive closed P&L in both cost cases inside the positive-RS slice; Financial Services does not. The broader positive-RS slice is negative under HEAVY;72stocks retain full/positive-RS closed profitability without known full-account claims,with sparse samples and3full open accounts flagged. All sector/year and stock/year rows,including losses,are published. Eight tests and independent source/clock/accounting checks pass;4049old pins unchanged.
+
+One prospective-shadow research milestone remains inactive. Product0;original collection0/4remaining(0%by milestone count,not data cleanliness);sector gaps and claims remain.
+
+## Latest experiment — actual sector-index SMA200 gate
+
+[Sector test report](outputs/sector-index-sma200-v1/REPORT.md) · [All500stock findings](outputs/sector-index-sma200-v1/stock_findings.csv) · [Annual results](outputs/sector-index-sma200-v1/yearly_results.csv) · [Rules and source scope](docs/SECTOR_INDEX_SMA200_STUDY.md).
+
+Nifty50SMA200 and the old peer-vs-Nifty proxy are removed. Stocks use their actual mapped sector index above200SMA and outperform that sector over20observations, with the same20/50stockcrossover and execution rules. Both costs and the matched sector-agnostic control actually rerun. CENTRAL3154closed/+0.031R;HEAVY3134/−0.001R,with17open each and102/104claims.2025andpartial2026remainnegative. CanonicalNSEsector data replace conflicting stored index prices;345stocksmap to12indiceswith200history,135short-history and20unmappedremainflagged.19focused/regressiontestsandindependentallstockgate/ledgerchecksPASS;3509prior/source/codepinspreserved. No validatededge or live orders.
+
+One prospective-shadow research milestone remains inactive. Product0; originalcollection0/4remaining(0%by milestone count,not data cleanliness);sector exceptions remain.
+
+## Latest research — annual results and fixed market regimes
+
+[Full annual/regime report](outputs/delivery-year-regimes-v1/REPORT.md) · [Every year2000–2026](outputs/delivery-year-regimes-v1/yearly_results.csv) · [All500stock regime PF/sample results](outputs/delivery-year-regimes-v1/stock_regime_results.csv).
+
+Two fixed pre-entry Nifty classifiers now label the unchanged setup: above/below rising/nonrising SMA200 and20-session annualised volatility above/at-below20%. All years, both costs and all marginal/joint cells published. The main rising/low-volatility group changes from profitable earlier to losing latest; favorable latest high-volatility entries are all from2024. Sparse stock samples and date concentration remain explicit. No filtered strategy rerun or chosen trading filter. Nine focused tests and independent6708date/5660entry-clock checks pass;559previous artifacts unchanged.
+
+One prospective-shadow research milestone remains inactive. Product0; collection0/4 remaining (0% by milestone count, not data cleanliness).
+
+## Latest focused research — 2024–2026 losses
+
+[Loss analysis](outputs/delivery-latest-losses-v1/REPORT.md) · [All 500 stock findings](outputs/delivery-latest-losses-v1/stock_findings.csv).
+
+Unchanged setup and corrected costs. CENTRAL net-winner frequency falls from42.6% (2020–2023) to31.5% (2024–2026); exit-size and fee differences are small relative to the stop/target mix change. Partial2026 is weakest;2024–2025 is roughly flat at baseline and negative under HEAVY. Stock samples remain sparse;9/8latest open positions retained. Eight focused fixtures and independent5432trade/27000year-row checks pass;531prior artifacts unchanged. No feature expansion or validated edge.
+
+One prospective-shadow research milestone remains inactive. Product0; collection0/4 remaining (0% by milestone count, not data cleanliness).
+
+## Latest focused research — corrected-cost stock robustness
+
+[Stock-wise report](outputs/delivery-corrected-robustness-v1/REPORT.md) · [All 500 stocks](outputs/delivery-corrected-robustness-v1/stock_robustness_summary.csv) · [159 closed-profit stress survivors without known held-boundary claims](outputs/delivery-corrected-robustness-v1/profitable_both_slippage.csv).
+
+Unchanged setup: 195 stocks are closed-profitable in CENTRAL and HEAVY, including 36 with unresolved economic claims. The remaining159 include four terminal-open names; only30 profit in both later entry cohorts under both cases. All stock samples remain below20 closed trades. Latest2024–2026 outcomes weaken; no validated edge, new selection policy or fresh-OOS claim. Eight diagnostic tests and independent all-stock reconciliation pass;509 frozen source/policy/site pins remain unchanged. No feature expansion.
+
+One prospective-shadow research milestone remains inactive. Product0; collection0/4 remaining (0% by milestone count, not data cleanliness).
+
 ## Objective
 
 Build a transparent, independently checked engine for evaluating trading strategies. Establish data integrity and correct calculations before interpreting profitability or introducing walk-forward optimisation.
 
 This project is separate from the Workspace 2.0 website and Trading Mentorship. Existing website results remain provisional; this folder does not imply that they have been audited or found incorrect.
+
+## Latest focused research — verified current-fee rerun
+
+[Corrected-cost results](outputs/delivery-leadership-cost-corrected-v1/REPORT.md) · [All500stock comparisons](outputs/delivery-leadership-cost-corrected-v1/stock_scorecard.csv) · [Fee sources and assumptions](docs/VERIFIED_DELIVERY_COSTS.md).
+
+The original setup rules and all entry/exit prices/quantities are unchanged. Replacing the old stress reserve with itemized current Zerodha/NSEfees changes meanCENTRALsetupnetR from−0.151to+0.035;correctedHEAVYnetR is−0.0015. The original reserve overstated ordinary current charges. This is a constantCURRENTfee scenario on historicalprices,not actualfees since2000. Same-dayCNCintradayfees and deliverysellDPare included;slippage/cashreleaseassumptions remain unchanged.
+
+The margin remains thin;medianstockCENTRALnetR is−0.030,max17closedtrades/stock,and2016–2019remainsnegative. No validatededge or calibratedtradeprobability. Tenknown-answer/kerneltests,sixlivecalculatorcasesandindependentall-fillfeechecksPASS;alloldresults/sourcespreserved. No feature expansion. Oneprospective-shadowmilestoneremainsinactive;product0remaining;collection0/4remaining(0%bycount),notdatacleanliness.
+
+## Latest focused analysis — unchanged delivery setup
+
+[Loss and later-period report](outputs/delivery-leadership-diagnostics-v1/REPORT.md) · [All500stock findings](outputs/delivery-leadership-diagnostics-v1/stock_findings.csv). Rules, economic engine, costs and website unchanged; saved ledgers analysed without another backtest.
+
+The setup's CENTRAL closed trades average +0.091R before recorded charges and −0.151R after a0.242R charge reserve. Early stop-outs and later-period instability remain. The reserve assumptions are not verified broker costs. Leadership does not add a consistent stock-wise improvement.
+
+**Sample-size correction:** no stock has20closed setup trades; the maximum is17. The earlier zero PF>1/min20 screen therefore partly reflected insufficient samples, not proof that every stock loses. All500stocks, open/unresolved entries and source flags remain visible. Six diagnostic checks and all stock/cohort reconciliations pass. No new filters or optimized exits.
+
+One prospective-shadow research milestone remains inactive; product0remaining, collection0/4remaining(0%bycount), not historical-data cleanliness. Feature expansion remains paused.
+
+## Current focused research — one delivery trend setup
+
+The user narrowed development to one fixed market → sector → stock leadership setup, with no feature expansion. [Rules and outcome definition](docs/DELIVERY_LEADERSHIP_SETUP.md) · [Actual results](outputs/delivery-leadership-v1/REPORT.md) · [500-stock scorecard](outputs/delivery-leadership-v1/stock_scorecard.csv).
+
+The frozen20/50bullcross withNifty>SMA200,strong20-sessionpeerproxy andstockreturn>peers produced no completePF>1/min20stock underCENTRALorHEAVY. Closed target frequency35.70%vs35.23%reference is a small descriptive difference; medianstockclosednetR worsened-.18to-.21. All500stocks,unknowncoverage,censoredoutcomes andboundaryclaimsretained. Existingengineandsiteunchanged.20focusedtestsandindependentoutputsreconcile;no validatededge/freshOOS/probabilitycalibration claim.
+
+One prospective-shadow research milestone remains inactive. Product0remaining;collection0/4remaining(0%bycount),notdata-cleanliness. Further feature expansion is paused; review this fixed hypothesis before declaring another test.
 
 ## Latest research — chance, cost and shared-capital confirmation complete
 

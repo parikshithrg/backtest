@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "filled_entry_records": 14882,
+  "closed_trade_records": 14290,
+  "stock_book_cost_rows": 2000,
+  "stock_entry_cohort_rows": 6000,
+  "stock_findings": 500,
+  "source_artifacts_preserved": 504,
+  "raw_packet_hashes_checked_by_workers": 500,
+  "all_stock_and_entry_cohort_count_and_pnl_reconciliations": true,
+  "gross_charge_net_R_bridges_reconciled": true,
+  "scope": "Read-only output analysis, not a new backtest or independent execution simulation."
+}

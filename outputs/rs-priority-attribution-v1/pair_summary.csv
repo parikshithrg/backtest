@@ -1,0 +1,5 @@
+ascending_closed,ascending_closed_net,ascending_only_entries,book,common_closed_count,common_closed_financials_exact,common_entry_count,cost,delta_closed_fees,delta_closed_net,delta_gross_after_fills,delta_open_net,descending_closed,descending_closed_net,descending_only_entries,descending_priority_is_validated_edge,ending_equity_gap,first_divergence_date,pair
+126,4047.72,38,NONPOSITIVE_RS,89,89,90,CENTRAL,97.29,33699.91,33797.20,337.69,128,37747.63,41,False,34037.60,2024-01-25,NONPOSITIVE_RS_CENTRAL
+99,-3712.13,29,NONPOSITIVE_RS,70,70,71,HEAVY,578.01,17497.74,18075.75,0.00,106,13785.61,36,False,17497.74,2024-02-14,NONPOSITIVE_RS_HEAVY
+126,-51644.05,63,SECTOR200_LEADER,64,64,64,CENTRAL,661.04,19079.01,19740.05,-230.43,134,-32565.04,72,False,18848.58,2024-03-27,SECTOR200_LEADER_CENTRAL
+114,-15290.34,68,SECTOR200_LEADER,49,49,49,HEAVY,1630.11,14410.14,16040.25,-1501.06,136,-880.20,88,False,12909.08,2024-01-19,SECTOR200_LEADER_HEAVY

@@ -1,0 +1,100 @@
+{
+  "schema": "FROZEN_DELIVERY_MARKET_REGIME_LABELS_V1",
+  "study": "DESCRIPTIVE_LABELS_ON_UNCHANGED_CORRECTED_COST_TRADES",
+  "benchmark_profile": "data/backtest_refresh/datasets/50f9e98526cf8bbbcd9749550ed2a653f0eabed1ba12ce9ca9247dd5d920a003/benchmark_profile.json",
+  "benchmark_candidates": "data/backtest_refresh/datasets/50f9e98526cf8bbbcd9749550ed2a653f0eabed1ba12ce9ca9247dd5d920a003/benchmark_candidates.json",
+  "information_clock": "EXACT_SAVED_SETUP_SOURCE_SESSION_STRICTLY_BEFORE_ENTRY;NO_ASOF_FORWARD_FILL",
+  "trend": {
+    "level_period": 200,
+    "slope_lag": 20,
+    "above": "close>SMA200",
+    "rising": "SMA200_today>SMA200_20_observations_ago",
+    "equal_convention": "equal_close_is_NOT_ABOVE;equal_slope_is_NONRISING",
+    "labels": [
+      "ABOVE_RISING_200",
+      "ABOVE_NONRISING_200",
+      "NOT_ABOVE_RISING_200",
+      "NOT_ABOVE_NONRISING_200"
+    ],
+    "warmup": "220_observed_closes;UNKNOWN_OTHERWISE"
+  },
+  "volatility": {
+    "returns": "20_SIMPLE_CLOSE_TO_CLOSE_OBSERVED_RETURNS_THROUGH_SOURCE_CLOSE",
+    "sample_ddof": 1,
+    "annualization_observations": 252,
+    "threshold_annualized": "0.20",
+    "labels": [
+      "VOL_LE20",
+      "VOL_GT20"
+    ],
+    "equal_convention": "exact20pct_is_LE20",
+    "threshold_basis": "FIXED_ROUND20PCT_NOT_FIT_TO_OUTCOMES"
+  },
+  "joint": "TREND_X_VOL;ALL8CELLS_PLUS_UNKNOWN_REPORTED",
+  "unknown": "MISSING_CONFLICTED_BLOCKED_OR_WARMUP;NO_BACKFILL",
+  "strategy_changed": false,
+  "execution_changed": false,
+  "entry_filter_applied": false,
+  "entry_years": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "cohorts": {
+    "EARLY_2000_2015": [
+      "2000-01-01",
+      "2015-12-31"
+    ],
+    "MID_2016_2019": [
+      "2016-01-01",
+      "2019-12-31"
+    ],
+    "PRIOR_2020_2023": [
+      "2020-01-01",
+      "2023-12-31"
+    ],
+    "LATEST_2024_2026": [
+      "2024-01-01",
+      "2026-12-24"
+    ]
+  },
+  "full_history_previously_viewed": true,
+  "no_grid_search": true,
+  "no_classifier_training_or_target_labels": true,
+  "no_OOS_claim": true,
+  "no_probabilities": true,
+  "no_statistical_edge_claim": true,
+  "postfilter_subset_not_filtered_strategy_resimulation": true,
+  "fees": "UNCHANGED_VERIFIED_CURRENT_SCENARIO_NOT_ACTUAL_HISTORICAL_FEES",
+  "limitations": [
+    "SOURCE_OBSERVATION_CLOCK_NOT_COMPLETE_TRADING_CALENDAR",
+    "CORRELATED_STOCKS_WITH_SHARED_MARKET_LABEL",
+    "SETUP_ALREADY_ABOVE200_CONDITIONED_NO_BEARISH_COMPARISON",
+    "REGIME_COULD_CHANGE_AFTER_ENTRY_NO_FORCED_EXIT",
+    "CURRENT_UNIVERSE_SECTOR_PROXY_AND_PROVIDER_FLAGS_RETAINED"
+  ]
+}

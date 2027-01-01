@@ -1,0 +1,18 @@
+{
+  "study": "STOCK_SELECTION_REPEATABILITY_V1",
+  "prior_family": "outputs/nonpositive-rs-walkforward-v1/session_inventory.json; both RS signs and earlier failures retained",
+  "primary_predeclared": "CLOSED_NET_R_PER_ASSIGNED_STOCK_YEAR",
+  "random_repetitions": 199,
+  "seed": 2026123001,
+  "matching": "SECTOR_YEAR_EXACT_SELECTION_COUNT",
+  "thresholds_unchanged": true,
+  "selection_cost": "CENTRAL_SHADOW_ONLY_LOCKED_BOTH_COSTS",
+  "history_viewed": true,
+  "threshold_or_seed_search": false,
+  "formal_significance_claim": false,
+  "random_rank_not_projectwide_pvalue": true,
+  "source_and_survivorship_flags_retained": true,
+  "feature_expansion": false,
+  "validated_edge": false,
+  "prospective_active": false
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "ONE_FROZEN_SETUP_AND_MATCHED_DIAGNOSTIC_REFERENCE",
+  "strategy_parameter_changes": false,
+  "operational_attempts": [
+    {
+      "path": "outputs/delivery-leadership-v1-attempt1-serialization",
+      "state": "FAILED_REPORT_DECIMAL_SERIALIZATION",
+      "economic_changes": false
+    },
+    {
+      "path": "outputs/delivery-leadership-v1-attempt2-alternate-serialization",
+      "state": "FAILED_MISSING_ALTERNATE_LOW_EPISODE_OUTPUT",
+      "economic_changes": false
+    },
+    {
+      "path": "outputs/delivery-leadership-v1",
+      "state": "COMPLETE_CONDITIONAL_RESEARCH",
+      "economic_changes": false
+    }
+  ],
+  "numerical_tuning": false
+}

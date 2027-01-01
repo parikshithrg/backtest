@@ -1,0 +1,11 @@
+{
+  "code_sha256": {
+    "docs/ZERODHA_ALLIN_MULTIYEAR.md": "2a0977644261ec63858e6cc6eaa7f9e609088567e902c04cafb6daf88725de0a",
+    "scripts/report_zerodha_allin_multiyear.py": "c5f18a98879381ab2f2f2fc7a78be710d29b4d91c6b84ca0b927c4f89653812f",
+    "scripts/verify_zerodha_allin_multiyear.py": "8ac49b4fcedcebb71ad7d12d70d2f181e8b46e872f6db18c67c35a51a120fcdb"
+  },
+  "plan_sha256": "e7a480426df816012290ffd2b55d8b301d9c640f31714cd473b745688a871447",
+  "source_corrected_receipt_sha256": "dc5e87aaa90a91e88669d1698c37d73dc49c56adf15bdc4a67d7fa7f4beefbf9",
+  "source_yearly_receipt_sha256": "985c54495591c693d1b3c269c4cd9e87541c89be2194298228d992d1b99afb53",
+  "verification_sha256": "49ff51e35800d6f482748cdbf9661b2200e5d57e6fca40cc9f3a07a7a5d810bf"
+}

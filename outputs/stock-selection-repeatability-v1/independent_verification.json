@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "source_pins_preserved": 6244,
+  "independent_training_checks": 5500,
+  "random_sector_year_draw_checks": 11741,
+  "assignment_cache_checks": 101000,
+  "actual_unique_schedule_fills": 1998,
+  "actual_unique_schedule_closed_trades": 996,
+  "actual_buy_clocks": 1002,
+  "expanded_closed_permission_checks": 24509,
+  "selected_exact_financial_paths": 14796,
+  "book_totals": 404,
+  "yearly_rows": 4444,
+  "year_omission_rows": 4444,
+  "stock_PF_rows": 3000,
+  "random_ranks": 24,
+  "standardized_comparisons": 24,
+  "setup_unchanged": true,
+  "independent_second_execution_engine": false,
+  "fresh_OOS": false,
+  "validated_edge": false
+}

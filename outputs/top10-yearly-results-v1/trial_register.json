@@ -1,0 +1,11 @@
+{
+  "kind": "READ_ONLY_CALENDAR_AND_ENTRY_COHORT_ATTRIBUTION_NOT_NEW_STRATEGY_TRIAL",
+  "source_trial_register": "outputs/top10-marketcap-strategies-v1/trial_register.json",
+  "all_source_methods_preserved": true,
+  "parameter_search": false,
+  "new_entries_or_exits": false,
+  "selection_rule_added": false,
+  "remaining_research_steps": 7,
+  "prospective_active": false,
+  "validated_edge": false
+}

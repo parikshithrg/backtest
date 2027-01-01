@@ -1,0 +1,79 @@
+{
+  "schema": "DELIVERY_TOP_DOWN_LEADERSHIP_V1",
+  "trial_id": "DELIVERY_SMA20_50_MARKET_SECTOR_STOCK_LEADER_V1",
+  "frozen_before_new_outcomes": true,
+  "already_viewed_history": true,
+  "parameter_search": false,
+  "source_release": "outputs/four-arm-trend-20261228",
+  "source_manifest_hash": "50d429de60991581b8af9933b55af64e5a9f268a2aaad0dcdc68edf58d260379",
+  "setup": {
+    "direction": "LONG_ONLY_DELIVERY",
+    "trigger": "FRESH_SMA20_CROSS_ABOVE_SMA50_AT_COMPLETED_CLOSE",
+    "market": "SAME_COMPLETED_NIFTY50_CLOSE_ABOVE_200SMA",
+    "sector": "EXISTING_LEAVE_ONE_OUT_CURRENT_INDUSTRY_20_BENCHMARK_SESSION_PEER_MEAN_RETURN_POSITIVE_AND_GT_NIFTY50",
+    "stock": "SAME_ENDPOINT_20_BENCHMARK_SESSION_STOCK_RETURN_STRICTLY_GT_LEAVE_ONE_OUT_PEER_MEAN",
+    "known_coverage": "MARKET_SECTOR_AND_STOCK_RETURN_KNOWN_USING_PREVIOUS_COMPLETED_STOCK_CLOSE",
+    "entry": "NEXT_OBSERVED_OPEN_USING_UNCHANGED_EXECUTION_CORE",
+    "exit": "FIRST_EXECUTABLE_STOP_TARGET_OR_NEXT_OPEN_AFTER_BEARISH_SMA20_50_CROSS",
+    "stop_fraction": "0.05",
+    "target_fraction": "0.10",
+    "maximum_holding_period": null,
+    "filters_after_entry": "NO_FORCED_EXIT_ON_MARKET_SECTOR_OR_LEADERSHIP_CHANGE"
+  },
+  "outcome": {
+    "primary": "TARGET_EXIT_BEFORE_STOP_OR_TREND_EXIT_ON_ACTUAL_FILLED_ENTRIES",
+    "target": "EXISTING_ENGINE_TARGET_FILL",
+    "stop": "EXISTING_ENGINE_STOP_FILL_INCLUDING_GAPS_PENDING_STOP",
+    "other": "BEARISH_CROSSOVER_EXIT",
+    "terminal": "OPEN_AND_UNRESOLVED_BOUNDARY_ENTRIES_RETAINED_NOT_COUNTED_AS_FAILURE_OR_DROPPED",
+    "denominators": [
+      "ALL_FILLED_ENTRIES",
+      "CLOSED_TRADES_WITH_OPEN_AND_UNRESOLVED_COUNTS_SEPARATE"
+    ],
+    "returns": "NET_PNL_AND_NET_R_AFTER_EXISTING_MODELED_CHARGES",
+    "probability": "DESCRIPTIVE_FREQUENCY_NOT_CALIBRATED_FORECAST",
+    "horizon": "UNTIL_EXECUTABLE_STOP_TARGET_OR_BEARISH_CROSS;NO_NEW_TIME_EXIT"
+  },
+  "reference": "SAME_CROSS_MARKET_SECTOR_AND_KNOWN_STOCK_COVERAGE_WITHOUT_STOCK_LEADERSHIP_GATE;DIAGNOSTIC_NOT_SECOND_CANDIDATE",
+  "config": {
+    "strategy": "SMA_CROSSOVER",
+    "mode": "INDEPENDENT",
+    "start": "2000-01-01",
+    "end": "2026-12-24",
+    "fast": 20,
+    "slow": 50,
+    "initial_cash": "100000",
+    "allocation_notional": "25000",
+    "stop_fraction": "0.05",
+    "target_fraction": "0.10",
+    "regime": "NONE",
+    "costs": [
+      "CENTRAL",
+      "HEAVY"
+    ],
+    "branches": [
+      "STOP_FIRST"
+    ]
+  },
+  "paths": "NATIVE_PRIMARY_EXISTING_ALTERNATE_LOW_RETAINED_SEPARATELY",
+  "stock_selection": "ALL500_NO_PF_SCREEN_OR_FUTURE_WINNER_SELECTION",
+  "periods": {
+    "EARLY_2000_2015": [
+      "2000-01-01",
+      "2015-12-31"
+    ],
+    "LATER_2016_2019": [
+      "2016-01-01",
+      "2019-12-31"
+    ],
+    "RECENT_2020_2026": [
+      "2020-01-01",
+      "2026-12-24"
+    ]
+  },
+  "periods_are": "ALREADY_VIEWED_DESCRIPTIVE_TIME_BUCKETS_NOT_FRESH_OOS",
+  "capital_scope": "INDEPENDENT_EPISODE_ACCOUNTS_NOT_SHARED_CASH",
+  "front_end_changes": false,
+  "live_orders": false,
+  "prospective_observation_active": false
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "EXPLORATORY_RAW_OHLC_PATTERN_EXTENSION",
+  "conditions": 14,
+  "forward_horizons": [
+    1,
+    5,
+    20,
+    60
+  ],
+  "all_results_retained": true,
+  "previous_history_already_inspected": true,
+  "parameter_optimization": false,
+  "actual_strategy_runs": 0,
+  "traditional_indicators": [],
+  "fresh_OOS": false
+}

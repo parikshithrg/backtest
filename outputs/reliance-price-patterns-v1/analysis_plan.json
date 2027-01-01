@@ -1,0 +1,34 @@
+{
+  "kind": "EXPLORATORY_PRICE_ONLY_DESCRIPTIVE_STUDY",
+  "symbol": "RELIANCE",
+  "universe": "ALL_STORED_NSE_HISTORY_NOT_LIFETIME_BSE_1978",
+  "inputs": "Onlysessiondatesanddailyclosingprices;novolume,noindicator,noMA/noRSI/noATR,noexistingstrategysignals",
+  "source_priority": "Pre2000storedNSECSV;2000oncurrentfrozennativeNSEpacket;retainoverlappingalternateCSVdifferences",
+  "bonus_unit_events": [
+    "2009-11-26",
+    "2017-09-07",
+    "2024-10-28"
+  ],
+  "segments": "Existing2006demerger/2020rights/2023demergerboundaries;1997observedbonusdiscontinuityuntimingverified;2000sourcejoin;returnwindowsnevercrossboundaries",
+  "families": [
+    "Dailyextremesandpeak-to-trough/recovery",
+    "Dailyshocksatminus3,minus5,plus3,plus5percent",
+    "Five-sessionmovesatminus10/plus10percent",
+    "Exactly3successiveup/downclosesfirststreakcompletion"
+  ],
+  "forward_horizons": [
+    1,
+    5,
+    20,
+    60
+  ],
+  "sampling": "Reportalleventsandcausalgreedynonoverlappingeventsforeachcondition/horizon;donotcountoverlappingreturnsasindependent",
+  "comparisons": "Unconditionaleligibleforwardreturnsforeachhorizonandperiod;threedescriptiveeraspre2010,2010to2019,2020onward",
+  "outcomes": "Netpricechangeonly;noexecution,costs,strategy,ortradeprofitclaim",
+  "maximum_drawdown": "Documentedbonusunit-neutralclosingpricepathwithinsegments;unknownnon-casheventpathsnotspliced",
+  "parameter_search": false,
+  "guaranteed_findings": false,
+  "minimum_patterns_requested": "Seek2or3honestdescriptivefindings;nullorcontradictorypatternsreported",
+  "historical_data_inspected": true,
+  "fresh_OOS": false
+}

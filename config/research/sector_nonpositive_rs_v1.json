@@ -1,0 +1,111 @@
+{
+  "schema": "ACTUAL_SECTOR200_NONPOSITIVE_RS_ENTRY_FILTER_V1",
+  "trial_id": "SECTOR_INDEX200_STOCK_CROSS20_50_LEADER_NONPOSITIVE_RS_V1",
+  "source_release": "outputs/sector-index-sma200-v1",
+  "diagnostic_release": "outputs/sector-year-relative-strength-v1",
+  "base_policy": "config/research/sector_index_sma200_v1.json",
+  "config": {
+    "strategy": "SMA_CROSSOVER",
+    "mode": "INDEPENDENT",
+    "start": "2000-01-01",
+    "end": "2026-12-24",
+    "fast": 20,
+    "slow": 50,
+    "initial_cash": "100000",
+    "allocation_notional": "25000",
+    "stop_fraction": "0.05",
+    "target_fraction": "0.10",
+    "regime": "NONE",
+    "costs": [
+      "CENTRAL",
+      "HEAVY"
+    ],
+    "branches": [
+      "STOP_FIRST"
+    ]
+  },
+  "only_rule_change": "ADD_SECTOR20_VS_NIFTY_SAME_ENDPOINT_GROWTH_FACTOR_RATIO_LE1_AT_SAVED_PRE_ENTRY_CLOSE",
+  "RS_horizon": "EXISTING20_SECTOR_OBSERVATIONS_SAME_AS_STOCK_SECTOR_LEADERSHIP",
+  "RS_threshold": "0_INCLUSIVE",
+  "comparison_books": {
+    "REFERENCE": "REPRODUCE_PREVIOUS_SECTOR200_SETUP_WITHOUT_RS_FILTER",
+    "SETUP": "PREVIOUS_SECTOR200_SETUP_AND_NONPOSITIVE_RS_ENTRY_FILTER"
+  },
+  "nifty_SMA200_gate": false,
+  "nifty_candidates": "data/backtest_refresh/datasets/50f9e98526cf8bbbcd9749550ed2a653f0eabed1ba12ce9ca9247dd5d920a003/benchmark_candidates.json",
+  "nifty_profile": "data/backtest_refresh/datasets/50f9e98526cf8bbbcd9749550ed2a653f0eabed1ba12ce9ca9247dd5d920a003/benchmark_profile.json",
+  "unknown_RS": "BLOCK_FILTERED_ENTRY_NO_ASOF_OR_FORWARD_FILL;BASELINE_UNCHANGED",
+  "source_clock": "EXACT_SAVED_SOURCE_SESSION_STRICTLY_BEFORE_NEXT_OBSERVED_OPEN",
+  "sector_sma_slope": "DESCRIPTIVE_ONLY_NOT_FILTER",
+  "unchanged": [
+    "raw_sources",
+    "universe",
+    "sector_mapping",
+    "stock20_50_crossover",
+    "sector_close_gt_200SMA",
+    "stock20_return_gt_sector20_return",
+    "sector20_endpoints",
+    "next_open_entry",
+    "100k_independent_episode_cash",
+    "25k_entry_budget",
+    "5pct_stop",
+    "10pct_target",
+    "bearish_cross_exit",
+    "STOP_FIRST",
+    "volume_capacity_and_opening_budget",
+    "verified_current_fees",
+    "CENTRAL0.1pct_HEAVY0.25pct_slippage",
+    "CENTRAL5_HEAVY10_observation_cash_release",
+    "all_native_and_alternate_LOW_paths"
+  ],
+  "actual_engine_resimulation": true,
+  "entry_filter_not_posthoc_subset": true,
+  "parameter_search": false,
+  "prior_history_and_RS_diagnostic_viewed": true,
+  "no_pristine_OOS": true,
+  "capital_scope": "INDEPENDENT_EPISODE_ACCOUNTS_NOT_SHARED_PORTFOLIO",
+  "fee_scope": "VERIFIED_CURRENT_ZERODHA_NSE_FEES_APPLIED_HISTORICALLY_NOT_ACTUAL_HISTORICAL_FEES",
+  "periods": {
+    "PRIOR_2020_2023": [
+      "2020-01-01",
+      "2023-12-31"
+    ],
+    "LATEST_2024_2026": [
+      "2024-01-01",
+      "2026-12-24"
+    ]
+  },
+  "all_entry_years": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "front_end_change": false,
+  "live_orders": false,
+  "prospective_active": false,
+  "opposite_sign_experiment": "outputs/sector-positive-rs-backtest-v1"
+}

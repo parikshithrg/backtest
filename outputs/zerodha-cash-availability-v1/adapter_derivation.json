@@ -1,0 +1,22 @@
+[
+  [
+    "def simulate_instruments(instruments,arm,scenario,branch,priority,*,config,cost_profile=None):",
+    "def simulate_instruments(instruments,arm,scenario,branch,priority,*,config,cost_profile=None,funding_calendar=None,allocation_mode=\"NOTIONAL_25K\"):"
+  ],
+  [
+    "    rules=RuntimeRules(config);",
+    "    if funding_calendar is None or cost_profile is None:raise ValueError(\"Explicit calendar and verified fees required\")\n    if allocation_mode not in (\"NOTIONAL_25K\",\"ALL_IN_25K\"):raise ValueError(\"Explicit capital case required\")\n    rules=RuntimeRules(config);"
+  ],
+  [
+    "            cash+=proceeds;due=credit_record(row.get('credit_dates',row['dates']),row.get('credit_index',row['index']),s)\n            claims.append(dict(symbol=symbol,amount=proceeds,due_session=due['due_session'],released=False,origin_session=row['session'],episode_id=row['episode_id']))",
+    "            cash+=proceeds;due=funding_calendar.sale_credit(entry['session'],row['session'],p['entry_notional'],entry['costs']['total'],gross,fee['total'])\n            spendable+=due['immediate_reuse']\n            if due['deferred_reuse']:\n                claims.append(dict(symbol=symbol,amount=due['deferred_reuse'],due_session=due['due_session'],released=False,origin_session=row['session'],episode_id=row['episode_id'],credit_category=due['category']))"
+  ],
+  [
+    "                fee=stress_cost((),day,q,price,s) if cost_profile is None else fill_fee('buy',q,price);",
+    "                if allocation_mode=='ALL_IN_25K':\n                    q=capped_quantity(q,price,SPEC['allocation_notional'],fill_fee)\n                    if q<=0:reject(symbol,day,'ALLOCATION_BELOW_ONE_SHARE_INCLUDING_FEES');continue\n                    notional=q*price\n                fee=stress_cost((),day,q,price,s) if cost_profile is None else fill_fee('buy',q,price);"
+  ],
+  [
+    "cash_credit_clock='CONCATENATED_RETAINED_STOCK_OBSERVATIONS_ACROSS_EPISODES_MODEL_ASSUMPTION'",
+    "cash_credit_clock='ZERODHA_GUIDED_EFFECTIVE_DATED_REUSE_SAME_BOTH_COSTS',allocation_mode=allocation_mode"
+  ]
+]

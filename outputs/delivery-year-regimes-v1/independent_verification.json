@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "source_pins_preserved": 559,
+  "independent_benchmark_date_checks": 6708,
+  "unchanged_closed_trade_checks": 5432,
+  "source_fill_clock_checks": 5660,
+  "annual_rows": 54,
+  "stock_regime_rows": 17000,
+  "stock_year_regime_rows": 14471,
+  "all_axis_year_stock_partitions_reconcile": true,
+  "engine_rerun": false,
+  "filter_resimulation": false,
+  "validated_edge": false
+}

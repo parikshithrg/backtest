@@ -1,0 +1,36 @@
+{
+  "kind": "READ_ONLY_DESCRIPTIVE_MULTIPLE_YEAR_CLASSIFICATION",
+  "source": "outputs/zerodha-allin-yearly-v1",
+  "allocation_mode": "ALL_IN_25K",
+  "initial_cash": "100000",
+  "entry_cap_including_charges": "25000",
+  "max_positions": 4,
+  "universe": 500,
+  "books": [
+    "NONPOSITIVE_RS",
+    "SECTOR200_LEADER"
+  ],
+  "cases": [
+    "CENTRAL_ASC",
+    "CENTRAL_DESC",
+    "HEAVY_ASC",
+    "HEAVY_DESC"
+  ],
+  "years": [
+    2024,
+    2025,
+    2026
+  ],
+  "primary_definition": "Atleast2SAMEcalendar-exityearswithclosednet>0ANDatleast1closeinEACHofall4cost/ordercases;alsofullperiodclosednet>0inall4cases",
+  "stricter_description": "PrimaryplusnoNEGATIVEannualclosednetinanycost/order/yearcell;no-tradeyearsarenotprofitableyears",
+  "alternative_description": "Atleast2profitableyearsinEACHcase,butyearintersectionmaybesmaller;reportseparatelynotprimary",
+  "sample_flag": "Inherited<20closedtradesisadministrativeSMALL_SAMPLE;zeroexplicitNO_CLOSED_TRADES;donotrelaxorclaimsufficiency",
+  "open_positions": "Retainannualandfullrunopens/markP&L;positiveclosednetnotcompleteeconomicoutcome",
+  "year2026": "Partialthrough24Dec2026",
+  "rules_changed": false,
+  "engine_rerun": false,
+  "new_strategy_trials": 0,
+  "ranking_selection_for_trading": false,
+  "prior_results_inspected": true,
+  "fresh_OOS": false
+}

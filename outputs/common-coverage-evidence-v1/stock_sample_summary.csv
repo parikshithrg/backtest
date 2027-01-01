@@ -1,0 +1,5 @@
+book,closed_profitable_both,closed_profitable_both_no_known_claims,that_group_min10_both,that_group_min20_both,that_group_still_open,max_min_closed_both,descriptive_only_not_admission
+LEADER_REFERENCE,144,104,59,17,5,41,True
+SECTOR200_LEADER,137,100,38,5,3,27,True
+POSITIVE_RS,128,99,12,0,0,20,True
+NONPOSITIVE_RS,134,121,2,0,4,12,True

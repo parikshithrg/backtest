@@ -1,0 +1,288 @@
+{
+  "report_date": "2026-12-29",
+  "timezone": "IST",
+  "scope": "ALL_TOP_LEVEL_RESEARCH_REPORTS_MODIFIED_TODAY_PLUS_CURRENT_WALKFORWARD",
+  "earlier_stages": [
+    {
+      "stage": "delivery-leadership-v1",
+      "report": "outputs/delivery-leadership-v1/REPORT.md",
+      "report_sha256": "ba61c0e139387f61d42aa7a630d17fceb5bd79b6a1f09906fdc3a2f183408540",
+      "report_modified_local": "2026-12-29T08:39:44.238630+05:30",
+      "test_logs": [
+        {
+          "path": "outputs/delivery-leadership-v1/tests.log",
+          "reported_tests": 20,
+          "pass_log": true,
+          "sha256": "639acb36f4133cbd5c662e03388ac2c5e14e2deb0bbf2c23c3976a670321544e"
+        }
+      ],
+      "summary.json": {
+        "path": "outputs/delivery-leadership-v1/summary.json",
+        "sha256": "d7ea48e61ebf4acc128e610149b7f1036db973b019a9cf49abbebc4f6f8f7789"
+      },
+      "independent_verification.json": {
+        "path": "outputs/delivery-leadership-v1/independent_verification.json",
+        "sha256": "d3e7c9ac03416afd586d8a6fc4462cd60f48efa6cad0676a7284a44c5f086306"
+      },
+      "receipt.json": {
+        "path": "outputs/delivery-leadership-v1/receipt.json",
+        "sha256": "194e46b3aca243a27a742e4b727552daa997ba1966ac1b7b9c6c90690ecdc04b"
+      }
+    },
+    {
+      "stage": "delivery-leadership-diagnostics-v1",
+      "report": "outputs/delivery-leadership-diagnostics-v1/REPORT.md",
+      "report_sha256": "4bb7c2d8e1b8b9a7c23efc1357185bbee6592f5aeab90bb5a530b5ffcc213e7f",
+      "report_modified_local": "2026-12-29T08:54:04.845136+05:30",
+      "test_logs": [
+        {
+          "path": "outputs/delivery-leadership-diagnostics-v1/tests.log",
+          "reported_tests": 6,
+          "pass_log": true,
+          "sha256": "50e134ad88668241e1068ceb0599ed2a534b7ffeb006143b8127979c72c324f0"
+        }
+      ],
+      "summary.json": {
+        "path": "outputs/delivery-leadership-diagnostics-v1/summary.json",
+        "sha256": "eab3878c516d5f8fc9284c50ca8ed9dfc0178567a8d0415d4456f0cb11d631a8"
+      },
+      "independent_verification.json": {
+        "path": "outputs/delivery-leadership-diagnostics-v1/independent_verification.json",
+        "sha256": "f69794a96f64767069c61202170a0612a053eb003cb11c5036a84a71c11dba73"
+      },
+      "receipt.json": {
+        "path": "outputs/delivery-leadership-diagnostics-v1/receipt.json",
+        "sha256": "2dc5ebf603c0eb9e31c861a407acf2c226f0950c99a01bddf69c9cbe107ac3fd"
+      }
+    },
+    {
+      "stage": "delivery-leadership-cost-corrected-v1",
+      "report": "outputs/delivery-leadership-cost-corrected-v1/REPORT.md",
+      "report_sha256": "66fbb5a6e5453c1b8860db65fa1d8cdd592b34d6850eb977d27cbc9958060888",
+      "report_modified_local": "2026-12-29T10:08:25.438598+05:30",
+      "test_logs": [
+        {
+          "path": "outputs/delivery-leadership-cost-corrected-v1/tests.log",
+          "reported_tests": 10,
+          "pass_log": true,
+          "sha256": "9f5999482ffd5c09421f6a84e21faf1fe45970d7e2491cc8b41a7f4a85da076f"
+        }
+      ],
+      "summary.json": {
+        "path": "outputs/delivery-leadership-cost-corrected-v1/summary.json",
+        "sha256": "1e36b94b6972afc5449b76d650b3169ea6909acce4dba28aca96a24724853cd7"
+      },
+      "independent_verification.json": {
+        "path": "outputs/delivery-leadership-cost-corrected-v1/independent_verification.json",
+        "sha256": "be56c72daf4e293d01649091feec523a3a65e542eafdf5ea125fd393efad5070"
+      },
+      "receipt.json": {
+        "path": "outputs/delivery-leadership-cost-corrected-v1/receipt.json",
+        "sha256": "49d43207d982fb95cab59fd8f18ebddd8eb36c09586752c3aa9b3c63a2ca8396"
+      }
+    },
+    {
+      "stage": "delivery-corrected-robustness-v1",
+      "report": "outputs/delivery-corrected-robustness-v1/REPORT.md",
+      "report_sha256": "31ba3969352bf8c02610fec2a0bebc7391e85fc9dffc451e0f73d93ad4221a6f",
+      "report_modified_local": "2026-12-29T10:25:25.201551+05:30",
+      "test_logs": [
+        {
+          "path": "outputs/delivery-corrected-robustness-v1/tests.log",
+          "reported_tests": 8,
+          "pass_log": true,
+          "sha256": "5acc300092d15358fbe16f70d0b25cb33912e93f0f1a12d1438ad13d134228a5"
+        }
+      ],
+      "summary.json": {
+        "path": "outputs/delivery-corrected-robustness-v1/summary.json",
+        "sha256": "d9a119c5377995a4cd9e458cbb056e0999188e02903081d95e73b4d249356f96"
+      },
+      "independent_verification.json": {
+        "path": "outputs/delivery-corrected-robustness-v1/independent_verification.json",
+        "sha256": "447508a3cbf380a7d4aab99fac61bf27059c2a5d618967550ece1fbaee226104"
+      },
+      "receipt.json": {
+        "path": "outputs/delivery-corrected-robustness-v1/receipt.json",
+        "sha256": "406efbbe9a570ea91d2b35410f40d50443d9d00a290ee86c0e3df21b3e5b0977"
+      }
+    },
+    {
+      "stage": "delivery-latest-losses-v1",
+      "report": "outputs/delivery-latest-losses-v1/REPORT.md",
+      "report_sha256": "57736b53fad3f3c9042877bf7ca6af244e9d21f782aa1ba0784eef1a0766c249",
+      "report_modified_local": "2026-12-29T11:24:30.480695+05:30",
+      "test_logs": [
+        {
+          "path": "outputs/delivery-latest-losses-v1/tests.log",
+          "reported_tests": 8,
+          "pass_log": true,
+          "sha256": "f5aa824e1d3f5a0e349d1ba32838435df8d067258616e6e9a7c06bb2441030c2"
+        }
+      ],
+      "summary.json": {
+        "path": "outputs/delivery-latest-losses-v1/summary.json",
+        "sha256": "3122195eb837d6ee28ab93a6fa55c794c3692dca6d3bd441643b8361c32eeeb6"
+      },
+      "independent_verification.json": {
+        "path": "outputs/delivery-latest-losses-v1/independent_verification.json",
+        "sha256": "869ce1dab7a6d99e623eb41ef3f50a7b738a4343789ae781e52fe2ed6fbfd7da"
+      },
+      "receipt.json": {
+        "path": "outputs/delivery-latest-losses-v1/receipt.json",
+        "sha256": "b8fbb571c78857969bdd7d944aa35e931e89c35f5ebf4dd31d5962a18ce622a0"
+      }
+    },
+    {
+      "stage": "delivery-year-regimes-v1",
+      "report": "outputs/delivery-year-regimes-v1/REPORT.md",
+      "report_sha256": "d05a875b2535c6949135ebf950b7b5c4055c05001bb7ff9125727d0028a1f228",
+      "report_modified_local": "2026-12-29T11:35:02.824923+05:30",
+      "test_logs": [
+        {
+          "path": "outputs/delivery-year-regimes-v1/tests.log",
+          "reported_tests": 9,
+          "pass_log": true,
+          "sha256": "d1ec97d2bab861cfa9aac6215bb1c3a9ad05ba2e1764b29d2cc2bccb3698a448"
+        }
+      ],
+      "summary.json": {
+        "path": "outputs/delivery-year-regimes-v1/summary.json",
+        "sha256": "3d31685166c408688653052e597dd4cb365260ff6410367ea8492aa88a35eb92"
+      },
+      "independent_verification.json": {
+        "path": "outputs/delivery-year-regimes-v1/independent_verification.json",
+        "sha256": "daae7c600b82b002ef2a874d6973c9cf18b956b0d853636afc42308f4be77d66"
+      },
+      "receipt.json": {
+        "path": "outputs/delivery-year-regimes-v1/receipt.json",
+        "sha256": "ebc675d37192bcccc0c8fe1c75b86eec5d9c342499ebcca6b1a382eb398c37e8"
+      }
+    },
+    {
+      "stage": "sector-index-sma200-v1",
+      "report": "outputs/sector-index-sma200-v1/REPORT.md",
+      "report_sha256": "0c27323d2935cf717cb852c5e3373de59158a39128be7fc77114ebf9006cbe53",
+      "report_modified_local": "2026-12-29T12:14:08.271357+05:30",
+      "test_logs": [
+        {
+          "path": "outputs/sector-index-sma200-v1/gate-tests.log",
+          "reported_tests": 9,
+          "pass_log": true,
+          "sha256": "e68ceba2928f117a015d82cafc47729a3f7eb87566db792055d6925c3c1605f6"
+        },
+        {
+          "path": "outputs/sector-index-sma200-v1/cost-tests.log",
+          "reported_tests": 10,
+          "pass_log": true,
+          "sha256": "9f5999482ffd5c09421f6a84e21faf1fe45970d7e2491cc8b41a7f4a85da076f"
+        }
+      ],
+      "summary.json": {
+        "path": "outputs/sector-index-sma200-v1/summary.json",
+        "sha256": "ae83cb4bb4e8c7e5c06edc325ad715961a5cf6bf37b07d92ccd6f82c21628865"
+      },
+      "independent_verification.json": {
+        "path": "outputs/sector-index-sma200-v1/independent_verification.json",
+        "sha256": "27312c1be3815ef12b8484dd251deb8c797bfd57457b0b3773ed21d82fd1c1ca"
+      },
+      "receipt.json": {
+        "path": "outputs/sector-index-sma200-v1/receipt.json",
+        "sha256": "f096445ded14349275dd724455177f7510ae7db333f22047a301b8cee6de7440"
+      }
+    },
+    {
+      "stage": "sector-year-relative-strength-v1",
+      "report": "outputs/sector-year-relative-strength-v1/REPORT.md",
+      "report_sha256": "e6695e9635449833fa815a1b4f45bd93992e09d55bde7a05d4c9e63daa78dd14",
+      "report_modified_local": "2026-12-29T14:47:01.146696+05:30",
+      "test_logs": [
+        {
+          "path": "outputs/sector-year-relative-strength-v1/tests.log",
+          "reported_tests": 8,
+          "pass_log": true,
+          "sha256": "3f84aa411e9b9cb2db7675192847ddb18d62670ea6e5cb9144f8603551ff4620"
+        }
+      ],
+      "summary.json": {
+        "path": "outputs/sector-year-relative-strength-v1/summary.json",
+        "sha256": "4ceb44da71aa791af0581aca1a50b6f68d3639111c3edbed181cf3d967c181a5"
+      },
+      "independent_verification.json": {
+        "path": "outputs/sector-year-relative-strength-v1/independent_verification.json",
+        "sha256": "3f2bc9cc96f527809f4382b1822e574330bafbf381626590ee39867919a45b3f"
+      },
+      "receipt.json": {
+        "path": "outputs/sector-year-relative-strength-v1/receipt.json",
+        "sha256": "59fb73a5747ee23c1c656558f4f35fdc3c7527aadd1e6f5e04b0804d0620aa1e"
+      }
+    },
+    {
+      "stage": "sector-positive-rs-backtest-v1",
+      "report": "outputs/sector-positive-rs-backtest-v1/REPORT.md",
+      "report_sha256": "da0e5a3433d1d0ce9d5d6b4dc16df6a78b384d62f4e867fd21c9a10f8269c9e8",
+      "report_modified_local": "2026-12-29T16:46:28.672050+05:30",
+      "test_logs": [
+        {
+          "path": "outputs/sector-positive-rs-backtest-v1/filter-tests.log",
+          "reported_tests": 8,
+          "pass_log": true,
+          "sha256": "a4b51e4395af3a0fc0919e73211e6ba660fb338465a76831afc8691409604387"
+        },
+        {
+          "path": "outputs/sector-positive-rs-backtest-v1/cost-tests.log",
+          "reported_tests": 10,
+          "pass_log": true,
+          "sha256": "75866ce60c2b441b50f89ee155b4da9bff57b2b7c25d2e5b41d40d11a95b8fc9"
+        }
+      ],
+      "summary.json": {
+        "path": "outputs/sector-positive-rs-backtest-v1/summary.json",
+        "sha256": "5a86ffb2dbb51a0f25bd7d67b8616351ac00a4dea20846946519f2276bc9d154"
+      },
+      "independent_verification.json": {
+        "path": "outputs/sector-positive-rs-backtest-v1/independent_verification.json",
+        "sha256": "bef7ed84c5172b49565bcf7e6f6f5808693ba9e7047c80860c36cc703b0718df"
+      },
+      "receipt.json": {
+        "path": "outputs/sector-positive-rs-backtest-v1/receipt.json",
+        "sha256": "f2fb074c3866f7759eeefb4e88e7ac6166e24ddc297a5882608780049560d7a6"
+      }
+    },
+    {
+      "stage": "sector-nonpositive-rs-backtest-v1",
+      "report": "outputs/sector-nonpositive-rs-backtest-v1/REPORT.md",
+      "report_sha256": "e6d9f013ac3c916e945b398d69256469c09176d5a9439fc439eb87c42e010812",
+      "report_modified_local": "2026-12-29T16:54:35.897487+05:30",
+      "test_logs": [
+        {
+          "path": "outputs/sector-nonpositive-rs-backtest-v1/filter-tests.log",
+          "reported_tests": 9,
+          "pass_log": true,
+          "sha256": "ad183aa492c41439a0fb4bacf16fa8511b350b9e03a995b926124e0f6c0a8699"
+        },
+        {
+          "path": "outputs/sector-nonpositive-rs-backtest-v1/cost-tests.log",
+          "reported_tests": 10,
+          "pass_log": true,
+          "sha256": "9f5999482ffd5c09421f6a84e21faf1fe45970d7e2491cc8b41a7f4a85da076f"
+        }
+      ],
+      "summary.json": {
+        "path": "outputs/sector-nonpositive-rs-backtest-v1/summary.json",
+        "sha256": "017bea21abc26da8376ceb00797cbc65674193bde2df5de932d2d8b5e3b0037c"
+      },
+      "independent_verification.json": {
+        "path": "outputs/sector-nonpositive-rs-backtest-v1/independent_verification.json",
+        "sha256": "f40a77a8ef49fa2b92ce1d68e4202403d5801f2be901ad0c9c283a85a55d404b"
+      },
+      "receipt.json": {
+        "path": "outputs/sector-nonpositive-rs-backtest-v1/receipt.json",
+        "sha256": "83b60415e5786c7413b4ee065e966cd4b14c8f5daf3d97f5db4f0d7db0dc3bda"
+      }
+    }
+  ],
+  "current_stage": "nonpositive-rs-walkforward-v1",
+  "report_scope_expansion": "Two early-morning original-fee setup/diagnostic reports were discovered by date inventory in addition to the eight listed in the pre-run plan. This expands reporting only, not the frozen experiment or strategy.",
+  "counts_are_repeated_stage_fixtures_not_unique_statistical_tests": true
+}

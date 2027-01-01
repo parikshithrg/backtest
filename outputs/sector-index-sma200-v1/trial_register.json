@@ -1,0 +1,20 @@
+{
+  "trial_id": "SECTOR_INDEX200_STOCK_CROSS20_50_LEADER_V1",
+  "requested_by_user": true,
+  "entry_filters": "ACTUAL_SECTOR_ABOVE200_AND_STOCK_GT_SECTOR20_WITH_STOCK_CROSS20_50",
+  "nifty50_gate": false,
+  "old_peer_gate_removed": true,
+  "matched_control": true,
+  "actual_engine_resimulation": true,
+  "stock_universe": 500,
+  "parameter_variants": 1,
+  "cost_cases": [
+    "CENTRAL",
+    "HEAVY"
+  ],
+  "stock_selection_optimized": false,
+  "prior_history_viewed": true,
+  "prior_multiplicity_corrections_do_not_certify_this_hypothesis": true,
+  "validated_edge": false,
+  "live_orders": false
+}

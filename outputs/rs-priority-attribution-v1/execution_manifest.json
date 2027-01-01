@@ -1,0 +1,14 @@
+{
+  "code_sha256": {
+    "docs/RS_PRIORITY_ATTRIBUTION.md": "6f15949146cb53939df89c9db80f90d70e5eeb927edf1fb52a8ceca538f65ff1",
+    "scripts/analyse_rs_priority.py": "e58ef59134e2c440ff2910f6fd4f92b980c6c0ba15c365bfb2a4318d493386bf",
+    "scripts/report_rs_priority.py": "f180066ca1b1c255cd7ce35f1a24eebac702ae415162b52e89f219de394f804c",
+    "scripts/verify_rs_priority.py": "97621b95f17928506deadc03dcc0422c9cecaab623cd1d8e08220e8b1d3c0171",
+    "tests/test_rs_priority_attribution.py": "ccc688ad61fc55917987a1a6f2d345bd76d91d6565a6ed2fb150235f1d56dd6f"
+  },
+  "economic_engine_reruns": 0,
+  "independent_verification": "independent_verification.json",
+  "new_source_fetches": 0,
+  "parent_receipt_sha256": "89adff98c28ea1e661c6884c79ef844b5caaf8da60e62cfa89c2dd38996e035b",
+  "tests": "11 attribution known-answer tests PASS"
+}

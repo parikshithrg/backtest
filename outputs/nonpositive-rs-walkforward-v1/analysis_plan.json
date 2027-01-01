@@ -1,0 +1,24 @@
+{
+  "scope": "ACTUAL_EARLIER_ONLY_STOCK_SELECTION_WALKFORWARD_AND_FIXED_ROBUSTNESS",
+  "policy": "config/research/sector_nonpositive_rs_walkforward_v1.json",
+  "policy_sha256": "541fd2ee1d0051a97b0d416361a792483620e3dd407710fc4402357b85e9a722",
+  "source_pins": 5181,
+  "workers": 4,
+  "all500_stocks_and_all11_test_years": true,
+  "primary_min5_explicitly_exploratory": true,
+  "strict_min20_kept": true,
+  "underlying_setup_unchanged": true,
+  "selection_schedules_same_for_both_costs": true,
+  "baseline_replay_required": true,
+  "no_future_exit_training_or_future_claim_exclusion": true,
+  "session_stages": [
+    "delivery-leadership-cost-corrected-v1",
+    "delivery-corrected-robustness-v1",
+    "delivery-latest-losses-v1",
+    "delivery-year-regimes-v1",
+    "sector-index-sma200-v1",
+    "sector-year-relative-strength-v1",
+    "sector-positive-rs-backtest-v1",
+    "sector-nonpositive-rs-backtest-v1"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "READ_ONLY_SHARED_PRIORITY_ATTRIBUTION_V1",
+  "created_utc": "2026-12-30T08:29:52.044939+00:00",
+  "source_release": "outputs/nonpositive-rs-shared-2024-v1",
+  "pairs": "Both setups xCENTRAL/HEAVY; compare savedASC andDESC within each fixed cost; focus NONPOSITIVE_RS_HEAVY",
+  "scope": "No strategy reruns, new fills, new parameters, ranking, dates, source repair or feature expansion",
+  "attribution_key": [
+    "symbol",
+    "entry_session"
+  ],
+  "decomposition": [
+    "Common closed entries exact financial identity or explicit mismatch",
+    "ASC-only andDESC-only closed and open entries",
+    "Stock and trade closed-net contributions;ordinary open mark contribution separately",
+    "Gross afterfill and fee differences",
+    "Exit-year and daily account-gap buildup"
+  ],
+  "execution_trace": "Replay recorded fills/credit releases and decision phase only, not prices or strategy. Opening exits precede new entries; entry provisional delivery fees must be used until actualsame-day fee adjustment. Intraday sales never finance earlier open entries. Match rejected entries to actual other-case reasons; distinguish already held orsame-dayexit from cash/slot rejection.",
+  "causal_limit": "Direct mechanical firstcompetition is identified when both pre-entry account states match; later gaps are observed path-dependent effects across whole saved simulations, not additive standalone intervention estimates",
+  "diagnostic_examples": "First differing admission for eachpair; largest10absolute stock and trade contribution deltas, retain all positive/negative cases in CSV. No exantecandidate selection or significance claims.",
+  "already_inspected": "Prior report and first divergence dates plusheavycommon-entry count inspected before this read-only grouping; this is not blinded/confirmatory research",
+  "small_samples": "Keep source flags and at most4closed per individual stock/case; no ticker admission",
+  "existing_decision": "RETIRE_SETUP_CANDIDATE remains; do not select descending priority retrospectively",
+  "engine_rerun": false,
+  "rules_changed": false,
+  "new_selection": false,
+  "fresh_OOS": false,
+  "validated_edge": false
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "source_pins_preserved": 531,
+  "stock_findings": 500,
+  "source_closed_trade_checks": 5432,
+  "prior_year_rows_reconciled": 27000,
+  "stock_period_rows": 6000,
+  "pending_entries": 228,
+  "latest_losing_trade_rows": 1101,
+  "rules_changed": false,
+  "engine_rerun": false,
+  "frontend_changed": false
+}

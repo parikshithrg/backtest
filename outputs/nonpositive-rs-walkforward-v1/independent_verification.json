@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "source_pins_preserved": 5184,
+  "independent_annual_stock_selection_checks": 11000,
+  "selected_buy_clock_and_earlier_selection_checks": 113,
+  "baseline_trade_records": 2334,
+  "baseline_exact_financial_paths": 14796,
+  "all_path_trade_accounts": 2446,
+  "all_path_fills": 4974,
+  "stock_year_rows": 33000,
+  "stock_robustness_rows": 3000,
+  "strict20_actual_trades": 0,
+  "training_exit_and_claim_dates_strictly_before_cutoff": true,
+  "selection_same_for_both_cost_cases": true,
+  "all_cash_audits": "PASS",
+  "underlying_rules_unchanged": true,
+  "fresh_OOS": false,
+  "validated_edge": false
+}

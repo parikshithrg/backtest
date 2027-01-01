@@ -1,0 +1,31 @@
+{
+  "artifacts": {
+    "REPORT.md": "4d34d9f3adc8100ec10ec80c9ac3f5e5a7a39734fcb21cb9b43f346121fca162",
+    "analysis_plan.json": "888cc9e919b3e59028f20e231e057305cd651a08f42a3fa8b95b233c8366cad3",
+    "daily_account_gap.csv": "9f7a914a4cdb3926f728f464788b5c5d0018dd489cfd9a28d06379b563253ff4",
+    "divergent_entry_reasons.csv": "17426ee216515a161f5e68273574f85e3f162909c03368e573118aaa157a0da0",
+    "entry_phase_trace.csv": "897311b6111f99c55976f2e1d1504919b3b568f9c2d77c4ee8eb15d20d3c1a16",
+    "execution_manifest.json": "801cf799654bce9a76a9b730671c656ad72e91ec85dbbcf439060416423fa4a9",
+    "first_divergence.csv": "52ae2384740c16852d15621ffd611cfb1e7d8a992b6db5e5ac0efd3ef86cdaa3",
+    "heavy_candidate_stock_drivers.csv": "d23635bd16712547afea6a9fa5876c0a35e10d5234c962f279303f91ff905ee2",
+    "heavy_candidate_trade_drivers.csv": "56493034f4f0cb1b9fb44912d63ac9afa90943c272123ce467c9c4f12abf1565",
+    "independent_verification.json": "b06f75c4c8a721ac1a39e9ae312d0169ae1406567e10eb0a8f042a19bcc4b67d",
+    "input_capsule.tar.gz": "2b982cbaf45990d7f3cbcec7c8f5b54282172896308f6d27217336b0adc43f00",
+    "opening_account_states.csv": "5772b8473959609fb8d41ce0d8fcf53bf5c8fa7dbaab0d427e2563f573ae8ef0",
+    "pair_summary.csv": "6c4ce15a6c3add643eb0cb34c90e6150b853bd0410b6cb1c68fdefcee956e745",
+    "preservation_pins.json": "be3fcbc53d3bfd736335bad2a9d363f4438d5ffab1404232b8c70f36080cdfdc",
+    "priority_gap_by_exit_year.csv": "2955f6a2ed7e400467b99353c140a8b5ef6db2f83905267af6bdcf72ab15423a",
+    "publication_checks.json": "af2bdd73138bbb7e81316c38715b09de1b9b2f935417c445de38ab4790e1c1df",
+    "run.log": "bc7eaf4042a14c8a00ca422e35caeb515a6c055ff7d832d986174dc7fa98ae7a",
+    "stock_contributions.csv": "e7fbefb19179de42f8429285c78dc8f55feb1cbb6404456eda67d39cc22d5f77",
+    "summary.json": "2bbda1f228d224c9d3f8d966a627cf2866b58a89c6be7775f3d73fb0aa3ed637",
+    "tests.log": "34a82a30511a2175a5286cff0751874e9220ce5fb08cab87b09cc04e220f6b31",
+    "trade_contributions.csv": "4e767457d91cf1eb1988df1be75ed50ed00faf32c7969e988ab435fe2d4e59e4",
+    "trade_set_partitions.csv": "5e6f7049c15f10e5bfc34a0c7ae323083a655b47a372be75aad0f6655932f89b",
+    "trial_register.json": "34a5e85a8ff08747697a77cbef9adf29986975eb484e6ce4a7dabed2303ee03d",
+    "verification.log": "0cf3aa7fb08cab477425f4e781fdd9470f81d07929363cc8693ac52f86b071ff"
+  },
+  "kind": "READ_ONLY_ATTRIBUTION",
+  "retirement_decision_unchanged": true,
+  "status": "COMPLETE"
+}

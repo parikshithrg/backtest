@@ -1,0 +1,68 @@
+[
+  {
+    "book": "REFERENCE",
+    "cost": "CENTRAL",
+    "stocks_with_closed_trades": 465,
+    "filled_entries": 4618,
+    "closed_trades": 4437,
+    "target_exits": 1563,
+    "stop_exits": 2493,
+    "trend_exits": 381,
+    "open_entries": 12,
+    "unresolved_entries": 169,
+    "unresolved_stocks": 105,
+    "descriptive_PF_gt1_min20_stocks": 3,
+    "descriptive_candidate_symbols": [
+      "ABB",
+      "HINDUNILVR",
+      "LT"
+    ]
+  },
+  {
+    "book": "REFERENCE",
+    "cost": "HEAVY",
+    "stocks_with_closed_trades": 466,
+    "filled_entries": 4604,
+    "closed_trades": 4421,
+    "target_exits": 1527,
+    "stop_exits": 2521,
+    "trend_exits": 373,
+    "open_entries": 12,
+    "unresolved_entries": 171,
+    "unresolved_stocks": 111,
+    "descriptive_PF_gt1_min20_stocks": 1,
+    "descriptive_candidate_symbols": [
+      "ABB"
+    ]
+  },
+  {
+    "book": "SETUP",
+    "cost": "CENTRAL",
+    "stocks_with_closed_trades": 457,
+    "filled_entries": 2833,
+    "closed_trades": 2720,
+    "target_exits": 971,
+    "stop_exits": 1638,
+    "trend_exits": 111,
+    "open_entries": 9,
+    "unresolved_entries": 104,
+    "unresolved_stocks": 77,
+    "descriptive_PF_gt1_min20_stocks": 0,
+    "descriptive_candidate_symbols": []
+  },
+  {
+    "book": "SETUP",
+    "cost": "HEAVY",
+    "stocks_with_closed_trades": 459,
+    "filled_entries": 2827,
+    "closed_trades": 2712,
+    "target_exits": 955,
+    "stop_exits": 1654,
+    "trend_exits": 103,
+    "open_entries": 8,
+    "unresolved_entries": 107,
+    "unresolved_stocks": 83,
+    "descriptive_PF_gt1_min20_stocks": 0,
+    "descriptive_candidate_symbols": []
+  }
+]

@@ -1,0 +1,1 @@
+{"kind":"REPORTING_INPUT_ELIGIBILITY_FIX_BEFORE_PUBLICATION","reason":"Daily shocks need one prior close, five-session moves need five, and three-day streaks need three changes. Initial shared five-bar minimum unnecessarily omitted early daily/streak observations. No outcome-based threshold change.","prior_attempt":"initial_common_five_bar_eligibility.tar.gz"}

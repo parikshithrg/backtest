@@ -1,0 +1,6 @@
+criterion,evidence,pass_under_model
+No unresolved locks or stale final active marks,0locks/0stale in all8cases;14ordinary open positions across alternative accounts,True
+Positive model account change in every cost/priority case,HEAVY/SYMBOL_ASC loses3775.23;do not select DESC because it won,False
+Candidate improves matched comparator in every case,All4matched differences positive,True
+Candidate drawdown no worse than comparator in every case,All4matched drawdowns lower,True
+At least20account closes and2active recentyears per candidate case,99–128closed across3years;NOT individual-stock validation,True

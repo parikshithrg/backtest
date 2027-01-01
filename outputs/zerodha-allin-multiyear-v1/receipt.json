@@ -1,0 +1,23 @@
+{
+  "artifacts": {
+    "REPORT.md": "b578810d5b5ec7a96e6d983c023b24c79881dedecc215703aa4f4ae53fb12654",
+    "all_stock_case_results.csv": "23d3c60cefed27992bc6caabd355679278f06d66eccc98d82aa8438c9a3e6a8c",
+    "all_stock_classifications.csv": "cc9a74da23f006303a3209c0401b9524ac3cb917a5eaad143affeebaf0336328",
+    "analysis_plan.json": "e7a480426df816012290ffd2b55d8b301d9c640f31714cd473b745688a871447",
+    "common_year_matches.csv": "21e786694ab4c8f73e385b9b20a2dfac3390a6f1ad539bab14614352fd892580",
+    "common_year_matches_trades.csv": "5e0f1644ae434941b72582f5ea279e1decf841bf03bab3041e247244fd5c4e5f",
+    "common_year_matches_yearly.csv": "0f2b89a4cd1b48bfd0772d6d79cc93ea660d485189abc19d6988dc37f96ee404",
+    "execution_manifest.json": "296a3b8530a5ce5ade7834a5a13f8c575ae08d05e77ca9b250d9d8c8ed35b5b8",
+    "input_capsule.tar.gz": "744b01a5a31fe11d0278d650c377dc4d6f52b82aa758de803682091bb9c33fdd",
+    "nonmatching_years_near_cases.csv": "37f7aa1bb046f39ea0de2fca2a4355b00a303986d529093f02b1c6b2dbb94def",
+    "preservation_pins.json": "4be96ffe7e5c40f2fa2a585c4802243a2308767459eb7c9f00d8b10ae88e23ad",
+    "run.log": "01eec38dd566bb17710435a1c5d7e9aad71ad509e19794edba479decba6d2d5b",
+    "summary.json": "632da5c1b07d465c10b5764cba7c6559b2fb98f3afc8bab2199de4df0521155f",
+    "trial_register.json": "3f7a9535cd36b7d0bc7721104bf9d86993fd6fa89a58aec89f0a1be03a46c601",
+    "verification.json": "49ff51e35800d6f482748cdbf9661b2200e5d57e6fca40cc9f3a07a7a5d810bf",
+    "verification.log": "ee213185c3d70d4ad0b7e4ed87aa83b5d131129ede58c0d21d8afda2363a580f"
+  },
+  "engine_rerun": false,
+  "status": "COMPLETE_VERIFIED_DESCRIPTIVE_CLASSIFICATION",
+  "strategy_rules_unchanged": true
+}

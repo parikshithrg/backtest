@@ -1,0 +1,5 @@
+book,closed_trades,cost,descriptive_PF_gt1_min20_stocks,descriptive_candidate_symbols,filled_entries,open_entries,stocks_with_closed_trades,stop_exits,target_exits,trend_exits,unresolved_entries,unresolved_stocks
+REFERENCE,4437,CENTRAL,3,"[""ABB"", ""HINDUNILVR"", ""LT""]",4618,12,465,2493,1563,381,169,105
+REFERENCE,4421,HEAVY,1,"[""ABB""]",4604,12,466,2521,1527,373,171,111
+SETUP,2720,CENTRAL,0,[],2833,9,457,1638,971,111,104,77
+SETUP,2712,HEAVY,0,[],2827,8,459,1654,955,103,107,83

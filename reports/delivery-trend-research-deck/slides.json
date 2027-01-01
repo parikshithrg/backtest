@@ -1,0 +1,1608 @@
+[
+  {
+    "title": "Main findings",
+    "kind": "text",
+    "body": [
+      "The corrected nonpositive sector RS setup earns positive full-period account changes in all four cost and priority cases.",
+      "GLAND and WHIRLPOOL have positive closed net in the same two exit years across all four cases. The comparator adds ZENSARTECH.",
+      "Each matching stock has only two or three closes per case. Every match needs partial 2026 for its second common profitable year.",
+      "No stock has positive closed net in both completed years, 2024 and 2025, under all four cases."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/summary.json",
+      "outputs/zerodha-cash-availability-v1/summary.json"
+    ],
+    "number": 2,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/summary.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/summary.json"
+    ]
+  },
+  {
+    "title": "Research questions",
+    "kind": "text",
+    "body": [
+      "Does sector strength plus stock leadership produce useful delivery trend trades?",
+      "Does the nonpositive sector RS gate improve the sector-200 leadership comparator under shared capital?",
+      "Which individual stocks remain profitable when costs rise and alphabetical priority reverses?",
+      "Does full-period profit repeat in the same calendar years, with adequate trade samples?"
+    ],
+    "note": "This deck reports the existing experiments. It introduces no new strategy, stock admission or test.",
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/REPORT.md"
+    ],
+    "number": 3,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/REPORT.md"
+    ]
+  },
+  {
+    "title": "Data and evaluation window",
+    "kind": "text",
+    "body": [
+      "Universe: 500 stocks from the frozen current Nifty 500 research universe. Historical membership is a retained limitation.",
+      "Accounts start flat with \u20b91,00,000 on 1 January 2024. Pre-2024 history remains available for indicator warmup.",
+      "Evaluation ends on 24 December 2026. Treat 2026 as partial wherever it appears.",
+      "Use saved daily research inputs and pre-entry flags. This deck reports these saved accounts without extending history."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/analysis_plan.json",
+      "outputs/zerodha-allin-yearly-v1/analysis_plan.json"
+    ],
+    "number": 4,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/analysis_plan.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-yearly-v1/analysis_plan.json"
+    ]
+  },
+  {
+    "title": "The two frozen setups",
+    "kind": "table",
+    "headers": [
+      "Rule",
+      "Sector-200 comparator",
+      "Nonpositive sector RS"
+    ],
+    "rows": [
+      [
+        "Stock signal",
+        "Fresh SMA20 / SMA50 bullish cross",
+        "Same"
+      ],
+      [
+        "Sector trend",
+        "Sector index above SMA200",
+        "Same"
+      ],
+      [
+        "Stock leadership",
+        "Stock 20-session return > sector return",
+        "Same"
+      ],
+      [
+        "Sector RS versus Nifty",
+        "No sign restriction",
+        "Sector relative growth \u2264 1"
+      ]
+    ],
+    "note": "The comparator is SECTOR200_LEADER. The candidate is NONPOSITIVE_RS. Both use the same saved, causally dated inputs.",
+    "widths": [
+      250,
+      470,
+      416
+    ],
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/REPORT.md",
+      "config/research/sector_nonpositive_rs_v1.json"
+    ],
+    "subtitle": "",
+    "number": 5,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/REPORT.md",
+      "/home/parikshith/Documents/Backtests/config/research/sector_nonpositive_rs_v1.json"
+    ]
+  },
+  {
+    "title": "Entry eligibility and information timing",
+    "kind": "text",
+    "body": [
+      "The signal uses completed-session information before the entry date. Entry executes at the next observed opening quote.",
+      "Sector RS compares the sector and Nifty over the same 20-session endpoints. Nonpositive RS means the sector growth ratio is no greater than Nifty growth.",
+      "Unknown inputs remain blocked. The study retains the exact saved pre-entry permissions for both setups.",
+      "Current membership, provider adjustment history and historical publication evidence still carry review flags."
+    ],
+    "note": "Sector RS = (sector end / sector start) \u00f7 (Nifty end / Nifty start) \u2212 1.",
+    "sources": [
+      "outputs/sector-nonpositive-rs-backtest-v1/REPORT.md",
+      "outputs/zerodha-cash-availability-v1/analysis_plan.json"
+    ],
+    "number": 6,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/sector-nonpositive-rs-backtest-v1/REPORT.md",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/analysis_plan.json"
+    ]
+  },
+  {
+    "title": "Execution and exits",
+    "kind": "table",
+    "headers": [
+      "Item",
+      "Frozen convention"
+    ],
+    "rows": [
+      [
+        "Entry",
+        "Next observed open with adverse modeled slippage"
+      ],
+      [
+        "Stop / target",
+        "5% stop and 10% target from entry basis"
+      ],
+      [
+        "Trend exit",
+        "Bearish SMA crossover intent exits at an eligible open"
+      ],
+      [
+        "Ambiguous daily bar",
+        "STOP_FIRST when stop and target both touch"
+      ],
+      [
+        "Operational safeguards",
+        "Whole shares, prior-volume proxy cap, source-boundary locks"
+      ]
+    ],
+    "note": "Immediate sellability from entry remains the approved modeling assumption. Daily OHLC cannot certify the actual intraday sequence.",
+    "widths": [
+      300,
+      836
+    ],
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/analysis_plan.json",
+      "outputs/zerodha-cash-availability-v1/REPORT.md"
+    ],
+    "subtitle": "",
+    "number": 7,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/analysis_plan.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/REPORT.md"
+    ]
+  },
+  {
+    "title": "Capital and allocation",
+    "kind": "table",
+    "headers": [
+      "Setting",
+      "Primary case in this report"
+    ],
+    "rows": [
+      [
+        "Initial shared cash",
+        "\u20b91,00,000"
+      ],
+      [
+        "Maximum entry outlay",
+        "\u20b925,000 including provisional entry charges"
+      ],
+      [
+        "Maximum simultaneous positions",
+        "4"
+      ],
+      [
+        "Sizing",
+        "Prior-close whole-share upper bound, reduced for fees as needed"
+      ],
+      [
+        "Financing and resets",
+        "No borrowing, no annual or mid-study cash reset"
+      ]
+    ],
+    "note": "The \u20b925,000 limit applies at entry. Profitable holdings may subsequently grow above that market value. Four positions are possible, not compulsory.",
+    "widths": [
+      360,
+      776
+    ],
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/analysis_plan.json"
+    ],
+    "subtitle": "",
+    "number": 8,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/analysis_plan.json"
+    ]
+  },
+  {
+    "title": "Four scenarios per setup",
+    "kind": "table",
+    "headers": [
+      "Cost case",
+      "Opening priority",
+      "Slippage",
+      "Cash availability"
+    ],
+    "rows": [
+      [
+        "Central",
+        "Ascending symbols",
+        "0.10% adverse",
+        "Same corrected broker-guided rules"
+      ],
+      [
+        "Central",
+        "Descending symbols",
+        "0.10% adverse",
+        "Same"
+      ],
+      [
+        "Higher",
+        "Ascending symbols",
+        "0.25% adverse",
+        "Same"
+      ],
+      [
+        "Higher",
+        "Descending symbols",
+        "0.25% adverse",
+        "Same"
+      ]
+    ],
+    "note": "Two setups produce eight fee-inclusive shared accounts. The prior parent study also retained eight purchase-value-cap accounts for comparison.",
+    "widths": [
+      180,
+      260,
+      220,
+      476
+    ],
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/analysis_plan.json"
+    ],
+    "subtitle": "",
+    "number": 9,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/analysis_plan.json"
+    ]
+  },
+  {
+    "title": "Cash availability correction",
+    "kind": "table",
+    "headers": [
+      "Sale type",
+      "Modeled reusable cash"
+    ],
+    "rows": [
+      [
+        "Settled holdings before 7 Oct 2024",
+        "80% of gross sale value less the full sale charge immediately"
+      ],
+      [
+        "Settled holdings from 7 Oct 2024",
+        "100% of net sale proceeds immediately"
+      ],
+      [
+        "T1 / unsettled holdings",
+        "Defer proceeds to the next settlement day after sale"
+      ],
+      [
+        "Same-day trade",
+        "Recover principal after losses and charges, defer positive net profit"
+      ],
+      [
+        "Settlement-holiday sale",
+        "Conservatively defer net proceeds to the next settlement day"
+      ]
+    ],
+    "note": "The earlier 5/10-stock-session credit delays were stress assumptions. They should not have served as the realistic broker baseline.",
+    "widths": [
+      375,
+      761
+    ],
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/REPORT.md",
+      "https://support.zerodha.com/category/trading-and-markets/margins/margin-leverage-and-product-and-order-types/articles/sell-holdings-credit",
+      "https://support.zerodha.com/category/trading-and-markets/general-kite/kite-holdings/articles/t1-holdings-proceeds"
+    ],
+    "subtitle": "",
+    "number": 10,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/REPORT.md",
+      "https://support.zerodha.com/category/trading-and-markets/margins/margin-leverage-and-product-and-order-types/articles/sell-holdings-credit",
+      "https://support.zerodha.com/category/trading-and-markets/general-kite/kite-holdings/articles/t1-holdings-proceeds"
+    ]
+  },
+  {
+    "title": "Settlement calendar and sequencing",
+    "kind": "text",
+    "body": [
+      "The common settlement calendar uses NCL annual calendars for 2024\u20132026, documented trading closures and the retained September amendments.",
+      "Weekends and settlement holidays extend due dates. A missing bar in one stock no longer creates an arbitrary multi-session credit delay.",
+      "Opening sales execute before new opening purchases. A later intraday exit cannot finance another stock\u2019s earlier opening purchase.",
+      "Exact historical payout timestamps and EPI processing latency remain uncertified. Deferred credits become usable at the next modeled opening on or after their due date."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/settlement_calendar.json",
+      "https://www.nseclearing.in/introduction",
+      "https://nsearchives.nseindia.com/content/circulars/CMPT63955.pdf",
+      "https://nsearchives.nseindia.com/content/circulars/CMPT70039.pdf"
+    ],
+    "number": 11,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/settlement_calendar.json",
+      "https://www.nseclearing.in/introduction",
+      "https://nsearchives.nseindia.com/content/circulars/CMPT63955.pdf",
+      "https://nsearchives.nseindia.com/content/circulars/CMPT70039.pdf"
+    ]
+  },
+  {
+    "title": "Delivery charges retained in the rerun",
+    "kind": "table",
+    "headers": [
+      "Component",
+      "Frozen current-tariff scenario"
+    ],
+    "rows": [
+      [
+        "Delivery brokerage",
+        "Zero"
+      ],
+      [
+        "STT",
+        "0.10% on purchase and sale"
+      ],
+      [
+        "NSE transaction + IPFT",
+        "0.00307% of turnover combined"
+      ],
+      [
+        "SEBI / buy stamp duty",
+        "0.0001% / 0.015%"
+      ],
+      [
+        "GST / standard DP sale charge",
+        "18% on applicable components / \u20b913 + \u20b92.34 GST"
+      ]
+    ],
+    "note": "This is the previously verified current tariff applied to historical prices. It does not recreate every historical contract note, tariff change or account-specific discount.",
+    "widths": [
+      380,
+      756
+    ],
+    "sources": [
+      "config/research/zerodha_nse_equity_costs_v1.json",
+      "docs/VERIFIED_DELIVERY_COSTS.md"
+    ],
+    "subtitle": "",
+    "number": 12,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/config/research/zerodha_nse_equity_costs_v1.json",
+      "/home/parikshith/Documents/Backtests/docs/VERIFIED_DELIVERY_COSTS.md"
+    ]
+  },
+  {
+    "title": "Same-day fees and slippage",
+    "kind": "text",
+    "body": [
+      "At entry, the account reserves delivery purchase charges. If that position exits the same day, the engine reclassifies the purchase and sale as intraday.",
+      "Intraday brokerage uses 0.03% or \u20b920 per order, whichever is lower. Intraday sell STT is 0.025%, and buy stamp duty is 0.003%. No DP charge applies to a same-day netted trade.",
+      "Central and higher cases retain adverse market-fill slippage of 0.10% and 0.25%. Target-limit fills use the unchanged limit convention.",
+      "Costs can alter quantities, cash paths and accepted signals. A difference between cost cases therefore includes portfolio composition effects."
+    ],
+    "note": "",
+    "sources": [
+      "config/research/zerodha_nse_equity_costs_v1.json",
+      "outputs/zerodha-cash-availability-v1/REPORT.md"
+    ],
+    "number": 13,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/config/research/zerodha_nse_equity_costs_v1.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/REPORT.md"
+    ]
+  },
+  {
+    "title": "Evidence pipeline",
+    "kind": "text",
+    "body": [
+      "Frozen daily source packets and pre-entry permissions supply the existing execution engine.",
+      "Each cost and priority case produces its own shared cash account, accepted trades, rejections, open positions and daily marks.",
+      "Stock reports group closed trades by symbol. Yearly reports assign them by exit year and retain actual year-end open positions.",
+      "The multi-year classification compares all four case cells for the same stock and exit years. It adds no trading admission rule."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/manifest.json",
+      "outputs/zerodha-allin-yearly-v1/analysis_plan.json",
+      "outputs/zerodha-allin-multiyear-v1/analysis_plan.json"
+    ],
+    "number": 14,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/manifest.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-yearly-v1/analysis_plan.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/analysis_plan.json"
+    ]
+  },
+  {
+    "title": "Candidate shared-account results",
+    "kind": "table",
+    "headers": [
+      "Cost",
+      "Order",
+      "Closes",
+      "Closed net \u20b9",
+      "Account change \u20b9",
+      "Max DD"
+    ],
+    "rows": [
+      [
+        "Central",
+        "ASC",
+        "136",
+        "+8,125.02",
+        "+8,095.92",
+        "20.32%"
+      ],
+      [
+        "Central",
+        "DESC",
+        "138",
+        "+22,537.08",
+        "+24,656.83",
+        "13.67%"
+      ],
+      [
+        "Heavy",
+        "ASC",
+        "137",
+        "+5,523.89",
+        "+5,460.79",
+        "18.31%"
+      ],
+      [
+        "Heavy",
+        "DESC",
+        "141",
+        "+22,607.48",
+        "+24,565.79",
+        "13.39%"
+      ]
+    ],
+    "note": "Account change includes ordinary open marks after entry fees. Future exit charges enter only when a sale occurs. Research window: 2024 to partial 2026.",
+    "widths": [
+      165,
+      110,
+      100,
+      250,
+      280,
+      231
+    ],
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/portfolio_cases.csv"
+    ],
+    "subtitle": "",
+    "number": 15,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/portfolio_cases.csv"
+    ]
+  },
+  {
+    "title": "Comparator shared-account results",
+    "kind": "table",
+    "headers": [
+      "Cost",
+      "Order",
+      "Closes",
+      "Closed net \u20b9",
+      "Account change \u20b9",
+      "Max DD"
+    ],
+    "rows": [
+      [
+        "Central",
+        "ASC",
+        "213",
+        "-25,170.09",
+        "-25,719.00",
+        "36.45%"
+      ],
+      [
+        "Central",
+        "DESC",
+        "228",
+        "-5,640.90",
+        "-5,893.77",
+        "28.14%"
+      ],
+      [
+        "Heavy",
+        "ASC",
+        "208",
+        "-22,065.91",
+        "-22,681.57",
+        "28.27%"
+      ],
+      [
+        "Heavy",
+        "DESC",
+        "229",
+        "+2,289.09",
+        "+1,939.27",
+        "26.12%"
+      ]
+    ],
+    "note": "The comparator loses in three of four fee-inclusive scenarios. All four matched candidate account changes exceed their comparator, with lower modeled maximum drawdown.",
+    "widths": [
+      165,
+      110,
+      100,
+      250,
+      280,
+      231
+    ],
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/portfolio_cases.csv"
+    ],
+    "subtitle": "",
+    "number": 16,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/portfolio_cases.csv"
+    ]
+  },
+  {
+    "title": "Cash availability materially changes the result",
+    "kind": "chart",
+    "categories": [
+      "Central ASC",
+      "Central DESC",
+      "Higher ASC",
+      "Higher DESC"
+    ],
+    "series": [
+      {
+        "name": "Old 5/10-session stress",
+        "values": [
+          4179.46,
+          38217.06,
+          -3775.23,
+          13722.51
+        ],
+        "fill": "#8995A8"
+      },
+      {
+        "name": "Corrected reuse rules",
+        "values": [
+          8087.58,
+          24871.08,
+          5576.95,
+          24645.28
+        ],
+        "fill": "#087F8C"
+      }
+    ],
+    "note": "\u20b9 account changes. This isolates funding using the original purchase-value cap. Fee-inclusive results appear separately. Preserve the old stress run and its own decision.",
+    "chartType": "bar",
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/old_vs_corrected_cash.csv"
+    ],
+    "subtitle": "Original \u20b925,000 purchase-value cap, charges additional",
+    "number": 17,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/old_vs_corrected_cash.csv"
+    ]
+  },
+  {
+    "title": "Entry charges inside the allocation cap",
+    "kind": "table",
+    "headers": [
+      "Case",
+      "Purchase-value cap net \u20b9",
+      "Fee-inclusive cap net \u20b9",
+      "Fee-inclusive closes"
+    ],
+    "rows": [
+      [
+        "Central ASC",
+        "+8,116.68",
+        "+8,125.02",
+        "136"
+      ],
+      [
+        "Central DESC",
+        "+22,751.33",
+        "+22,537.08",
+        "138"
+      ],
+      [
+        "Higher ASC",
+        "+5,640.05",
+        "+5,523.89",
+        "137"
+      ],
+      [
+        "Higher DESC",
+        "+22,661.73",
+        "+22,607.48",
+        "141"
+      ]
+    ],
+    "note": "The main cash correction retains original sizing. The additional fee-inclusive case reduces whole shares only when needed to include charges in \u20b925,000.",
+    "widths": [
+      270,
+      300,
+      300,
+      266
+    ],
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/portfolio_cases.csv"
+    ],
+    "subtitle": "",
+    "number": 18,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/portfolio_cases.csv"
+    ]
+  },
+  {
+    "title": "Priority sensitivity remains after the correction",
+    "kind": "chart",
+    "categories": [
+      "Central",
+      "Higher"
+    ],
+    "series": [
+      {
+        "name": "Ascending",
+        "values": [
+          8095.92,
+          5460.79
+        ],
+        "fill": "#087F8C"
+      },
+      {
+        "name": "Descending",
+        "values": [
+          24656.83,
+          24565.79
+        ],
+        "fill": "#305EA8"
+      }
+    ],
+    "note": "\u20b9 account changes under the fee-inclusive cap. An alphabetical order affects scarce-capital allocation. Selecting the winning order after inspecting history adds hindsight.",
+    "chartType": "bar",
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/portfolio_cases.csv"
+    ],
+    "subtitle": "Nonpositive sector RS setup, \u20b91 lakh shared cash",
+    "number": 19,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/portfolio_cases.csv"
+    ]
+  },
+  {
+    "title": "Candidate closed P&L by exit year",
+    "kind": "table",
+    "headers": [
+      "Year",
+      "Central ASC",
+      "Central DESC",
+      "Higher ASC",
+      "Higher DESC"
+    ],
+    "rows": [
+      [
+        "2024",
+        "60 / +12,072.66",
+        "60 / +17,689.81",
+        "60 / +13,500.48",
+        "61 / +17,507.97"
+      ],
+      [
+        "2025",
+        "40 / -2,681.08",
+        "39 / -1,417.88",
+        "41 / -5,887.76",
+        "39 / -1,459.75"
+      ],
+      [
+        "2026",
+        "36 / -1,266.56",
+        "39 / +6,265.15",
+        "36 / -2,088.83",
+        "41 / +6,559.26"
+      ]
+    ],
+    "note": "Each cell: closed count / net \u20b9. Accounts carry cash and holdings forward. 2026 ends on 24 December. All four cases have negative closed net during 2025.",
+    "widths": [
+      110,
+      256,
+      256,
+      256,
+      258
+    ],
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/portfolio_years.csv"
+    ],
+    "subtitle": "",
+    "number": 20,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/portfolio_years.csv"
+    ]
+  },
+  {
+    "title": "Year-end account equity carries forward",
+    "kind": "chart",
+    "categories": [
+      "Start",
+      "2024",
+      "2025",
+      "2026*"
+    ],
+    "series": [
+      {
+        "name": "Central ASC",
+        "values": [
+          100000,
+          113297.0,
+          110022.55,
+          108095.92
+        ],
+        "fill": "#087F8C"
+      },
+      {
+        "name": "Central DESC",
+        "values": [
+          100000,
+          118914.15,
+          122055.44,
+          124656.83
+        ],
+        "fill": "#305EA8"
+      },
+      {
+        "name": "Higher ASC",
+        "values": [
+          100000,
+          114614.47,
+          108134.14,
+          105460.79
+        ],
+        "fill": "#CA7D16"
+      },
+      {
+        "name": "Higher DESC",
+        "values": [
+          100000,
+          118621.96,
+          121266.99,
+          124565.79
+        ],
+        "fill": "#8B5DA8"
+      }
+    ],
+    "note": "\u20b9 equity at saved year ends, including open marks. These lines connect annual snapshots and do not show the daily equity path. *2026 is partial.",
+    "chartType": "line",
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/portfolio_years.csv"
+    ],
+    "subtitle": "",
+    "number": 21,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/portfolio_years.csv"
+    ]
+  },
+  {
+    "title": "Gross trading results and charges",
+    "kind": "table",
+    "headers": [
+      "Case",
+      "Gross after slippage \u20b9",
+      "Closed fees \u20b9",
+      "Closed net \u20b9",
+      "Open mark P&L \u20b9"
+    ],
+    "rows": [
+      [
+        "Central ASC",
+        "17,095.00",
+        "8,969.98",
+        "+8,125.02",
+        "-29.10"
+      ],
+      [
+        "Central DESC",
+        "31,685.95",
+        "9,148.87",
+        "+22,537.08",
+        "+2,119.75"
+      ],
+      [
+        "Higher ASC",
+        "14,617.65",
+        "9,093.76",
+        "+5,523.89",
+        "-63.10"
+      ],
+      [
+        "Higher DESC",
+        "32,036.85",
+        "9,429.37",
+        "+22,607.48",
+        "+1,958.31"
+      ]
+    ],
+    "note": "Gross minus closed fees equals closed net. Closed net plus ordinary open P&L equals account change. Open P&L includes entry charges and excludes future exit charges.",
+    "widths": [
+      245,
+      245,
+      200,
+      245,
+      201
+    ],
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/closed_trade_ledger.csv",
+      "outputs/zerodha-cash-availability-v1/portfolio_cases.csv"
+    ],
+    "subtitle": "",
+    "number": 22,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/closed_trade_ledger.csv",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/portfolio_cases.csv"
+    ]
+  },
+  {
+    "title": "Profit factor and sample size",
+    "kind": "text",
+    "body": [
+      "Stock profit factor equals the sum of positive net trade P&L divided by the absolute sum of negative net trade P&L. Each trade already includes its modeled charges.",
+      "PF above 1 means positive aggregate closed net for that sample. It does not show the size, stability or statistical reliability of the edge.",
+      "INF means at least one gain and no recorded closed loss. Blank PF means no closed trades. Zero trades do not imply zero expectancy.",
+      "The inherited fewer-than-20-trades flag is administrative. Reaching 20 trades would not automatically establish statistical significance."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-allin-yearly-v1/REPORT.md",
+      "outputs/zerodha-allin-multiyear-v1/REPORT.md"
+    ],
+    "number": 23,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-yearly-v1/REPORT.md",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/REPORT.md"
+    ]
+  },
+  {
+    "title": "Closed-year accounting and open positions",
+    "kind": "text",
+    "body": [
+      "A trade entered in December and closed in January contributes closed net to January\u2019s year. It can remain an open position at the previous year end.",
+      "The yearly stock files retain the actual year-end entry, quantity, mark date, open P&L, lock and staleness flags.",
+      "Closed-year P&L differs from calendar-year account return. Portfolio equity also reflects unrealized marks and positions carried from prior years.",
+      "No annual reset or forced year-end sale enters these accounts. All 2026 observations stop at 24 December."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-allin-yearly-v1/REPORT.md",
+      "outputs/zerodha-allin-yearly-v1/all_stock_year_results.csv"
+    ],
+    "number": 24,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-yearly-v1/REPORT.md",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-yearly-v1/all_stock_year_results.csv"
+    ]
+  },
+  {
+    "title": "Common profitable-year definition",
+    "kind": "table",
+    "headers": [
+      "Requirement",
+      "Interpretation"
+    ],
+    "rows": [
+      [
+        "Same two or more exit years",
+        "Each chosen year has at least one close and positive net"
+      ],
+      [
+        "All four cases",
+        "Central / higher costs and ASC / DESC priorities"
+      ],
+      [
+        "Positive full-period closed net",
+        "Every case remains positive over the full study"
+      ],
+      [
+        "No-trade and zero-net years",
+        "Neither counts as a profitable year"
+      ],
+      [
+        "Additional description",
+        "Check for any losing annual cell and ending open positions"
+      ]
+    ],
+    "note": "The definition describes inspected history. It does not introduce a new selection rule for trading.",
+    "widths": [
+      390,
+      746
+    ],
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/analysis_plan.json"
+    ],
+    "subtitle": "",
+    "number": 25,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/analysis_plan.json"
+    ]
+  },
+  {
+    "title": "Multi-year evidence is much narrower",
+    "kind": "chart",
+    "categories": [
+      "Positive full period",
+      "Same 2+ profitable years",
+      "Both completed years"
+    ],
+    "series": [
+      {
+        "name": "Nonpositive RS",
+        "values": [
+          31,
+          2,
+          0
+        ],
+        "fill": "#087F8C"
+      },
+      {
+        "name": "Sector-200 comparator",
+        "values": [
+          23,
+          1,
+          0
+        ],
+        "fill": "#305EA8"
+      }
+    ],
+    "note": "Counts refer to stocks satisfying the condition in all four cost/priority cases. Both completed years means 2024 and 2025. Each setup starts with 500 stocks.",
+    "chartType": "bar",
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/summary.json"
+    ],
+    "subtitle": "",
+    "number": 26,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/summary.json"
+    ]
+  },
+  {
+    "title": "Three descriptive multi-year matches",
+    "kind": "table",
+    "headers": [
+      "Stock / setup",
+      "Positive exit years",
+      "Closes per case",
+      "Central PF / net \u20b9",
+      "Higher PF / net \u20b9"
+    ],
+    "rows": [
+      [
+        "GLAND\nNonpositive RS",
+        "2025, 2026",
+        "3",
+        "13.99 / 4,415.30",
+        "11.60 / 4,351.50"
+      ],
+      [
+        "WHIRLPOOL\nNonpositive RS",
+        "2024, 2026",
+        "2",
+        "INF / 2,606.26",
+        "INF / 2,537.69"
+      ],
+      [
+        "ZENSARTECH\nComparator",
+        "2024, 2026",
+        "2",
+        "INF / 4,803.14",
+        "INF / 4,810.24"
+      ]
+    ],
+    "note": "ASC and DESC have identical ledgers within each cost case for these three stocks. Every stock is SMALL_SAMPLE. Every match requires partial 2026.",
+    "widths": [
+      275,
+      190,
+      160,
+      255,
+      256
+    ],
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/common_year_matches.csv"
+    ],
+    "subtitle": "",
+    "number": 27,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/common_year_matches.csv"
+    ]
+  },
+  {
+    "title": "GLAND: yearly results",
+    "kind": "table",
+    "headers": [
+      "Exit year",
+      "Central ASC",
+      "Central DESC",
+      "Higher ASC",
+      "Higher DESC"
+    ],
+    "rows": [
+      [
+        "2024",
+        "\u2014 / 0 / 0",
+        "\u2014 / 0 / 0",
+        "\u2014 / 0 / 0",
+        "\u2014 / 0 / 0"
+      ],
+      [
+        "2025",
+        "6.92 / 2 / +2,010.59",
+        "6.92 / 2 / +2,010.59",
+        "5.73 / 2 / +1,943.29",
+        "5.73 / 2 / +1,943.29"
+      ],
+      [
+        "2026",
+        "INF / 1 / +2,404.71",
+        "INF / 1 / +2,404.71",
+        "INF / 1 / +2,408.21",
+        "INF / 1 / +2,408.21"
+      ]
+    ],
+    "note": "Each cell: PF / closed trades / net \u20b9. Three closes include one losing trade. All populated annual cells have one or two closes. 2026 is partial.",
+    "widths": [
+      110,
+      256,
+      256,
+      256,
+      258
+    ],
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/common_year_matches_yearly.csv"
+    ],
+    "subtitle": "",
+    "number": 28,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/common_year_matches_yearly.csv"
+    ]
+  },
+  {
+    "title": "GLAND: every recorded trade",
+    "kind": "table",
+    "headers": [
+      "Entry",
+      "Exit",
+      "Central net \u20b9",
+      "Higher net \u20b9"
+    ],
+    "rows": [
+      [
+        "2024-11-28",
+        "2025-01-03",
+        "+2,350.46",
+        "+2,353.96"
+      ],
+      [
+        "2025-10-03",
+        "2025-10-27",
+        "-339.87",
+        "-410.67"
+      ],
+      [
+        "2026-04-29",
+        "2026-05-11",
+        "+2,404.71",
+        "+2,408.21"
+      ]
+    ],
+    "note": "The November 2024 entry closes in January 2025. Its gain and a later loss form the 2025 closed result. Full PF: 13.99 central and 11.60 higher.",
+    "widths": [
+      245,
+      245,
+      323,
+      323
+    ],
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/common_year_matches_trades.csv"
+    ],
+    "subtitle": "",
+    "number": 29,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/common_year_matches_trades.csv"
+    ]
+  },
+  {
+    "title": "WHIRLPOOL: yearly results",
+    "kind": "table",
+    "headers": [
+      "Exit year",
+      "Central ASC",
+      "Central DESC",
+      "Higher ASC",
+      "Higher DESC"
+    ],
+    "rows": [
+      [
+        "2024",
+        "INF / 1 / +152.26",
+        "INF / 1 / +152.26",
+        "INF / 1 / +79.36",
+        "INF / 1 / +79.36"
+      ],
+      [
+        "2025",
+        "\u2014 / 0 / 0",
+        "\u2014 / 0 / 0",
+        "\u2014 / 0 / 0",
+        "\u2014 / 0 / 0"
+      ],
+      [
+        "2026",
+        "INF / 1 / +2,454.00",
+        "INF / 1 / +2,454.00",
+        "INF / 1 / +2,458.33",
+        "INF / 1 / +2,458.33"
+      ]
+    ],
+    "note": "Each cell: PF / closed trades / net \u20b9. Two closes include a small 2024 gain. All populated annual cells have one or two closes. 2026 is partial.",
+    "widths": [
+      110,
+      256,
+      256,
+      256,
+      258
+    ],
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/common_year_matches_yearly.csv"
+    ],
+    "subtitle": "",
+    "number": 30,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/common_year_matches_yearly.csv"
+    ]
+  },
+  {
+    "title": "WHIRLPOOL: every recorded trade",
+    "kind": "table",
+    "headers": [
+      "Entry",
+      "Exit",
+      "Central net \u20b9",
+      "Higher net \u20b9"
+    ],
+    "rows": [
+      [
+        "2024-02-14",
+        "2024-02-15",
+        "+152.26",
+        "+79.36"
+      ],
+      [
+        "2026-09-25",
+        "2026-09-25",
+        "+2,454.00",
+        "+2,458.33"
+      ]
+    ],
+    "note": "The 2024 higher-cost gain is only \u20b979.36. The 2026 trade opens and exits on the same day under the existing daily-OHLC execution assumptions.",
+    "widths": [
+      245,
+      245,
+      323,
+      323
+    ],
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/common_year_matches_trades.csv"
+    ],
+    "subtitle": "",
+    "number": 31,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/common_year_matches_trades.csv"
+    ]
+  },
+  {
+    "title": "ZENSARTECH: yearly results",
+    "kind": "table",
+    "headers": [
+      "Exit year",
+      "Central ASC",
+      "Central DESC",
+      "Higher ASC",
+      "Higher DESC"
+    ],
+    "rows": [
+      [
+        "2024",
+        "INF / 1 / +2,408.91",
+        "INF / 1 / +2,408.91",
+        "INF / 1 / +2,411.01",
+        "INF / 1 / +2,411.01"
+      ],
+      [
+        "2025",
+        "\u2014 / 0 / 0",
+        "\u2014 / 0 / 0",
+        "\u2014 / 0 / 0",
+        "\u2014 / 0 / 0"
+      ],
+      [
+        "2026",
+        "INF / 1 / +2,394.23",
+        "INF / 1 / +2,394.23",
+        "INF / 1 / +2,399.23",
+        "INF / 1 / +2,399.23"
+      ]
+    ],
+    "note": "Each cell: PF / closed trades / net \u20b9. Comparator match with two winning closes. All populated annual cells have one or two closes. 2026 is partial.",
+    "widths": [
+      110,
+      256,
+      256,
+      256,
+      258
+    ],
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/common_year_matches_yearly.csv"
+    ],
+    "subtitle": "",
+    "number": 32,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/common_year_matches_yearly.csv"
+    ]
+  },
+  {
+    "title": "ZENSARTECH: every recorded trade",
+    "kind": "table",
+    "headers": [
+      "Entry",
+      "Exit",
+      "Central net \u20b9",
+      "Higher net \u20b9"
+    ],
+    "rows": [
+      [
+        "2024-03-26",
+        "2024-05-03",
+        "+2,408.91",
+        "+2,411.01"
+      ],
+      [
+        "2026-10-26",
+        "2026-10-29",
+        "+2,394.23",
+        "+2,399.23"
+      ]
+    ],
+    "note": "There is no 2025 close. This match belongs to the sector-200 comparator. The nonpositive RS setup does not qualify this stock across the same years.",
+    "widths": [
+      245,
+      245,
+      323,
+      323
+    ],
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/common_year_matches_trades.csv"
+    ],
+    "subtitle": "",
+    "number": 33,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/common_year_matches_trades.csv"
+    ]
+  },
+  {
+    "title": "MARUTI passes only a weaker definition",
+    "kind": "table",
+    "headers": [
+      "Year",
+      "Central ASC",
+      "Central DESC",
+      "Higher ASC",
+      "Higher DESC"
+    ],
+    "rows": [
+      [
+        "2024",
+        "2 / +1,355.81",
+        "3 / +631.00",
+        "2 / +1,337.86",
+        "3 / +592.95"
+      ],
+      [
+        "2025",
+        "1 / +1,361.00",
+        "0 / +0.00",
+        "1 / +1,362.10",
+        "0 / +0.00"
+      ],
+      [
+        "2026",
+        "1 / -908.76",
+        "2 / +307.21",
+        "2 / +260.81",
+        "2 / +260.81"
+      ]
+    ],
+    "note": "Cells: closes / net \u20b9. Each case has at least two positive years, but the same two years do not overlap across all cases. CENTRAL/ASC loses in 2026 and CENTRAL/DESC has no 2025 close.",
+    "widths": [
+      110,
+      256,
+      256,
+      256,
+      258
+    ],
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/nonmatching_years_near_cases.csv",
+      "outputs/zerodha-allin-yearly-v1/sector200_leader_yearly_wide.csv"
+    ],
+    "subtitle": "",
+    "number": 34,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/nonmatching_years_near_cases.csv",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-yearly-v1/sector200_leader_yearly_wide.csv"
+    ]
+  },
+  {
+    "title": "VIJAYA illustrates losses and order sensitivity",
+    "kind": "table",
+    "headers": [
+      "Year",
+      "Central ASC",
+      "Central DESC",
+      "Higher ASC",
+      "Higher DESC"
+    ],
+    "rows": [
+      [
+        "2024",
+        "0 / +0.00",
+        "0 / +0.00",
+        "0 / +0.00",
+        "0 / +0.00"
+      ],
+      [
+        "2025",
+        "2 / -2,646.95",
+        "2 / -2,646.95",
+        "2 / -2,719.81",
+        "2 / -2,719.81"
+      ],
+      [
+        "2026",
+        "2 / +1,070.78",
+        "1 / +2,377.44",
+        "2 / +1,037.43",
+        "2 / +1,037.43"
+      ]
+    ],
+    "note": "Cells: closes / net \u20b9. The 2025 losses persist across all four cases. The 2026 central-priority difference comes from different funded trades. This stock fails the common-year profitability criterion.",
+    "widths": [
+      110,
+      256,
+      256,
+      256,
+      258
+    ],
+    "sources": [
+      "outputs/zerodha-allin-yearly-v1/nonpositive_rs_yearly_wide.csv"
+    ],
+    "subtitle": "",
+    "number": 35,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-yearly-v1/nonpositive_rs_yearly_wide.csv"
+    ]
+  },
+  {
+    "title": "Small samples and partial-year dependence",
+    "kind": "text",
+    "body": [
+      "GLAND has three closes per case. WHIRLPOOL and ZENSARTECH each have two. Their qualifying annual cells contain only one or two closes.",
+      "Across all yearly stock cells, the maximum annual count is four. Empty years dominate the reporting grid.",
+      "All three matches need partial 2026. None has positive closed net in both completed years, 2024 and 2025, under all four cases.",
+      "Identical ASC/DESC ledgers replay the same trades. Four case labels do not turn two or three closes into eight or twelve independent observations."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-allin-yearly-v1/summary.json",
+      "outputs/zerodha-allin-multiyear-v1/verification.json"
+    ],
+    "number": 36,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-yearly-v1/summary.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/verification.json"
+    ]
+  },
+  {
+    "title": "Retained data limitations",
+    "kind": "text",
+    "body": [
+      "Current-universe membership introduces survivorship and historical-constituent limitations. Historical identity continuity remains under review.",
+      "Provider adjustment and corporate-action completeness reviews remain attached. Missing distribution accounting can affect economic returns.",
+      "Historical information and publication timing remain conditional. The frozen permission flags preserve the existing study assumptions.",
+      "Passing accounting checks confirms internal reconciliation. It does not authenticate every historical economic input."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/stock_results.csv",
+      "outputs/zerodha-allin-multiyear-v1/all_stock_classifications.csv"
+    ],
+    "number": 37,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/stock_results.csv",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/all_stock_classifications.csv"
+    ]
+  },
+  {
+    "title": "Retained execution limitations",
+    "kind": "text",
+    "body": [
+      "Daily OHLC does not reveal every intraday price sequence. STOP_FIRST resolves ambiguous bracket touches conservatively under the existing model.",
+      "Modeled slippage, prior-volume capacity and immediate sellability are assumptions. They do not prove the same fills would have occurred in the market.",
+      "The broker-guided calendar does not reproduce all monthly payout timestamps, EPI latency, short-delivery auctions or bonus-unit demat delays.",
+      "Current fee schedules applied to historical prices remain scenarios. Contract-note aggregation and account-specific tariffs can differ."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/REPORT.md",
+      "config/research/zerodha_nse_equity_costs_v1.json"
+    ],
+    "number": 38,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/REPORT.md",
+      "/home/parikshith/Documents/Backtests/config/research/zerodha_nse_equity_costs_v1.json"
+    ]
+  },
+  {
+    "title": "Independent accounting and source checks",
+    "kind": "table",
+    "headers": [
+      "Research artifact",
+      "Recorded checks"
+    ],
+    "rows": [
+      [
+        "Corrected shared accounts",
+        "500 sources, 7,348 original pre-entry flags"
+      ],
+      [
+        "Cash, positions and fees",
+        "11,856 daily states, 5,740 fills, 2,850 trade/credit checks"
+      ],
+      [
+        "Yearly publication",
+        "12,000 stock-year cells, 1,430 selected-account trades"
+      ],
+      [
+        "Multi-year classification",
+        "4,000 stock-case joins, 12,000 original yearly joins"
+      ],
+      [
+        "Matched stocks",
+        "36 annual case cells, 28 alternative-case trade records"
+      ]
+    ],
+    "note": "The corrected funding implementation passed 34 focused tests. The reporting audits join saved outputs to original ledgers. They do not constitute a second independent execution simulator.",
+    "widths": [
+      365,
+      771
+    ],
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/independent_verification.json",
+      "outputs/zerodha-cash-availability-v1/regression_tests.log",
+      "outputs/zerodha-allin-yearly-v1/verification.json",
+      "outputs/zerodha-allin-multiyear-v1/verification.json"
+    ],
+    "subtitle": "",
+    "number": 39,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/independent_verification.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/regression_tests.log",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-yearly-v1/verification.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/verification.json"
+    ]
+  },
+  {
+    "title": "Research decision after the funding correction",
+    "kind": "text",
+    "body": [
+      "The old 5/10-session stress contract retains its recorded retirement result. Corrected funding changes the realistic-broker assessment.",
+      "Both corrected allocation interpretations pass the inherited administrative criteria for future protocol design. The candidate is positive in every cost/priority case.",
+      "Stock-wise samples remain too sparse to establish a reliable edge. Alphabetical priority still materially changes shared-account performance.",
+      "Prospective observation remains inactive. The current evidence supports a defined next research protocol rather than historical winner deployment."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/summary.json",
+      "outputs/zerodha-allin-multiyear-v1/REPORT.md"
+    ],
+    "number": 40,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/summary.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/REPORT.md"
+    ]
+  },
+  {
+    "title": "Suggested next research protocol",
+    "kind": "text",
+    "body": [
+      "Freeze the next decision rule before additional outcomes. State which setup, stock-selection date, funding policy and evaluation period the study will use.",
+      "Use only earlier data for any stock selection. Reserve a later period whose results do not influence that choice.",
+      "Compare the selected rule against a matched unselected or random-selection benchmark using the existing engine and both cost cases.",
+      "Keep all eligible names, failures, rejected signals and open positions visible. Report individual-stock samples and portfolio allocation sensitivity."
+    ],
+    "note": "Recommendations only. This report does not run a new experiment, activate a strategy or expand the product.",
+    "sources": [
+      "docs/EDGE_RESEARCH_PLAN.md",
+      "outputs/zerodha-allin-multiyear-v1/REPORT.md"
+    ],
+    "number": 41,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/docs/EDGE_RESEARCH_PLAN.md",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/REPORT.md"
+    ]
+  },
+  {
+    "title": "Reading the complete evidence files",
+    "kind": "text",
+    "body": [
+      "Stock-year tables cover all 500 stocks under both setups, both costs and both priorities. The full yearly publication has 12,000 detailed rows.",
+      "The multi-year classification retains all 1,000 stock/setup outcomes, including failures, plus 4,000 stock/case summaries.",
+      "Matched-stock files contain all annual cells and original trades. The near-case file explains MARUTI without changing the common-year definition.",
+      "The working folder also retains plans, preserved source hashes, verification logs and receipts. No strategy rerun accompanies this deck."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-allin-yearly-v1/REPORT.md",
+      "outputs/zerodha-allin-multiyear-v1/REPORT.md"
+    ],
+    "number": 42,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-yearly-v1/REPORT.md",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/REPORT.md"
+    ]
+  },
+  {
+    "title": "Source register",
+    "kind": "text",
+    "body": [
+      "Corrected funding study: outputs/zerodha-cash-availability-v1. Portfolio cases, daily account shards, trade ledgers and fee/cash policies.",
+      "Yearly publication: outputs/zerodha-allin-yearly-v1. Stock-year PF, counts, net profit and actual year-end positions.",
+      "Multi-year identification: outputs/zerodha-allin-multiyear-v1. Full classifications, matched stocks, every matched trade and independent checks.",
+      "External rule evidence: Zerodha support pages and NCL settlement calendars. Full URLs appear in the relevant slide notes and the parent source register."
+    ],
+    "note": "",
+    "sources": [
+      "outputs/zerodha-cash-availability-v1/sources/source_register.json",
+      "outputs/zerodha-allin-yearly-v1/receipt.json",
+      "outputs/zerodha-allin-multiyear-v1/receipt.json"
+    ],
+    "number": 43,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-cash-availability-v1/sources/source_register.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-yearly-v1/receipt.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/receipt.json"
+    ]
+  },
+  {
+    "title": "Final assessment",
+    "kind": "text",
+    "body": [
+      "The corrected nonpositive sector RS setup remains historically profitable across both cost cases and symbol priorities under shared capital.",
+      "GLAND and WHIRLPOOL repeat positive closed net in common years. The comparator adds ZENSARTECH. Every result retains its small-sample flag.",
+      "The absence of two profitable completed years and the dependence on partial 2026 limit the strength of stock-specific conclusions.",
+      "Requested reporting is complete. Four original research items remain conditional. Prospective observation remains inactive. Product milestones: zero. Collection: 0 of 4 remaining by milestone count."
+    ],
+    "note": "Collection milestone completion is not a statement that all historical data are clean.",
+    "sources": [
+      "outputs/zerodha-allin-multiyear-v1/summary.json",
+      "outputs/zerodha-allin-multiyear-v1/REPORT.md"
+    ],
+    "number": 44,
+    "source_paths": [
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/summary.json",
+      "/home/parikshith/Documents/Backtests/outputs/zerodha-allin-multiyear-v1/REPORT.md"
+    ]
+  }
+]

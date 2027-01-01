@@ -1,0 +1,11 @@
+{
+  "scope": "ONE_COST_ONLY_CORRECTION_OF_FROZEN_DELIVERY_SETUP",
+  "strategy_variants": 0,
+  "accepted_numerical_runs": 1,
+  "failed_numerical_runs": 0,
+  "parameter_search": false,
+  "source_policy": "config/research/delivery_leadership_v1.json",
+  "fee_policy": "config/research/zerodha_nse_equity_costs_v1.json",
+  "original_outputs_preserved": "outputs/delivery-leadership-v1",
+  "current_tariff_on_historical_prices_not_dated_contract_notes": true
+}

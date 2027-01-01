@@ -1,0 +1,22 @@
+{
+  "positive_RS_survivors": 99,
+  "intersection": 72,
+  "positive_RS_survivors_min10_both": 12,
+  "positive_RS_survivors_min20_both": 0,
+  "positive_RS_survivors_with_full_claims": 9,
+  "positive_RS_survivors_with_positive_RS_open": 0,
+  "intersection_with_full_open": 3,
+  "full_both_profitable_sectors": [
+    "NIFTY AUTO",
+    "NIFTY FINANCIAL SERVICES",
+    "NIFTY FMCG",
+    "NIFTY MEDIA",
+    "NIFTY METAL"
+  ],
+  "positive_RS_both_profitable_sectors": [
+    "NIFTY AUTO",
+    "NIFTY FMCG",
+    "NIFTY MEDIA",
+    "NIFTY METAL"
+  ]
+}

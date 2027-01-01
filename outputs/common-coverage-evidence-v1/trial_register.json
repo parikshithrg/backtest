@@ -1,0 +1,24 @@
+{
+  "kind": "READ_ONLY_CONSOLIDATION_NOT_NEW_STRATEGY_RUN",
+  "books": [
+    "LEADER_REFERENCE",
+    "SECTOR200_LEADER",
+    "POSITIVE_RS",
+    "NONPOSITIVE_RS"
+  ],
+  "costs": [
+    "CENTRAL",
+    "HEAVY"
+  ],
+  "selection_rule_added": false,
+  "parameter_search": false,
+  "source_ledger_unchanged": true,
+  "entire_inspected_history_is_discovery": true,
+  "fresh_OOS": false,
+  "validated_edge": false,
+  "failed_attempts": [
+    "analysis-attempt1-syntax.log",
+    "code-attempt1-syntax.txt"
+  ],
+  "recommendation": "Further study NONPOSITIVE_RS without past-PF admission; SECTOR200_LEADER comparator. No deployment."
+}

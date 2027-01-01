@@ -1,0 +1,33 @@
+{
+  "isolated_modules": {
+    "status": "PASS",
+    "modules": 145,
+    "tests": 1270,
+    "skipped": 4,
+    "elapsed_seconds": 7.2
+  },
+  "standard_single_process_discovery": {
+    "tests": 1270,
+    "failures": 1,
+    "skipped": 4,
+    "known_failure": "Decimal precision string expectation depends on module-global context; isolated module passes",
+    "frozen_test_or_economic_source_modified": false
+  },
+  "compressed_export_roundtrip": "41 originals hash-equivalent; no originals modified",
+  "restore_helper_checks": [
+    "fresh expansion",
+    "idempotence",
+    "divergent evidence refusal"
+  ],
+  "research_release_count": 24,
+  "selected_artifacts": 561,
+  "original_result_bytes": 1057738189,
+  "published_bytes": 368779909,
+  "compressed_artifacts": 41,
+  "literal_secret_review": {
+    "status": "PASS_NO_NEW_CREDENTIAL_LITERALS",
+    "existing_capture_finding": "Unchanged previously tracked public Boomerang analytics page key in docs/reliance/dividend_history_source.txt; not a user broker credential",
+    "raw_warehouse_and_runtime_excluded": true
+  },
+  "csv_byte_preservation": "Output CSVs use -text and CR-at-EOL whitespace handling; no source result normalization"
+}
