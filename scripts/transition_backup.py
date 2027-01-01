@@ -97,6 +97,12 @@ def restore(bundle, destination):
     git('init', '-b', 'main')
     git('fetch', str(bundle / 'addendum/repository.bundle'), 'refs/heads/main')
     git('reset', '--mixed', 'FETCH_HEAD')
+    # The byte-oriented snapshot deliberately does not transfer OS mode bits.
+    # Reapply executable bits recorded by Git (not old OS ownership/ACLs).
+    for record in git('ls-files', '--stage', '-z').split('\0'):
+        if record.startswith('100755 '):
+            executable = destination / record.split('\t', 1)[1]
+            executable.chmod(executable.stat().st_mode | 0o111)
     git('remote', 'add', 'origin', 'https://github.com/parikshithrg/backtest.git')
     if git('rev-parse', 'HEAD') != result['git_commit']:
         raise ValueError('Restored Git revision mismatch')

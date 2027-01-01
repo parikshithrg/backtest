@@ -37,7 +37,7 @@ python3 transition_backup.py verify --bundle .
 python3 transition_backup.py restore --bundle . --destination /home/parikshith/Documents/Backtests
 ```
 
-The helper verifies both manifests, restores the project and excluded release evidence, and rebuilds Git from its offline bundle. It refuses an existing destination and never overlays a live project. Keep the source backup unchanged. If a restore fails, preserve its error and inspect the partial destination before retrying; do not blindly delete existing files.
+The helper verifies both manifests, restores the project and excluded release evidence, and rebuilds Git from its offline bundle, including tracked executable permissions. It refuses an existing destination and never overlays a live project. Keep the source backup unchanged. If a restore fails, preserve its error and inspect the partial destination before retrying; do not blindly delete existing files.
 
 3. Check the repository:
 
