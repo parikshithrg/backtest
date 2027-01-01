@@ -454,3 +454,7 @@ A strict entitlement-accounting prototype and policy are implemented. The [daily
 - Existing engine code may be inspected later, but is not an independently verified reference.
 - No strategy parameter is selected merely because it improves the historical result.
 - Clearly distinguish hand-calculated fixtures, synthetic proxy studies, historical tests and live observations.
+
+## OS migration and Codex recovery
+
+See [OS transition plan](docs/OS_TRANSITION_PLAN.md) and [Codex handoff](docs/CODEX_HANDOFF_OS_TRANSITION.md). Git alone does not include the local datasets and complete execution results.

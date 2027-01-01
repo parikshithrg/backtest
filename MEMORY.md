@@ -1515,3 +1515,8 @@ Fullhistoricalfresh20closelownextdaymean−.214%,but2010–19+.179%and2020on+.16
 ## GitHub publication update prepared
 
 User explicitly requested committing and pushing accumulated Backtests updates to configuredorigin https://github.com/parikshithrg/backtest.git/main. Publish source/config/tests/docs/deckauthoring and561root research artifacts from24releases.41derived artifacts above5MiB publish as losslessgzipcopies under docs/repository/research_exports; original artifacts unchanged. scripts/restore_research_git_exports.py validates hashes and refuses divergent-overwrite. Rawdata,executioncase/stockshards,capsules,credentials,runtimedatabases/cachesremainlocal. All145module-isolatedtestsPASS1270/4optional skips;standard discoveryoneknownlegacyDecimal28-versus60digitstringassertion,documentedwithouttouchingfrozeneconomiccode/tests. Packaging/restorationchecksPASS. FinalGitcommit/pushidentityreportedafterexecution;no newstrategytestoractivation.
+
+
+## OS migration handoff — 1 January 2027
+
+User requested OS transition packaging. Read docs/OS_TRANSITION_PLAN.md and docs/CODEX_HANDOFF_OS_TRANSITION.md. Backup staged outside repo in Documents/Backtests OS Transition Backup; verification receipt there determines completion. Original path must be preserved for frozen absolute identities. No new research, source changes or activation. External-drive copy and new-OS restore remain user actions; same-disk backup does not survive a disk wipe.
