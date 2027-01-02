@@ -222,7 +222,8 @@ class Handler(BaseHTTPRequestHandler):
     server_version = 'BacktestsLocal/1.0'
     static = {'/': 'index.html', '/index.html': 'index.html', '/styles.css': 'styles.css', '/app.js': 'app.js',
               '/favicon.svg': 'favicon.svg', '/collection.js':'collection.js', '/results.js':'results.js', '/results.css':'results.css',
-              '/four-arm-report.css':'four-arm-report.css'}
+              '/four-arm-report.css':'four-arm-report.css',
+              '/actions.js':'actions.js', '/actions.css':'actions.css'}
 
     def log_message(self, fmt, *args):
         pass
@@ -257,6 +258,18 @@ class Handler(BaseHTTPRequestHandler):
             url = urlsplit(self.path)
             path = url.path
             service = self.server.service
+            if path.startswith('/api/action-comparison/'):
+                name = path.split('/api/action-comparison/', 1)[1]
+                if name not in {'dashboard.json', 'portfolio.csv', 'stocks.csv', 'evidence.csv', 'trades.csv', 'claims.csv'}:
+                    raise ValueError('Unknown comparison file')
+                folder = ROOT / 'outputs' / 'corporate-action-replay-v2'
+                pins = json.loads((folder / 'publication.json').read_text())
+                body = (folder / name).read_bytes()
+                if hashlib.sha256(body).hexdigest() != pins['files'][name]:
+                    raise ValueError('Comparison integrity check failed')
+                if name == 'dashboard.json':
+                    return self.send(200, body)
+                return self.send(200, body, 'text/csv; charset=utf-8', download=name)
             research_roots={'/research/four-arm-trend':'outputs/four-arm-trend-20261228',
                             '/research/mean-reversion':'outputs/mean-reversion-20261228',
                             '/research/confirmation':'outputs/research-confirmation-20261228'}

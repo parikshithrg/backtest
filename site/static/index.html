@@ -6,6 +6,7 @@
   <title>Backtests · Research workspace</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/actions.css"><script src="/actions.js" defer></script>
   <script src="/app.js" defer></script>
   <script src="/collection.js" defer></script>
   <link rel="stylesheet" href="/results.css"><script src="/results.js" defer></script>
@@ -29,6 +30,7 @@
       <a class="nav-item" href="/?view=results" data-view="results"><span>04</span>Backtest results</a>
       <a class="nav-item" href="/?view=lab" data-view="lab"><span>05</span>Study lab</a>
       <a class="nav-item" href="/?view=history" data-view="history"><span>06</span>Run history<small id="runCount"></small></a>
+      <a class="nav-item" href="/?view=actions" data-view="actions"><span>07</span>Corporate actions</a>
     </nav>
     <div class="sidebar-foot"><span>DATA SOURCE</span><strong>Backtests data engine</strong><small>Independent local store</small><div class="local-mark"><i></i> Local only · :8521</div></div>
   </aside>
@@ -43,7 +45,9 @@
         <section class="card section-card"><header class="card-header"><div><span class="card-kicker">PUBLIC DATA WAREHOUSE</span><h2>Collection coverage</h2></div><span class="state-pill blue" id="collectionStatus">Reading sources</span></header><div id="collectionProgress" class="notice"></div><div id="collectionMacro"></div></section>
         <section class="card section-card"><header class="card-header"><div><span class="card-kicker">OFFICIAL CURRENT CONSTITUENTS</span><h2>NIFTY 500 histories</h2></div><span id="collectionUniverse" class="micro-copy"></span></header><div class="toolbar"><label class="search-field"><span aria-hidden="true">⌕</span><input id="collectionSearch" placeholder="Search collected constituents" aria-label="Search collected constituents"></label><span class="micro-copy">Current membership snapshot · Full available raw histories</span></div><div id="collectionStocks"></div><p class="card-note">First available is the earliest collected observation, not a certification of IPO-to-date completeness. Source gaps and identity changes remain recorded.</p></section>
       </div>
+      <div class="page-view" data-page="actions" id="ca" hidden></div>
       <div class="page-view" data-page="results" hidden>
+        <a class="ca-link" data-nav="actions" href="/?view=actions">Original vs corrected backtests · Corporate actions →</a>
         <section id="rsMetrics" class="summary-strip rs-metrics" aria-label="Selected path coverage"></section>
         <section class="card section-card rs-run-card">
           <header class="card-header"><div><span class="card-kicker">SAVED EXPERIMENTS</span><h2>Stock-wise results</h2></div><div><a class="text-button" href="/research/four-arm-trend" target="_blank" rel="noopener">Four-arm study ↗</a> <a class="text-button" href="/research/mean-reversion" target="_blank" rel="noopener">Mean-reversion study ↗</a> <a class="text-button" href="/research/confirmation" target="_blank" rel="noopener">Robustness study ↗</a> <button class="primary-button" id="rsNew">＋ New backtest</button></div></header>
@@ -59,6 +63,7 @@
         <section class="card section-card"><header class="card-header"><div><span class="card-kicker">BACKGROUND EXECUTION</span><h2>Job queue</h2></div><span id="rsWorker" class="state-pill">Checking worker</span></header><div id="rsJobs" class="table-scroll"></div><p class="card-note">Progress counts committed stock tasks. Results become available after publication; shared cash is one portfolio task.</p></section>
       </div>
       <div class="page-view" data-page="dashboard">
+        <a class="ca-link" data-nav="actions" href="/?view=actions">Original vs corrected backtests · Corporate actions →</a>
         <div class="dashboard-grid">
           <article class="card span-8" id="loadCard"><header class="card-header"><div><span class="card-kicker">STOCK DATA</span><h2>Load a stock into the research engine</h2></div><span class="state-pill blue">NSE · EQ</span></header>
             <form id="pullForm" class="form-grid"><label class="wide">Stock symbol<input name="symbol" id="stockSymbol" placeholder="e.g. RELIANCE, ITC, HDFCBANK" required maxlength="100" autocomplete="off" spellcheck="false"></label><label>Start date <small>2000 onward · later listings start later</small><input type="date" name="start" min="2000-01-01" value="2000-01-01"></label><label>Through date<input type="date" name="end" required></label>

@@ -1,0 +1,30 @@
+.ca-link{display:block;margin:0 0 12px;font-weight:600;font-size:14px;text-decoration:none}
+#ca{font-variant-numeric:tabular-nums;min-width:0}
+#ca article{padding:18px 20px;margin:0 0 14px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+#ca header,#ca .tools,#ca .downloads{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#ca h2{font-size:19px;margin:3px 0}
+#ca .tools,#ca .downloads{justify-content:flex-start}
+#ca .tools{margin:12px 0}
+#ca a{font-weight:600;font-size:13px}
+#ca input,#ca select{width:auto;max-width:100%;padding:8px 11px;background:var(--surface);color:var(--text);border:1px solid var(--line-strong);border-radius:7px;font-size:14px}
+#ca label,#ca .hint,#ca summary{font-size:13px;color:var(--muted)}
+#ca summary{cursor:pointer;font-weight:600;color:var(--blue);padding:12px 0}
+#ca label{display:grid;gap:3px}
+#ca .wrap{overflow:auto;margin:10px 0}
+#ca table{width:100%;border-collapse:collapse;white-space:nowrap;min-width:0}
+#ca :is(th,td){padding:10px 12px;border-bottom:1px solid var(--line);font-size:13px;text-align:right}
+#ca th{font-size:12px;text-transform:none;letter-spacing:0;background:var(--surface-2)}
+#ca :is(th,td):first-child{text-align:left}
+#ca tr.selected{background:var(--blue-soft)}
+#ca button.pick{background:none;border:0;color:var(--blue);font-weight:650;cursor:pointer;padding:2px 0}
+#ca .right{margin-left:auto}
+#ca .pos{color:#09815c}#ca .neg{color:#bb3854}
+html[data-theme=dark] #ca .pos{color:#68e1be}html[data-theme=dark] #ca .neg{color:#ff879e}
+#ca .noticebox{padding:10px 14px;border-left:3px solid var(--amber);background:var(--surface-2);font-size:13px;line-height:1.55}
+#ca .mini{width:114px;height:24px;vertical-align:middle}
+#ca .stocklist{max-height:450px}#ca .stocklist th{position:sticky;top:0}
+#ca .details{white-space:normal;text-align:left;min-width:235px}
+#ca .caption{color:var(--blue);font-size:11px;letter-spacing:1.2px;font-weight:700}
+#ca .legend{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 10px;background:#9baabd}
+#ca .legend.blue{background:#2388d6}
+@media(max-width:700px){#ca article{padding:12px}#ca .right{margin-left:0}#ca label{max-width:100%}}

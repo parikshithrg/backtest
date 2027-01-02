@@ -11,7 +11,7 @@ const statusLabel = status => ({VALIDATED_WITH_REVIEW:'Review required',VALIDATE
 const pill = status => `<span class="state-pill ${color(status)}">${escapeHTML(statusLabel(status))}</span>`;
 const empty = (title, description, action = '') => `<div class="empty-state"><strong>${escapeHTML(title)}</strong>${escapeHTML(description)}${action}</div>`;
 const state = {catalog:null, view:'collection', detail:null, tab:'prices', offset:0, token:'', poll:null, validationId:null, requestId:0};
-const titles = {results:'Stock-wise backtests',collection:'Public data collection',dashboard:'Backtest research overview',library:'Stock data library',validation:'Validation & source coverage',lab:'Study lab',history:'Study run history'};
+const titles = {actions:'Original vs corrected',results:'Stock-wise backtests',collection:'Public data collection',dashboard:'Backtest research overview',library:'Stock data library',validation:'Validation & source coverage',lab:'Study lab',history:'Study run history'};
 
 async function api(path, options = {}) {
   const controller = new AbortController();
@@ -48,11 +48,16 @@ function navigate(view, push = true) {
   $('#breadcrumb').textContent = `RESEARCH WORKSPACE / ${state.view === 'lab' ? 'STUDY LAB' : state.view.toUpperCase()}`;
   $('#pageTitle').textContent = titles[state.view];
   document.title = `${titles[state.view]} · Backtests`;
-  $('#summary').hidden = ['collection','results'].includes(state.view);
+  $('#summary').hidden = ['collection','results','actions'].includes(state.view);
   $('.topbar-actions .primary-button').textContent = state.view==='results'?'＋ New backtest':'＋ Load stock';
   $('.heading-meta span').textContent = state.view === 'collection' ? 'Current priority' : 'Historical execution';
   $('.heading-meta strong').textContent = state.view === 'collection' ? 'Collection only' : 'Admission pending';
   if (state.view === 'results') { window.BacktestResults?.open(); $('.heading-meta span').textContent='Saved experiments'; $('.heading-meta strong').textContent='Conditional research'; }
+  if (state.view === 'actions') {
+    $('.heading-meta span').textContent='Corporate actions · v2';
+    $('.heading-meta strong').textContent='Conditional replay';
+    window.loadActionComparison();
+  }
   if (state.view === 'collection') window.renderCollection?.();
   if (state.view === 'validation' && state.catalog) loadValidation();
   if (state.view === 'lab') renderCoverage();
@@ -203,6 +208,7 @@ function showStudyResult(run, target = '#studyResult') {
 }
 
 async function refresh() {
+  if (state.view === 'actions' && state.catalog) return window.loadActionComparison();
   if (state.view === 'results') { await window.BacktestResults?.refresh(); return; }
   $('#refreshButton').disabled = true;
   try {

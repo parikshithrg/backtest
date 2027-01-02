@@ -1,0 +1,19 @@
+{
+  "files": {
+    "equity.csv": "60f867d7886cf5cb91a6be9e8ddf548b45cf6181146e9d9057e5668cddfe7bdc",
+    "dashboard.json": "0059fa4c26e923f351e6fb2d92fac0c8ea2c2a75955079cf66d37a73db3d2df2",
+    "evidence.csv": "033383b063822fd207ea6754b7d175b32be7e746dd3b3829f34cf7f302a55ea0",
+    "risk.csv": "1e3e82c39df1c678ecc89e27909bedbc4e48a25b9e9383bb3d3b65a0fbc56303",
+    "events.csv": "c40f0b0dcfdcdc30e7b3f1cc4197082785b825e7ebbb81db4a0e3832e39a62df",
+    "claims.csv": "5fce2ebc80205b6c7bb1db14caee76e0dda7d924b36c4f96766706602fb6f17e",
+    "boundaries.csv": "6ad18f24405d0f8915234eebc348bdddfb634c6150fc17391a6728ab5414324c",
+    "summary.csv": "b2e2f8e7d0615ade1910ee56e5ec11047ae36f778af959db51405b673c292fc5",
+    "comparison.csv": "d18c034845bce119770996b4d6df9311df97fc960f31b1aebc903e71144c36b7",
+    "portfolio.csv": "c97f081397422f31582e950ae71332576c874deeb7afc3479dcc4632e095f157",
+    "stocks.csv": "c959c175a5091ae8ba21d678dde56fc4717a8433f8cc66c3fe9a0888e8822006",
+    "trades.csv": "300ca3a5b7fce7bb0603877d1ff04b3b37215eca4e59a45ea6a0caeade5f77fa",
+    "exceptions.csv": "7e189eb7cd33e080ffead0f03338d533e9c2096f09090c717589856272897098",
+    "stock_cases.csv": "4ac148b4d563e2941ff6ad3d7d069608d8d9c9a503be4d1a9e4cb22e599c9449",
+    "inputs.csv": "6af8e214844946b361c6362b2e7edccea5d24f585728671c190fc401e66c9be1"
+  }
+}

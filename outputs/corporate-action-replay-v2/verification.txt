@@ -1,0 +1,3 @@
+Verified 6000 stock cases and 11856 daily marks
+Unmatched dividend notices 0 []
+Exceptions traced to prior blocks. Shared candidate changes reconciled.
